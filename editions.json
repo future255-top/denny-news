@@ -1,1 +1,131 @@
-{"editions":[]}
+{
+  "editions": [
+    {
+      "date": "2026-12-09",
+      "title": "Technologické akcie sa zotavujú, bezpečnosť AI v centre pozornosti",
+      "summary": "Spravodajské obdobie 8. decembra 2026. Skrátené vydanie: 10 tém. Dnes sleduj Fed. Presné pohyby zlata a bitcoinu, samostatná politická sekcia a ďalšie primárne zdroje AI neboli dostatočne overené. Niektoré zdroje boli dostupné len ako súhrn.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Anthropic obmedzuje kryptografické využitie Claude",
+          "body": "Reuters 8. decembra informoval o zákaze vývoja nových metód prelomenia šifrovania, aj pre overených bezpečnostných odborníkov.",
+          "impact": "Firmy musia rozlišovať medzi povoleným bezpečnostným testovaním a obmedzenými úlohami.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "NSA vysvetľuje spoluprácu s AI laboratóriami",
+          "body": "Podľa Politico agentúra uviedla, že spolupráca má chrániť výskum pred zahraničnou špionážou, a poprela plán obmedzovať výskum šifrovania.",
+          "impact": "Stanovisko treba odlíšiť od samostatných obmedzení Anthropic.",
+          "sources": [
+            {
+              "label": "www.politico.com",
+              "url": "https://www.politico.com/news/2026/12/08/nsa-ai-encryption-research-foreign-spies-01199052"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "EÚ rozširuje pravidlá DMA na cloud",
+          "body": "Reuters informuje o rozhodnutí týkajúcom sa Amazonu a Microsoftu. Odborný prehľad Talking Fingers uvádza AWS a Azure ako dotknuté služby.",
+          "impact": "Pre podniky môže byť významná jednoduchšia migrácia medzi dodávateľmi; konkrétne výsledky závisia od implementácie.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americké indexy rastú",
+          "body": "Nasdaq +0,84 %, S&P 500 +0,48 %, Dow +0,63 %. Údaje z utorkovej seansy potvrdzuje aj AP.",
+          "impact": "Rast indexov neznamená rovnomerné zotavenie všetkých sektorov.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Microsoft posilnil, Nvidia klesla",
+          "body": "Microsoft získal 4 %, Nvidia stratila 0,8 %. Polovodiče zaostávali.",
+          "impact": "Rozdielny vývoj ukazuje selektívny návrat investorov k technológiám.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa rastie",
+          "body": "Brent uzavrel na 90,75 USD a WTI na 82,29 USD podľa Reuters.",
+          "impact": "Riziko narušenia dodávok môže zvyšovať náklady podnikov.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Pozornosť sa presúva k Fedu",
+          "body": "Investori očakávali zvýšenie sadzieb o 25 bázických bodov. Výnos amerických desaťročných dlhopisov bol približne 4,996 %.",
+          "impact": "Očakávanie nie je rozhodnutie; výhľad sadzieb môže ovplyvniť ocenenie akcií.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Americký obchodný deficit sa rozšíril",
+          "body": "Guardian uvádza októbrový deficit 120,3 miliardy USD oproti 104,5 miliardy v septembri.",
+          "impact": "Dovoz technológií podporuje investície, ale čistý export môže brzdiť HDP.",
+          "sources": [
+            {
+              "label": "www.theguardian.com",
+              "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čína dosiahla rekordný obchodný prebytok",
+          "body": "Podľa Guardian dosiahol prebytok za prvých jedenásť mesiacov 1,16 bilióna USD.",
+          "impact": "Vývoj môže zvýšiť obchodné napätie s partnermi.",
+          "sources": [
+            {
+              "label": "www.theguardian.com",
+              "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Video: technologické akcie a Fed",
+          "body": "Reuters prináša video o utorkovom obchodovaní.",
+          "impact": "Doplňujúci kontext k vývoju indexov a očakávaniam sadzieb.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/video/watch/idRW416708122026RP1/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
