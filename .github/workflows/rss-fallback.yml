@@ -1,0 +1,27 @@
+name: DENNY RSS fallback
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 6,7 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: denny-rss
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect dated headlines
+        run: |
+          if [ "${{ github.event_name }}" = schedule ] && [ "$(TZ=Europe/Bratislava date +%H)" != 08 ]; then exit 0; fi
+          python3 scripts/rss_fallback.py
+      - name: Publish fallback
+        run: |
+          git config user.name "DENNY News"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add editions.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish labeled RSS fallback"
+          git push
