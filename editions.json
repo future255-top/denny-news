@@ -126,6 +126,237 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Fed zdvihol sadzby, Broadcom ukázal silu dopytu po AI čipoch",
+      "summary": "Vydanie 10. decembra 2026. Správy zo stredy 9. decembra: Fed zvýšil sadzby o štvrť bodu, Broadcom vykázal rast tržieb z AI čipov o 245 % a NVIDIA odovzdala oneskorený výkaz. Google sprístupňuje pracovného agenta širšie a EÚ schválila podpis dohody s Indiou. Väčšina trhových údajov je z riadnej seansy; zlato je časový snímok a bitcoin sleduje uvedenú dennú sériu. Doplnené manuálne po výpadku ranného behu.",
+      "stories": [
+        {
+          "category": "Trhy",
+          "title": "Fed zvýšil sadzby na 4,00–4,25 %",
+          "body": "Americká centrálna banka 9. decembra jednomyseľne zvýšila cieľové pásmo o 0,25 percentuálneho bodu. Medián projekcií členov Fedu ukazuje sadzbu na úrovni 4,6 % koncom roka 2027. Je to podmienený výhľad, nie rozhodnutie o ďalšom zvýšení.",
+          "impact": "Pri drahšom financovaní sa technologické firmy s veľkými investíciami posudzujú prísnejšie. Novembrová inflácia ukáže, či nové čísla podporujú predpoklady Fedu. Vývoj dlhších výnosov môže byť pre akcie dôležitejší než samotný pohyb jednodňovej sadzby.",
+          "sources": [
+            {
+              "label": "Fed: rozhodnutie FOMC",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+            },
+            {
+              "label": "Fed: úvod tlačovej konferencie",
+              "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+            },
+            {
+              "label": "Video: tlačová konferencia Fedu",
+              "url": "https://www.youtube.com/watch?v=_R5bWNkOOVY"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Broadcom: tržby z AI čipov vzrástli o 245 %",
+          "body": "Za štvrtý fiškálny kvartál firma vykázala tržby 35,4 mld. USD (+97 % medziročne). AI polovodiče z toho tvorili 22,3 mld. USD. Voľný peňažný tok dosiahol 13,3 mld. USD. Na nasledujúci kvartál vedenie očakáva 38,7 mld. USD celkových tržieb, z toho 26 mld. USD z AI polovodičov.",
+          "impact": "Výsledky ukazujú, že časť výdavkov na AI infraštruktúru už prináša dodávateľom výrazné tržby a hotovosť. Výhľad je odhad firmy. Správa vyšla po riadnej seanse, preto ňou nemožno vysvetľovať stredajší burzový záver.",
+          "sources": [
+            {
+              "label": "Broadcom: výsledky pre SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "NVIDIA podala oneskorený výkaz 10-Q",
+          "body": "SEC prijala kvartálny výkaz 9. decembra o 21:41 UTC. NVIDIA v ňom opísala závažné slabiny v kontrolách finančného vykazovania a prebiehajúce nezávislé vyšetrovanie. Manažment uviedol, že zistené slabiny neviedli k nesprávnostiam v už vydaných výkazoch; zároveň upozornil na riziko, že budúca chyba nemusí byť včas odhalená.",
+          "impact": "Samotné podanie uzavrelo otázku, či oneskorený výkaz vyjde. Neuzavrelo otázku nápravy. Pri ďalších správach má význam sledovať, ktoré kontroly firma prepracuje a kedy ich bude vedieť otestovať.",
+          "sources": [
+            {
+              "label": "SEC: prijatie výkazu",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+            },
+            {
+              "label": "NVIDIA: časť Controls and Procedures",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Google rozširuje pracovného agenta Gemini",
+          "body": "Google oznámil globálne rozšírenie na webe aj mobile. Agent má pracovať v nástrojoch ako Gmail a Tabuľky, využívať pripojené firemné zdroje a spúšťať špecializovaných pomocníkov na opakovanú prácu. Správcovia môžu popri modeloch Google povoliť aj vybrané modely Anthropic a OpenAI.",
+          "impact": "Zaujímavé nie je len prepínanie modelu, ale to, či agent vie vykonať viac krokov bez ručného kopírovania dát. Pri firemnom pilote sa najprv oplatí overiť práva ku každému zdroju, audit a to, ktoré zápisy má schváliť človek.",
+          "sources": [
+            {
+              "label": "Google: oznámenie",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "IBM a AWS chcú dostať AI agentov do firemných systémov",
+          "body": "Firmy vytvorili spoločný tím, ktorý má kombinovať IBM Consulting s infraštruktúrou a službami AWS. Zámerom je pripraviť agentov pre konkrétne odvetvia a súbežne pomáhať firmám s prípravou na postkvantové zabezpečenie. Oznámenie opisuje spoluprácu, nie okamžitú dostupnosť všetkých plánovaných riešení.",
+          "impact": "Užitočný princíp sa dá použiť aj bez migrácie: pilot nech začne s jedným procesom, schválenými dátami, prístupom iba na čítanie a merateľným porovnaním výstupu proti bežnému postupu.",
+          "sources": [
+            {
+              "label": "IBM: oznámenie spolupráce",
+              "url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Vyhľadávač pre AI agentov Exa získal 500 mil. USD",
+          "body": "Podľa správ o oznámení firmy viedol investičné kolo Series D fond Menlo Ventures. Oznámené ocenenie je 7 mld. USD. Exa sa sústreďuje na vyhľadávanie pre softvér a agentov, ktorí si musia nájsť a načítať podklady, nie iba zobraziť výsledky človeku.",
+          "impact": "Ocenenie odzrkadľuje očakávania investorov, nie kvalitu vyhľadaných odpovedí. Pri výbere podobnej služby sa oplatí merať podiel správnych a priamych zdrojov, dátumovú presnosť a cenu celého behu, nielen cenu jedného dopytu.",
+          "sources": [
+            {
+              "label": "TechCrunch: investičné kolo",
+              "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "MIT dostane kvantový počítač Googlu priamo do laboratória",
+          "body": "Google a MIT oznámili prvú komerčnú dohodu Google Quantum AI o inštalácii systému u zákazníka. Počítač má byť v Quantum Systems Laboratory na MIT. Dohoda výskumníkom poskytne vyhradený prístup; nejde o oznámenie, že už bol sprevádzkovaný alebo vyriešil praktickú úlohu lepšie než klasický systém.",
+          "impact": "Výskumníci budú môcť ľahšie plánovať opakované experimenty a spolupracovať s ľuďmi, ktorí zariadenie prevádzkujú. To je medzikrok medzi vzdialeným prístupom ku kvantovému stroju a jeho širším nasadením.",
+          "sources": [
+            {
+              "label": "MIT: inštalácia a prístup",
+              "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+            },
+            {
+              "label": "MIT: krátke video o laboratóriu",
+              "url": "https://www.youtube.com/watch?v=qyOICw0p2BI"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Adobe uzavrelo kvartál s rekordnými tržbami",
+          "body": "Adobe za štvrtý kvartál oznámilo 6,87 mld. USD tržieb (+11 % medziročne, +10 % pri konštantných kurzoch). Zisk na akciu dosiahol 4,80 USD podľa GAAP, po úpravách 6,38 USD. Výsledky vyšli po riadnej seanse.",
+          "impact": "Pri kreatívnom softvéri je dôležité rozlíšiť rast celého predplatného od skutočného prínosu generatívnej AI. Samotné tržby nehovoria, koľko zákazníkov platí viac vďaka AI funkciám ani koľko ich prevádzka stojí.",
+          "sources": [
+            {
+              "label": "Adobe: štvrťročné výsledky pre SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Kanada zvýšila základnú sadzbu na 2,75 %",
+          "body": "Bank of Canada pridala 0,25 percentuálneho bodu. V úvode tlačovej konferencie uviedla, že kanadská ekonomika v treťom štvrťroku rástla anualizovaným tempom 2,2 %, v súlade s jej projekciou.",
+          "impact": "Súbežné zvýšenia v Kanade a USA menia náklady na financovanie v Severnej Amerike. Z rovnakého kroku dvoch bánk však nemožno odvodiť smer menového páru USD/CAD: ten ovplyvňujú najmä rozdiely v očakávanom ďalšom vývoji.",
+          "sources": [
+            {
+              "label": "Bank of Canada: rozhodnutie",
+              "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+            },
+            {
+              "label": "Bank of Canada: vysvetlenie",
+              "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street po výkyvoch zavrela takmer bez zmeny",
+          "body": "S&P 500 pridal 0,99 bodu na 7 258,07, teda približne 0,01 %. Dow bol prakticky bez zmeny, Nasdaq Composite pridal približne 0,2 %. Dlhopisové výnosy počas seansy kolísali a nakoniec podľa AP ustúpili.",
+          "impact": "Malý rozdiel medzi dvoma závermi neznamená pokojný deň. Stredajšiu reakciu na Fed je užitočné sledovať oddelene od štvrtkovej reakcie na infláciu a od pohybov po zverejnení firemných výsledkov.",
+          "sources": [
+            {
+              "label": "AP: závery indexov",
+              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa klesla po nečakane veľkom raste zásob v USA",
+          "body": "Brent uzavrel na 89,70 USD za barel (−1,16 %) a WTI na 82,01 USD (−0,34 %). Americké komerčné zásoby ropy za týždeň do 4. decembra vzrástli o 2,4 mil. barelov na 424,6 mil. barelov. Odhad v prieskume Reuters bol menší.",
+          "impact": "Po vyšších zásobách majú obchodníci menší dôvod priplácať za krátkodobú dostupnosť ropy v USA. Pre dlhší výhľad však jeden týždeň nestačí. Je tiež dôležité držať Brent a WTI oddelene, nie zamieňať ich za jeden graf ropy.",
+          "sources": [
+            {
+              "label": "Reuters: záverečné ceny",
+              "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+            },
+            {
+              "label": "CME: údaje EIA",
+              "url": "https://www.cmegroup.com/education/events/econoday/672432"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Spotové zlato sa po poklese odrazilo",
+          "body": "Reuters uviedol, že o 16:13 newyorského času sa spotové zlato obchodovalo na 3 834,65 USD za troyskú uncu (+2,1 %). Predtým počas tej istej seansy po rozhodnutí Fedu kleslo. Uvedená cena je časový snímok spotového trhu, nie zúčtovanie futures.",
+          "impact": "Zlato nenesie úrok a jeho cena môže reagovať na výnosy dlhopisov aj na kurz dolára. Dva odlišné cenové údaje z toho istého dňa sa preto nemusia vylučovať, najmä počas tlačovej konferencie centrálnej banky.",
+          "sources": [
+            {
+              "label": "Reuters: spotové zlato po rozhodnutí Fedu",
+              "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin v dennej sérii Yahoo vzrástol približne o 1,6 %",
+          "body": "Denná séria BTC-USD uvádza pre 9. december záver 48 050,18 USD oproti 47 297,52 USD z 8. decembra. Ide o zmenu približne 1,59 % v rámci rovnakej série, nie o aktuálnu kotáciu ani o cenu CFD.",
+          "impact": "Bitcoin sa obchoduje nepretržite. Iná burza alebo iný denný čas uzávierky môže ukázať inú hodnotu. Pre porovnanie dní je lepšie držať sa jedného zdroja a nepovažovať cenový pohyb sám osebe za dôkaz reakcie na Fed.",
+          "sources": [
+            {
+              "label": "Yahoo Finance: rovnaká denná séria BTC-USD",
+              "url": "https://finance.yahoo.com/quote/BTC-USD/history/?p=BTC-USD"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Rada EÚ schválila podpis obchodnej dohody s Indiou",
+          "body": "Rada 9. decembra schválila podpis a predbežné uplatňovanie dohody o voľnom obchode medzi EÚ a Indiou. Podpis je plánovaný na 16. decembra v Bruseli. Ide o schválenie ďalšieho kroku, nie o potvrdenie, že už platia nové clá.",
+          "impact": "Pre firmy s vývozom do Indie bude dôležité, na ktoré výrobky a v akom termíne sa budú vzťahovať colné úľavy. Presný praktický dosah závisí aj od pravidiel pôvodu a spôsobu implementácie.",
+          "sources": [
+            {
+              "label": "Rada EÚ: rozhodnutie a termín",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Komisia navrhla DiversifyEU na zníženie dovoznej závislosti",
+          "body": "Európska komisia navrhla balík na rozšírenie zdrojov strategického dovozu, rýchlejšiu obchodnú ochranu a koordinovanú reakciu členských štátov na ekonomický tlak. Návrh má ešte prejsť rozhodovaním s členskými štátmi a Európskym parlamentom.",
+          "impact": "Pre priemysel je to signál, že dostupnosť kritických vstupov sa môže posudzovať aj podľa koncentrácie dodávateľov, nielen podľa ceny. Z návrhu zatiaľ nevyplýva konkrétna nová povinnosť pre jednotlivé firmy.",
+          "sources": [
+            {
+              "label": "Európska komisia: rozsah návrhu",
+              "url": "https://policy.trade.ec.europa.eu/economic-security_en#diversifyeu"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Čo sledovať vo štvrtok",
+          "body": "O 14:30 slovenského času má vyjsť novembrová inflácia v USA, o 16:30 týždenné údaje o zásobách amerického plynu a o 23:00 sa začína výsledkový hovor Planet Labs. Ide o plánované udalosti; nejde o zverejnené výsledky.",
+          "impact": "Pri inflácii sleduj najmä jadrovú mesačnú zmenu. Pohyb plynu porovnávaj rovnakým futures kontraktom. Pri Planet Labs môžu byť popri tržbách užitočné aktualizácie výhľadu a premeny kontraktov na výnosy.",
+          "sources": [
+            {
+              "label": "BLS: kalendár CPI",
+              "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+            },
+            {
+              "label": "EIA: zásoby zemného plynu",
+              "url": "https://www.eia.gov/naturalgas/storage/"
+            },
+            {
+              "label": "Planet Labs: termín hovoru",
+              "url": "https://investors.planet.com/events-and-presentations/events/event-details/2026/Planet-Labs-PBC-Third-Quarter-of-Fiscal-2027-Earnings-Call/default.aspx"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
