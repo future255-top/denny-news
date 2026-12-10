@@ -5,7 +5,9 @@ today=datetime.datetime.now(tz).date()
 yesterday=today-datetime.timedelta(days=1)
 p=pathlib.Path("editions.json")
 data=json.loads(p.read_text())
-if any(e["date"]==str(today) for e in data["editions"]): raise SystemExit("Edition already exists")
+if any(e["date"] == str(today) for e in data["editions"]):
+    print(f"Edition {today} already exists; no change")
+    raise SystemExit(0)
 queries={"AI":"artificial intelligence models agents","Technológie":"technology chips software","Trhy":"stock markets gold oil bitcoin","Biznis":"business companies earnings","Politika":"world politics international"}
 stories=[]; seen=set()
 for category,query in queries.items():
