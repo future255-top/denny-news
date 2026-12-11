@@ -357,6 +357,241 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Wall Street klesla o 3 %, Google rozširuje tvorbu hier",
+      "summary": "Vydanie 11. decembra 2026 za štvrtok 10. decembra. Americká inflácia je 3,7 % medziročne, technologické akcie klesli a Planet Labs zverejnila výsledky. V AI: nový náhľad na Olmo, offline prepis so slovenčinou a medzinárodné rozšírenie Playground. Trhové závery odlišujeme od priebežných kotácií. Redakčné vydanie dokončila záloha po výpadku ranného behu.",
+      "stories": [
+        {
+          "category": "Trhy",
+          "title": "Wall Street klesla o približne 3 %",
+          "body": "S&P 500 stratil 2,91 % a uzavrel na 7 046,57 bodu. Dow klesol o 3,13 % a Nasdaq Composite o 3,03 %. Podľa Reuters sa k obavám z ďalšieho zvyšovania sadzieb pridali otázky o financovaní AI projektov. NVIDIA stratila približne 5,5 %, kým Broadcom po stredajších výsledkoch pridal približne 2 %.",
+          "impact": "Nie každá firma naviazaná na AI sa pohla rovnako. Pri porovnávaní dodávateľov čipov má význam oddeliť ich konkrétne výsledky a riziká od pohybu širokého indexu.",
+          "sources": [
+            {
+              "label": "AP: závery indexov",
+              "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+            },
+            {
+              "label": "Reuters: akcie a kontext",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            },
+            {
+              "label": "Stock Analysis: záver NVDA",
+              "url": "https://stockanalysis.com/stocks/nvda/history/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Inflácia v USA klesla medzimesačne, nie však v jadre",
+          "body": "Novembrový CPI v USA bol oproti októbru nižší o 0,1 %, medziročne bol vyšší o 3,7 %. Energia zlacnela medzimesačne o 4,6 % a benzín o 8,6 %. Jadrový index bez potravín a energií však stúpol o 0,2 % za mesiac a o 2,9 % za rok.",
+          "impact": "Pokles bol do veľkej miery energetický. Náklady na bývanie rástli o 0,4 % oproti októbru, takže pri úvahe o ďalšom kroku Fedu je užitočné sledovať viac než titulné číslo.",
+          "sources": [
+            {
+              "label": "BLS: novembrový CPI",
+              "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Ai2 ukázal, ako trénuje ďalší Olmo",
+          "body": "Ai2 a Google Cloud zverejnili prvý pohľad na model s 72,6 miliardy parametrov, z ktorých sa pri spracovaní jedného tokenu zapája približne 4,1 miliardy. Tím porovnával tréning v dvoch softvérových prostrediach. Ide o výskumný náhľad, nie vydanie váh.",
+          "impact": "Pri takomto modeli sa nemusí pri každom tokene vykonať výpočet nad celou sieťou. Ukážka tréningu je užitočná pre posúdenie reprodukovateľnosti, no o kvalite nasadeného modelu ešte nerozhoduje.",
+          "sources": [
+            {
+              "label": "Ai2: tréning a technický prehľad",
+              "url": "https://allenai.org/blog/google-cloud-neurips"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Tether vydal offline prepis so slovenčinou",
+          "body": "Väčšia verzia TranscribePsy2 podporuje 25 európskych jazykov vrátane slovenčiny a češtiny. Menšia verzia má 254 miliónov parametrov, ale iba osem jazykov a slovenčina medzi nimi nie je. Váhy sú dostupné aj vo formátoch určených na lokálne spúšťanie.",
+          "impact": "Na domáci test netreba posielať nahrávku do cudzej služby. Pred použitím vo firme by som porovnal jednu neosobnú slovenskú nahrávku s ručným prepisom a skontroloval licenciu i pravidlá zariadenia.",
+          "sources": [
+            {
+              "label": "Tether AI Research: jazyky a váhy",
+              "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+            },
+            {
+              "label": "Tether: oznámenie",
+              "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Google rozširuje tvorbu hier v Playground",
+          "body": "Experimentálny nástroj na tvorbu hier z textových zadaní pribudol vo viac ako 30 krajinách a podporuje viac ako 40 jazykov. Funguje v prehliadači na mobile aj počítači a hry sa dajú zdieľať odkazom. Slovensko sa mi v samotnom oznámení nepodarilo potvrdiť.",
+          "impact": "Najlepší test je malá hra s jedným pravidlom, napríklad prekážka a počítadlo bodov. Uvidíš, či nástroj šetrí čas pri prototypovaní a či sa projekt dá ďalej upravovať tak, ako potrebuješ.",
+          "sources": [
+            {
+              "label": "Google: rozšírenie a odkaz na podporované krajiny",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Black Forest Labs kupuje robotický tím mimic",
+          "body": "Tvorca obrazových modelov FLUX oznámil akvizíciu zürišskej spoločnosti mimic robotics. Jej tím sa venuje učeniu robotov a svoje modely spája s vlastným hardvérom. Black Forest Labs ju začleňuje ako samostatnú robotickú divíziu.",
+          "impact": "Vývojári generatívnej AI sa pokúšajú preniesť časť postupov zo spracovania videa na pohyb vo fyzickom svete. Úspech by ukázali až merateľné výsledky v bežnej prevádzke: spoľahlivosť, opakovateľnosť a zvládanie výnimiek.",
+          "sources": [
+            {
+              "label": "Black Forest Labs: oznámenie akvizície",
+              "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "DeepSeek podľa Reuters zvažuje vstup na burzu",
+          "body": "Reuters s odvolaním na zdroje uviedol, že čínska AI firma zvažuje IPO s cieľovým ocenením okolo 250 mld. USD a že prihlášku by mohla podať začiatkom februára. Termín ani ocenenie nie sú potvrdeným výsledkom a nejde o verejne oznámený prospekt.",
+          "impact": "Ak príde prospekt, užitočnejšie než titulné ocenenie budú príjmy, náklady na výpočty a vlastnícka štruktúra. Dovtedy ide o informáciu o možnom pláne, nie o hotovú investičnú príležitosť.",
+          "sources": [
+            {
+              "label": "Reuters: zdroje k zvažovanému IPO",
+              "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Planet Labs zvýšila kvartálne tržby o 32 %",
+          "body": "Firma po riadnej seanse oznámila tržby 107,1 mil. USD a upravenú EBITDA 9,3 mil. USD oproti 5,6 mil. USD pred rokom. Na nasledujúci kvartál očakáva 113–118 mil. USD tržieb a 1–6 mil. USD upravenej EBITDA.",
+          "impact": "Tržby boli nad vlastným predchádzajúcim pásmom 101–105 mil. USD, ale samotná upravená EBITDA nie je čistý zisk ani hotovosť. Pri ďalšom hodnotení treba porovnať nové kontrakty, výdavky na satelity a tok hotovosti.",
+          "sources": [
+            {
+              "label": "Planet: výsledky a výhľad",
+              "url": "https://s29.q4cdn.com/903184914/files/doc_earnings/2027/q3/earnings-result/PL-Q3-27-Press-Release.pdf"
+            },
+            {
+              "label": "Planet: kvartálne výsledky a predchádzajúci výhľad",
+              "url": "https://investors.planet.com/financials/quarterly-results/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Ciena rástla, akcia napriek tomu stratila 11,6 %",
+          "body": "Výrobca sieťovej techniky vykázal kvartálne tržby 1,80 mld. USD, o 33 % viac než pred rokom. Uzávierka akcie bola podľa AP o 11,6 % nižšie. Ciena uviedla, že hrubú maržu štvrťroka zaťažil najmä väčší odpis zásob, ako čakala.",
+          "impact": "Silnejšia objednávková kniha a zhoršenie marže môžu nastať naraz. Pri infraštruktúrnych dodávateľoch preto nestačí zistiť, či rastú predaje, ale aj koľko z nich firma nakoniec zarobí.",
+          "sources": [
+            {
+              "label": "Ciena: výsledky pre SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+            },
+            {
+              "label": "AP: reakcia akcie",
+              "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Costco zvýšilo čisté tržby o 12,7 %",
+          "body": "Maloobchodník oznámil čisté tržby 74,36 mld. USD. Porovnateľné predaje bez vplyvu cien pohonných hmôt a kurzov stúpli o 7,7 %. Vykázaný zisk na akciu 5,66 USD zahŕňal aj osobitné daňové prínosy a vplyv refundácie ciel.",
+          "impact": "Pre porovnanie bežnej prevádzky je užitočná očistená zmena porovnateľných predajov. Vykázaný zisk netreba automaticky prenášať do ďalšieho kvartálu, ak k nemu prispeli jednorazové položky.",
+          "sources": [
+            {
+              "label": "Costco: kvartálne výsledky",
+              "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Brent stúpol, americká ropa WTI mierne klesla",
+          "body": "Februárový Brent uzavrel na 90,18 USD za barel (+0,54 %), januárová WTI na 81,91 USD (−0,12 %). Reuters uviedol popri obavách o dodávky aj pretrvávajúce otázky o prebytku ponuky. Silnejší dolár patril medzi tlaky na americkú ropu.",
+          "impact": "Opačný smer v jednom dni nie je nezvyčajný: Brent a WTI oceňujú iné dodávky a tu aj iné kontraktné mesiace. Pri týždennom porovnaní sleduj ten istý kontrakt od začiatku do konca.",
+          "sources": [
+            {
+              "label": "Reuters: zúčtovanie ropy",
+              "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+            },
+            {
+              "label": "DTN: kontraktné mesiace a ceny",
+              "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/10/wti-slips-rallying-dollar-offsets"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americké zásoby zemného plynu klesli o 23 mld. kubických stôp",
+          "body": "EIA odhadla zásoby za týždeň do 4. decembra na 3 811 mld. kubických stôp. Medzitýždenne klesli, ale boli o 169 mld. nad päťročným priemerom a o 40 mld. nad rovnakým obdobím minulého roka.",
+          "impact": "Úbytok sám osebe neznamená nedostatok. Porovnanie so sezónnym priemerom a nová predpoveď mrazov hovoria viac o tom, či zimný dopyt dokáže zásobný vankúš zmenšiť.",
+          "sources": [
+            {
+              "label": "EIA: týždenné údaje o zásobách",
+              "url": "https://ir.eia.gov/ngs/ngs.html"
+            },
+            {
+              "label": "Energy Edge: report z 10. decembra",
+              "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-10-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato aj bitcoin ustúpili, no nemajú spoločnú uzávierku",
+          "body": "Reuters uviedol spotové zlato o 14:17 newyorského času na 3 709,57 USD za troyskú uncu (−3,3 %). AP opísala pokles bitcoinu smerom k 47 000 USD po tom, čo v stredu prekročil 50 000 USD. Ide o časové snímky; presný denný záver bitcoinu sa na porovnávaných zobrazeniach líši.",
+          "impact": "Na výpočet návratnosti sa takéto časové snímky nemajú miešať. Aj stredajších 48 050 USD v predošlom vydaní bolo z priebežného zobrazenia dennej série, nie spoľahlivo potvrdený záver.",
+          "sources": [
+            {
+              "label": "Reuters cez MarketScreener: zlato a čas kotácie",
+              "url": "https://uk.marketscreener.com/news/gold-set-for-biggest-intraday-drop-in-over-one-month-as-fed-outlook-weighs-ce7850d8db80f621"
+            },
+            {
+              "label": "AP: pohyb bitcoinu",
+              "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Rada EÚ sa dohodla na pozícii k sieťovým poplatkom",
+          "body": "Ministri energetiky odsúhlasili rokovaciu pozíciu k návrhu pravidiel pre sieťové poplatky za elektrinu. Cieľom je znížiť systémové náklady a pomôcť elektrifikácii. Text počíta aj s možnosťou osobitných sadzieb pre energeticky náročných odberateľov, ak odrážajú náklady.",
+          "impact": "Toto ešte nie je zníženie účtu za elektrinu. Pre slovenské domácnosti a firmy bude dôležitý konečný text a spôsob, akým sa pravidlá premietnu do domácich taríf.",
+          "sources": [
+            {
+              "label": "Rada EÚ: rokovacia pozícia",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ schválila odklad časti metánových pravidiel pri dovoze",
+          "body": "Rada EÚ formálne schválila cielenú zmenu nariadenia. Uplatňovanie niektorých povinností pri dovoze ropy, plynu a uhlia sa má odložiť o dva roky. Nejde o zrušenie celého rámca merania a vykazovania metánu.",
+          "impact": "Dovozcovia dostanú viac času na zosúladenie dodávateľov s požiadavkami. Pri hodnotení dopadu bude treba rozlišovať presne odložené povinnosti od tých, ktoré naďalej platia.",
+          "sources": [
+            {
+              "label": "Rada EÚ: schválené zmeny",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Čo sledovať v piatok",
+          "body": "Rada ECOFIN má na programe daňovú spoluprácu, vykonávanie rozpočtu EÚ a hospodárske odporúčania pre eurozónu. Verejná časť je predbežne o 11:10, tlačová konferencia o 13:15 slovenského času.",
+          "impact": "V kalendári ide o plán, nie výsledok. Ak chceš namiesto titulkov detail k včerajším firemným výsledkom, investorom je k dispozícii aj záznam hovoru Planet Labs.",
+          "sources": [
+            {
+              "label": "Rada EÚ: program a prenos ECOFIN",
+              "url": "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/"
+            },
+            {
+              "label": "Planet Labs: výsledkový hovor",
+              "url": "https://investors.planet.com/events-and-presentations/events/event-details/2026/Planet-Labs-PBC-Third-Quarter-of-Fiscal-2027-Earnings-Call/default.aspx"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
