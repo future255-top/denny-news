@@ -592,6 +592,229 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "GPT‑6.3 Astra, pád ropy a nerovnomerný odraz na Wall Street",
+      "summary": "Vydanie na sobotu 12. decembra. Spravodajské obdobie: piatok 11. decembra 2026. OpenAI predstavila Astru, financovanie dátových centier dolieha na Dell a Brent spadol približne o 6 %. Burzové údaje sú z piatkovej riadnej seansy, zlato je označené podľa typu kotácie. Jednotný denný záver bitcoinu sa nepodarilo zosúladiť medzi dostupnými dátovými zdrojmi. Dnes sleduj vývoj rokovaní okolo Iránu a večer Geminidy; americké akciové burzy majú víkend.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "OpenAI uviedla GPT‑6.3 Astra pre dlhšie úlohy",
+          "body": "OpenAI v piatok predstavila nový model zameraný na programovanie, vizuálne výstupy a odbornú prácu. V publikovaných meraniach dosiahol 67,3 % na Terminal-Bench 4.1 a 71,7 % v teste profesionálnych úloh Vals Index v2.3. Ide o výsledky z materiálov výrobcu, nie o záruku rovnakého výkonu v každom projekte.",
+          "impact": "Pri výbere modelu pre sériu analytických úloh dáva väčší zmysel porovnať čas, cenu a počet chýb na vlastnej anonymizovanej vzorke než poradie v jednom benchmarku.",
+          "sources": [
+            {
+              "label": "OpenAI: predstavenie GPT‑6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Dell stratil 8,85 % po správach o financovaní Nscale",
+          "body": "Akcia DELL uzavrela na 300,80 USD. Reuters v piatok spojil tlak s expozíciou voči Nscale: odberateľ pozastavil práce na kampuse Monarch v Západnej Virgínii, kým rieši financovanie. Nscale má s finančnou divíziou Dellu aj dohody o prenájme zariadení s približne 2,54 mld. USD platieb počas úvodného obdobia; nejde o odhad straty.",
+          "impact": "Pri dodávateľoch AI infraštruktúry treba sledovať nielen objednávky, ale aj to, kto zákazníkovi financuje vybavenie a kedy sa očakáva nasadenie.",
+          "sources": [
+            {
+              "label": "Reuters: financovanie a Dell",
+              "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/"
+            },
+            {
+              "label": "Stock Analysis: piatkový záver DELL",
+              "url": "https://stockanalysis.com/stocks/dell/history/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nvidia pri časti zahraničných zákazníkov počíta s prenájmom namiesto predaja",
+          "body": "Podľa piatkovej analýzy Reuters Jensen Huang uviedol, že Nvidia by si ponechala vlastníctvo systémov poskytovaných regionálnym cloudovým firmám. Táto zmena by pri dotknutých dodávkach pomohla kontrolovať, kto systémy využíva, a súvisí aj s vývoznými pravidlami. Nejde o oznámenie konca bežného predaja čipov.",
+          "impact": "Prenájom môže uľahčiť zákazníkom financovanie, ale na Nvidiu presúva viac rizika z opotrebovania, zastarávania a nevyužitej kapacity.",
+          "sources": [
+            {
+              "label": "Reuters: prenájom systémov Nvidia",
+              "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "USA pripravujú licenčné pravidlá pre vybrané kvantové a čipové technológie",
+          "body": "Text zverejnený na predbežné nahliadnutie vo Federal Register opisuje celosvetovú licenčnú povinnosť pre vybrané položky. Zahŕňa konkrétne kategórie zariadení a softvéru z kvantových a polovodičových dodávateľských reťazcov, nie plošný zákaz celých odvetví.",
+          "impact": "Dotknutí výrobcovia budú musieť pred vývozom overovať klasifikáciu produktu a podmienky licencie. Rozhodujúci je text pravidla, nie skrátka v titulku.",
+          "sources": [
+            {
+              "label": "Federal Register: text pravidla BIS",
+              "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Prieskum ukázal rozdelené postoje k asistentu riadenia Tesly",
+          "body": "Reuters v piatok informoval o prieskume približne 5 000 respondentov v šiestich európskych krajinách. Používanie systému podporilo 52 %, proti bolo 33 %. Výsledok nie je rozhodnutím regulátora a označenie FSD neznamená, že vodič môže prestať dohliadať na jazdu.",
+          "impact": "Dopyt a schválenie sú dve rôzne veci. Pre Teslu je rozhodujúce, čo regulačný proces nakoniec povolí a za akých podmienok.",
+          "sources": [
+            {
+              "label": "Reuters cez Investing.com: prieskum a regulačný proces",
+              "url": "https://www.investing.com/news/stock-market-news/exclusiveeuropeans-split-on-teslas-selfdriving-tech-as-eu-vote-nears-5081177"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Nasdaq sa odrazil, Dow v piatok ešte klesol",
+          "body": "S&P 500 uzavrel na 7 066,17 bodu (+0,28 %), Nasdaq Composite na 23 587,96 (+1,09 %) a Dow na 48 993,88 (−0,31 %). Napriek piatkovému odrazu S&P 500 zakončil týždeň podľa AP približne o 3,2 % nižšie.",
+          "impact": "Technologický odraz nevrátil trh na úroveň pred výpredajom. Pri týždennom porovnaní je dôležitejší piatkový záver voči predchádzajúcemu piatku než posledný denný pohyb.",
+          "sources": [
+            {
+              "label": "AP: piatkové a týždenné závery",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Brent po piatkovom prepade skončil na 84,77 USD",
+          "body": "Financial Times uviedol, že Brent klesol približne o 6 % na 84,77 USD za barel, najnižšie za zhruba štyri mesiace. Trh reagoval na signály možného uvoľnenia napätia okolo Iránu. Neznamená to, že sa dodávky už fyzicky obnovili.",
+          "impact": "Pri leteckých firmách môže lacnejšia ropa znížiť tlak na náklady, kým pri producentoch sa časť príjmov pohybuje opačným smerom. Záleží aj na ich hedžingu a ďalšom vývoji.",
+          "sources": [
+            {
+              "label": "Financial Times: energetická seansa",
+              "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+            },
+            {
+              "label": "AP: reakcia trhu a letecké akcie",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato sa v piatok odrazilo, týždeň však ostal slabší",
+          "body": "Reuters uviedol spotovú cenu 3 726,90 USD za trojskú uncu o 14:03 newyorského času, približne o 1,2 % vyššie, po skoršom poklese k 3 641 USD. Samostatne WSJ uviedol, že decembrový kontrakt Comex skončil týždeň o 0,95 % nižšie na 3 720,60 USD. Spotová kotácia v čase a vyrovnanie futures nie sú ten istý údaj.",
+          "impact": "Denné zotavenie a slabší týždeň sa nevylučujú. Porovnávať treba vždy rovnaký kontrakt alebo ten istý spotový zdroj v rovnakom čase.",
+          "sources": [
+            {
+              "label": "Reuters: piatková spotová kotácia",
+              "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/"
+            },
+            {
+              "label": "WSJ: decembrový kontrakt Comex",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Výsledky Costco sprevádzal piatkový pokles akcie",
+          "body": "Costco po štvrtkovej seanse zverejnilo čisté tržby 74,36 mld. USD, oproti 65,98 mld. USD pred rokom. Výnosy z členských poplatkov dosiahli 1,41 mld. USD. V piatok akcia po riadnej seanse končila na 1 048,88 USD (−1,64 %).",
+          "impact": "Na porovnanie ďalších štvrťrokov sa oplatí sledovať opakované členské príjmy a očistené porovnateľné predaje, nie len samotnú reakciu akcie na výsledky.",
+          "sources": [
+            {
+              "label": "Costco: výsledky Q1 FY2027",
+              "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+            },
+            {
+              "label": "Stock Analysis: piatkový záver COST",
+              "url": "https://stockanalysis.com/stocks/cost/history/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Planet Labs po výsledkoch uzavrel nižšie",
+          "body": "Akcia PL sa po piatkovej seanse zastavila na 11,85 USD (−4,13 %). Firma vo štvrtok po zatvorení trhu oznámila štvrťročné tržby 107,1 mil. USD, medziročne o 32 % viac. Ide o prvý celý obchodný deň po oznámení, nie o dôkaz jednej konkrétnej príčiny poklesu.",
+          "impact": "Rast tržieb a pokles akcie sa môžu prekrývať. Pri ďalšom hodnotení treba odlíšiť účtované tržby, dlhodobé kontrakty a skutočný prílev hotovosti.",
+          "sources": [
+            {
+              "label": "SEC: výsledky Planet Labs",
+              "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+            },
+            {
+              "label": "Stock Analysis: piatkový záver PL",
+              "url": "https://stockanalysis.com/stocks/pl/history/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Ministri EÚ sa dohodli na zjednodušení daňovej výmeny",
+          "body": "Rada EÚ 11. decembra oznámila dohodu o úprave smernice o administratívnej spolupráci pri daniach. Kompromis zlučuje existujúce pravidlá a počíta s automatizovaným overovaním daňových identifikačných čísel. Rada uvádza odhad úspory administratívnych nákladov približne 1,2 mld. eur ročne, nie už dosiahnutú úsporu.",
+          "impact": "Menej duplicitných hlásení by mohlo pomôcť cezhraničným firmám a platformám. Dohoda Rady sama o sebe neznamená okamžitú zmenu slovenských povinností.",
+          "sources": [
+            {
+              "label": "Rada EÚ: dohoda o daniach",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ schválila ďalšiu platbu pre Ukrajinu",
+          "body": "Rada EÚ v piatok schválila desiatu platbu z nástroja Ukraine Facility, tesne pod hranicou 3 mld. eur. Rozhodnutie spája so splnením reformných krokov. Za príklady uvádza verejné financie, správu verejného majetku a digitálnu transformáciu.",
+          "impact": "Schválenie otvára cestu k vyplateniu; neznamená, že peniaze už prišli. Účelom je stabilita verejných financií a pokračovanie reforiem.",
+          "sources": [
+            {
+              "label": "Rada EÚ: desiata platba",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Diplomati EÚ sa zhodli na ďalšom balíku sankcií voči Rusku",
+          "body": "Podľa Reuters sa zástupcovia krajín EÚ v piatok dohodli na 22. balíku. Medzi opatreniami majú byť transakčné obmedzenia pre približne 60 ruských bánk a finančných inštitúcií, ako aj zásahy proti ďalším subjektom podozrivým z obchádzania sankcií.",
+          "impact": "Pre finančné inštitúcie sú dôležité finálne znenie, konkrétne zoznamy a účinnosť. Správa o dohode sama nenahrádza publikované právne akty.",
+          "sources": [
+            {
+              "label": "Reuters: dohoda diplomatov EÚ",
+              "url": "https://www.reuters.com/world/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-athletes-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Moskva aj Kyjev podporili návrh dočasného sviatočného prímeria",
+          "body": "Donald Trump v piatok oznámil návrh dočasného prerušenia bojov okolo Nového roka a pravoslávnych Vianoc. Podľa Reuters Moskva dohodu potvrdila a Volodymyr Zelenskyj vyjadril podporu návrhu.",
+          "impact": "Zatiaľ ide o obmedzený krok, nie trvalú mierovú dohodu. Dôležité bude, či obe strany dohodu dodržia a či na ňu nadviažu ďalšie rokovania.",
+          "sources": [
+            {
+              "label": "Reuters: vyjadrenia Washingtonu, Moskvy a Kyjeva",
+              "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Senát USA posunul návrh financovania vlády prezidentovi",
+          "body": "Associated Press v piatok informovala o schválení zákona na odvrátenie odstávky federálnej vlády v Senáte a jeho postúpení prezidentovi. Stav v tejto správe zodpovedá hlasovaniu, nie samostatne overenému podpisu.",
+          "impact": "Rozdiel medzi schválením v Kongrese a nadobudnutím účinnosti je podstatný pre úrady, ich dodávateľov aj pre publikovanie federálnych štatistík.",
+          "sources": [
+            {
+              "label": "AP: priebeh hlasovania",
+              "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Cez víkend zosilnie meteorický roj Geminidy",
+          "body": "NASA uvádza vrchol v noci z nedele 13. na pondelok 14. decembra; meteory môžu byť viditeľné po celej oblohe. Americká meteorická spoločnosť uvádza zvýšenú aktivitu už počas víkendu. NASA pridáva krátky videonávod.",
+          "impact": "Ak je jasno, skús miesto mimo pouličných lámp a nechaj oči zvyknúť si na tmu. Nepotrebuješ ďalekohľad; dôležitejší je široký výhľad.",
+          "sources": [
+            {
+              "label": "NASA: videonávod na december",
+              "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+            },
+            {
+              "label": "American Meteor Society: Geminidy 2026",
+              "url": "https://static.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
