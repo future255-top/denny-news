@@ -815,6 +815,257 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Nasdaq mení zloženie indexu, Slovensko cestovné poriadky",
+      "summary": "17 tém za sobotu 12. decembra. Nasdaq zverejnil kompletnú výmenu v Nasdaq‑100, Bitcoin cez víkend posilnil a parlament schválil novú úpravu Trestného zákona. Americké akciové burzy mali v sobotu zatvorené, preto sú najnovšie akciové čísla z piatka; budúce udalosti sú označené ako kalendár.",
+      "stories": [
+        {
+          "category": "Trhy",
+          "title": "Do Nasdaq‑100 pribudnú Anthropic a GM, CoreWeave vypadne",
+          "body": "Nasdaq zverejnil kompletnú výmenu po piatkovom zatvorení, v sobotu slovenského času. Pred otvorením trhu 21. decembra pribudnú Anthropic, General Motors, Hilton, Kimberly‑Clark a Medline. Odídu Alnylam, CoreWeave, DexCom, Microchip Technology a Old Dominion Freight Line.",
+          "impact": "Fondy sledujúce index upravia portfóliá. Vyšší objem pri výmene sám osebe nehovorí nič o tržbách alebo zisku dotknutých spoločností.",
+          "sources": [
+            {
+              "label": "Nasdaq",
+              "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Piatkový odraz nezmazal týždenné straty v USA",
+          "body": "S&P 500 končil 11. decembra na 7 066,17 bodu (+0,28 % proti štvrtku, −3,16 % od predchádzajúceho piatka). Nasdaq‑100 uzavrel na 26 312,85 (+1,28 % za deň, −2,17 % za týždeň). Ide o uzatváracie hodnoty indexov, nie CFD.",
+          "impact": "Technologický index v piatok stúpol výraznejšie než širší trh, ale obidva zostali pod úrovňou zo 4. decembra. Pre pondelok je užitočné sledovať, či odraz potiahnu aj ďalšie sektory.",
+          "sources": [
+            {
+              "label": "FRED: S&P 500",
+              "url": "https://fred.stlouisfed.org/series/SP500"
+            },
+            {
+              "label": "FRED: Nasdaq‑100",
+              "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin v sobotu skončil nad 48 000 USD",
+          "body": "Na Coinbase Exchange bola posledná cena hodinového intervalu končiaceho o polnoci slovenského času 48 026,69 USD, oproti 46 751,01 USD v rovnakom intervale v piatok. Zmena je +2,73 % na páre BTC/USD.",
+          "impact": "Krypto sa obchoduje aj cez víkend. Ide o ceny z jednej burzy a konkrétneho časového rezu, nie o globálnu uzatváraciu cenu.",
+          "sources": [
+            {
+              "label": "Coinbase Exchange: hodinové dáta",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-11T22:00:00Z&end=2026-12-12T23:00:00Z"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Google podľa Forbes pozastavil prácu s Mercorom",
+          "body": "TechCrunch 12. decembra nadviazal na zistenie Forbes, že Google pozastavil spoluprácu s dodávateľom tréningových dát Mercor. Google správu nekomentoval. Zdroje Forbes tvrdia, že rozhodnutie nesúviselo s čínskymi zákazníkmi Mercoru; spoločnosť odmietla obvinenia, že pomáhala kopírovať schopnosti amerických modelov.",
+          "impact": "Pri porovnávaní dodávateľov dát sa oplatí preveriť pôvod datasetov, práva na ich použitie a dostupnosť náhradného dodávateľa.",
+          "sources": [
+            {
+              "label": "Forbes",
+              "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Anthropic vydal tri správy o prístupnosti Claude",
+          "body": "Anthropic 12. decembra zverejnil tri novembrové hodnotenia: pre desktopový Claude Enterprise, desktopový Claude for Government a jeho administrátorskú konzolu. Posudzovaný bol okrem iného súlad s kritériami WCAG 2.2 úrovní A a AA.",
+          "impact": "Firmy môžu pri výbere nástroja porovnať konkrétne zistenia a doplniť ich vlastným testom ovládania klávesnicou alebo čítačkou obrazovky. Zverejnenie správy samo osebe neznamená úplný súlad.",
+          "sources": [
+            {
+              "label": "Anthropic Trust Center",
+              "url": "https://trust.anthropic.com/updates"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Britská agentúra pre fúziu po incidente obnovuje IT služby",
+          "body": "UK Atomic Energy Authority 12. decembra oznámila, že incident dostala pod kontrolu a postupne obnovuje prevádzku. Časť služieb Microsoftu preventívne odstavila. Podľa agentúry zostali prevádzkové pracoviská bezpečné; dosah incidentu ešte posudzovala.",
+          "impact": "Aj keď samotná prevádzka pokračuje, výpadok bežnej komunikácie môže spomaliť prácu. Firmy by mali mať náhradný spôsob kontaktu mimo hlavného pracovného účtu.",
+          "sources": [
+            {
+              "label": "UKAEA: oznámenie z 12. decembra",
+              "url": "https://www.ukaea.org/news/incident-update-12/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "PayPal sa rozširuje do splátok v Apple Pay v USA",
+          "body": "AppleInsider 12. decembra informoval o postupnom sprístupňovaní PayPal Pay Later v Apple Pay pre oprávnených zákazníkov v USA po oznámení z 9. decembra. PayPal uvádza, že zákazník môže požiadať priamo v Apple Wallet alebo pri platbe.",
+          "impact": "Pre PayPal je to ďalšie miesto, kde osloví zákazníka bez otvorenia vlastnej aplikácie. Rozšírenie na Slovensko oznámené nebolo.",
+          "sources": [
+            {
+              "label": "PayPal US: popis služby",
+              "url": "https://www.paypal.com/us/digital-wallet/add-pay-later-to-apple-pay"
+            },
+            {
+              "label": "AppleInsider",
+              "url": "https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Kalendár: Oracle v pondelok, Micron vo štvrtok",
+          "body": "Oracle má výsledky naplánované na 14. decembra po americkej seanse. Micron bude reportovať 17. decembra, s konferenčným hovorom o 22:30 slovenského času.",
+          "impact": "Pri Oracle sleduj rast cloudu spolu s kapitálovými výdavkami a peňažným tokom. Pri Microne napovie výhľad cien pamätí a dopytu po HBM, či sa rast AI infraštruktúry premieta aj do marží.",
+          "sources": [
+            {
+              "label": "Oracle IR",
+              "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
+            },
+            {
+              "label": "Micron IR",
+              "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Kalendár: ECB a Bank of England rozhodnú vo štvrtok",
+          "body": "Menovopolitické rozhodnutia Európskej centrálnej banky a Bank of England sú naplánované na 17. decembra. Na 18. decembra pripadá rozhodnutie Bank of Japan. Výsledok žiadneho z týchto zasadnutí ešte nie je známy.",
+          "impact": "Pri eure, libre a jene môže byť rovnako dôležitý komentár k ďalším mesiacom ako samotná zmena sadzieb.",
+          "sources": [
+            {
+              "label": "ECB: oficiálny kalendár",
+              "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.ga.html"
+            },
+            {
+              "label": "Reuters: týždeň na trhoch",
+              "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Parlament schválil novú úpravu tzv. prikrmovania",
+          "body": "Poslanci 12. decembra schválili vládnu novelu, ktorá mení podmienky trestnosti prijatia a poskytnutia nenáležitej výhody. Prezident uviedol, že o novej novele rozhodne až po tom, ako parlament zaujme stanovisko k jeho vetu pôvodnej úpravy.",
+          "impact": "Schválenie novely a rozhodnutie o vete sú dve odlišné veci. Ďalším krokom je rokovanie o vrátenom zákone, zaradené na utorok 15. decembra.",
+          "sources": [
+            {
+              "label": "STVR: postup v parlamente",
+              "url": "https://spravy.stvr.sk/spravy-po-minute/parlament-po-odhlasovani-uzneseni-a-novely-trestneho-zakona-prerusil-aktualnu-61-schodzu/"
+            },
+            {
+              "label": "STVR: stanovisko prezidenta",
+              "url": "https://spravy.stvr.sk/spravy-po-minute/prezident-peter-pellegrini-rozhodne-o-novele-trestneho-zakona-az-potom-ako-parlament-zaujme-stanovisko-k-jeho-vetu-prvej-novely/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "V nedeľu sa menia odchody vlakov aj spojov IDS BK",
+          "body": "ZSSK v sobotu pripomenula, že od 13. decembra platí nový grafikon diaľkových, medzinárodných aj osobných vlakov. V Bratislavskom kraji sa obnovuje linka R55 medzi Bratislavou‑Novým Mestom a Trnavou, pri vybraných spojoch až po Nitru.",
+          "impact": "Pred dnešnou alebo pondelkovou cestou si skontroluj konkrétny spoj. Na niektorých úsekoch vrátane časti Záhoria naďalej platia obmedzenia.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026121200000095"
+            },
+            {
+              "label": "IDS BK: zmeny spojov",
+              "url": "https://www.idsbk.sk/oznamy/24zuq001nw51d/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Trump podpísal dočasné financovanie federálnych úradov",
+          "body": "Biely dom potvrdil, že Donald Trump 12. decembra podpísal H.R. 1520. Dočasné financovanie ostatných federálnych úradov predlžuje do 19. marca 2027, vybrané oblasti vrátane záležitostí veteránov dostali celoročné rozpočtové krytie.",
+          "impact": "Bezprostredné riziko rozpočtovej odstávky pominulo, no pri časti úradov sa Kongres musí k financovaniu vrátiť v marci.",
+          "sources": [
+            {
+              "label": "Biely dom: podpis zákona",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Puigdemont sa po deviatich rokoch vrátil do Španielska",
+          "body": "Bývalý katalánsky líder Carles Puigdemont sa 12. decembra vrátil z belgického exilu po uplatnení amnestie. Oznámil, že 17. decembra predstaví plány na oživenie hnutia za nezávislosť.",
+          "impact": "Návrat dáva katalánskej otázke novú politickú váhu. O tom, či sa pretaví do konkrétneho kroku, viac napovie štvrtkový plán.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/catalan-separatist-puigdemont-heads-back-spain-belgian-exile-after-amnesty-2026-12-12/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Costa pozval Zelenského do Bruselu po návrhu prímeria",
+          "body": "Predseda Európskej rady António Costa 12. decembra privítal možnosť sviatočného prímeria a pozval Volodymyra Zelenského na štvrtkové rokovanie do Bruselu. Zelenskyj v sobotňajšom rozhovore pre Sky News podporil myšlienku dočasného prímeria.",
+          "impact": "Sobotný posun je diplomatický. Podpora návrhu ešte neznamená, že je trvalé prímerie dohodnuté alebo že sa dočasná dohoda už dodržiava.",
+          "sources": [
+            {
+              "label": "Reuters cez Arab News",
+              "url": "https://arabnews.maestronewsroom.com/world/eu-chief-says-ukraine-holiday-truce-an-opportunity-for-diplomacy-3016222"
+            },
+            {
+              "label": "Sky News: rozhovor",
+              "url": "https://news.sky.com/story/trump-zelenskyy-putin-ukraine-latest-live-updates-12541713?postid=10037500"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Pred G20 USA avizujú rokovania s Čínou a podpis dohody s Vietnamom",
+          "body": "Biely dom 12. decembra podľa AP oznámil, že Donald Trump sa počas summitu v Miami stretne so Si Ťin‑pchingom a očakáva podpis obchodnej dohody s Vietnamom. Detaily vietnamskej dohody neuviedol.",
+          "impact": "Pre firmy s ázijskými dodávateľmi budú podstatné konkrétne colné podmienky a prípadné predĺženie dočasného obchodného prímeria USA a Číny.",
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Izrael mení veľvyslanca vo Washingtone",
+          "body": "Nový izraelský premiér Gadi Eisenkot 12. decembra oznámil, že veľvyslancom v USA bude Ron Prosor, doterajší veľvyslanec v Nemecku. Nahradí Yechiela Leitera, ktorý oznámil odchod po výmene vlády.",
+          "impact": "Ide o jednu z prvých viditeľných personálnych zmien v zahraničnej politike nového kabinetu. Sama osebe nemení existujúce dohody s USA.",
+          "sources": [
+            {
+              "label": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/eisenkot-taps-veteran-diplomat-as-new-ambassador-to-us-after-netanyahu-appointee-quits/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Irán znova obmedzil chod úradov a škôl pre nedostatok energie",
+          "body": "Irán 12. decembra druhýkrát za týždeň zatvoril školy a verejné inštitúcie v snahe znížiť spotrebu energie a obmedziť šírenie chrípky. Časť škôl v Teheráne a ďalších oblastiach prešla na dištančnú výučbu.",
+          "impact": "Opakované zatváranie ukazuje, že problém s energiou zasahuje bežné služby aj mimo priemyslu. Víkendové správy samy neurčujú cenu ropy pri otvorení trhu.",
+          "sources": [
+            {
+              "label": "Al Jazeera: sobotňajšie potvrdenie",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites"
+            },
+            {
+              "label": "Reuters: rozsah opatrení",
+              "url": "https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
