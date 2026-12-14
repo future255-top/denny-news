@@ -1066,6 +1066,193 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "G20, bezpečnosť AI a neistota na technologických trhoch",
+      "summary": "Spravodajské obdobie 13. decembra 2026; burzy: posledná seansa 11. decembra. Dnes sleduj G20, obchodné rokovania a otvorenie technologických trhov. 15 tém, skrátené vydanie; niektoré zdroje dostupné iba ako súhrny, primárne výskumné dokumenty a video neboli overené. Trhové snímky nie sú živé kotácie.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Austrália žiada ľudskú kontrolu nad AI",
+          "body": "Anthony Albanese rokoval s predstaviteľmi OpenAI, Anthropic a Alphabetu o kybernetickej ochrane. OpenAI uviedla, že nenašla spojenie svojich modelov s nedávnymi útokmi.",
+          "impact": "Pre podniky je dôležitá kontrola oprávnení agentov a spolupráca s bezpečnostnými tímami.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Británia chce medzinárodné štandardy AI",
+          "body": "Andy Burnham chce počas britského predsedníctva G20 presadzovať transparentnosť a nezávislé overovanie pokročilých modelov.",
+          "impact": "Spoločné pravidlá by mohli zjednodušiť audit modelov; dohoda zatiaľ nie je uzavretá.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Kashkari nevidí plošnú AI bublinu",
+          "body": "Predstaviteľ Fedu v nedeľnom rozhovore poukázal na produktívne využitie AI, ale pripustil chybné investície.",
+          "impact": "Ide o jeho hodnotenie, nie dôkaz primeraného ocenenia akcií. Výnosy projektov treba posudzovať individuálne.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Prieskum používateľov Claude upozorňuje na závislosť",
+          "body": "Nedeľný prehľad Frontier Wire odkazuje na správy o prieskume približne pol milióna používateľov Claude. Respondenti vyjadrovali obavy z nadmerného spoliehania sa na AI.",
+          "impact": "Pri zavádzaní agentov je vhodné merať aj schopnosť človeka samostatne kontrolovať výstupy. Primárny prieskum nebol samostatne overený.",
+          "sources": [
+            {
+              "label": "thefrontierwire.com",
+              "url": "https://thefrontierwire.com/ai-news/day/2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Bitcoin rieši budúcnosť kryptografie",
+          "body": "WSJ informuje o spolupráci vývojárov a finančných spoločností pri vývoji odolnejšieho podpisovania transakcií. Spornou otázkou je osud starých mincí.",
+          "impact": "Technická migrácia môže vyvolať konflikt medzi bezpečnosťou a vlastníckymi právami. Návrhy ešte nie sú prijaté.",
+          "sources": [
+            {
+              "label": "www.wsj.com",
+              "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Piatková seansa: Nasdaq sa zotavil",
+          "body": "11. decembra Nasdaq +1,1 % na 23 587,96, S&P 500 +0,3 % na 7 066,17, Dow −0,3 % na 48 993,88. Za týždeň S&P 500 stratil 3,2 %.",
+          "impact": "Piatkový rast nevymazal týždenné straty. Ide o poslednú riadnu americkú seansu pred víkendom.",
+          "sources": [
+            {
+              "label": "apnews.com",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Polovodiče sa odrazili",
+          "body": "Reuters uvádza piatkový rast polovodičového indexu o 4,2 % a Nvidie o 1,4 %, ktorá však za týždeň stratila vyše 8 %.",
+          "impact": "Výrazné denné pohyby poukazujú na neistotu okolo návratnosti AI investícií.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa prudko zlacnela",
+          "body": "Brent v piatok klesol približne o 6 %. Reuters pripisuje pohyb ústupu geopolitickej rizikovej prirážky.",
+          "impact": "Lacnejšia energia môže pomôcť dopravcom a zmierniť cenové tlaky, ale situácia zostáva citlivá na dodávky.",
+          "sources": [
+            {
+              "label": "www.fidelity.com",
+              "url": "https://www.fidelity.com/news/article/default/202612111831RTRSNEWSCOMBINED_L6N47M177_1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato sa v piatok zotavovalo",
+          "body": "Reuters 11. decembra zaznamenal zotavenie zlata pri slabšom dolári a nižších výnosoch, napriek smerovaniu k týždennej strate. Sekundárny prehľad Strong Tower uvádza futures settlement 3 753,40 USD (+0,20 %).",
+          "impact": "Spot a futures nie sú rovnaké kotácie; presnú spotovú záverečnú cenu neuvádzame.",
+          "sources": [
+            {
+              "label": "strongtoweradvisors.net",
+              "url": "https://strongtoweradvisors.net/market-commentary/2026-12-11"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa držal okolo 48-tisíc dolárov",
+          "body": "Motley Fool v nedeľu o 17:04 EST uvádzal mierne zotavenie pri stále slabej ochote riskovať. Coinucation o 07:00 UTC uvádzal 48 506 USD a +2 % za 24 hodín.",
+          "impact": "Kryptomeny obchodujú aj cez víkend; ranná snímka nie je denná záverečná cena.",
+          "sources": [
+            {
+              "label": "www.fool.com",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Austrálske firmy znášajú následky výpadkov",
+          "body": "Woolworths podľa Reuters vyčíslil výpadok tržieb na 180 miliónov austrálskych dolárov. Bunnings oznámil ďalší neoprávnený prístup k zákazníckym údajom.",
+          "impact": "Prevádzková odolnosť a ochrana údajov majú priamy finančný význam. Príčina útokov nie je potvrdená ako AI.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Vietnam a americké clá",
+          "body": "Americký obchodný predstaviteľ oznámil plán Vietnamu zrušiť clá na americké priemyselné tovary.",
+          "impact": "Výsledné podmienky a implementácia môžu ovplyvniť dodávateľské reťazce; oznámenie nie je potvrdením účinnosti.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "G20: obchodné rokovania USA a Číny",
+          "body": "Reuters 13. decembra uvádza očakávané rokovania o predĺžení obchodného prímeria, ktoré má vypršať 10. januára.",
+          "impact": "Výsledok môže ovplyvniť clá a technologický obchod. Predĺženie zatiaľ nie je dohodnuté.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Diplomatické stretnutia na G20",
+          "body": "Donald Trump v nedeľu oznámil plán rokovaní s lídrami Francúzska a Talianska a saudskoarabským ministrom obrany.",
+          "impact": "Konkrétne výsledky ani podrobný program zatiaľ neboli zverejnené.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Protesty v Izraeli",
+          "body": "Reuters informuje o tisícoch demonštrantov proti novej vláde v Tel Avive a zatknutiach počas protestov.",
+          "impact": "Udalosť signalizuje vnútropolitické napätie; ďalší vývoj nie je istý.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
