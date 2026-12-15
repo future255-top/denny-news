@@ -1253,6 +1253,233 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI preberá prácu na obrazovke, Oracle prekonal výhľad",
+      "summary": "Vydanie z 15. decembra prináša 16 správ za pondelok 14. decembra 2026: od nových AI agentov a výpadku Azure po výsledky Oracle, pokles Wall Street a rokovania G20.",
+      "stories": [
+        {
+          "category": "Biznis",
+          "title": "Oracle prekonal vlastný výhľad o takmer miliardu dolárov",
+          "body": "Oracle vykázal za druhý kvartál fiškálneho roka 2027 tržby 22,1 mld. USD (+38 % medziročne). Cloudová infraštruktúra priniesla 10 mld. USD (+146 %), k čomu pomohlo skoršie sprevádzkovanie kapacity. Akcia pred zverejnením výsledkov zavrela na 98,60 USD (+1,46 %).",
+          "impact": "Na ďalší kvartál firma očakáva tržby 23,38 až 24,07 mld. USD. Tvrdí, že investície cez FY30 má financované, ale výslovne mimo refinancovania existujúceho dlhu.",
+          "sources": [
+            {
+              "label": "Výkaz Oracle pre SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+            },
+            {
+              "label": "Ceny ORCL",
+              "url": "https://stockanalysis.com/stocks/orcl/history/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "OpenAI uviedla hlasové ovládanie počítača Skydive",
+          "body": "Skydive v ChatGPT pre macOS sleduje obrazovku a na hlasové či písané pokyny kliká, píše alebo prechádza medzi aplikáciami. Používateľ môže počas úlohy zasiahnuť.",
+          "impact": "Pri štarte je určený pre Business Premium globálne a osobné Pro mimo EHP, Spojeného kráľovstva a Švajčiarska. Pre osobné Pro na Slovensku ani pre Windows štart ešte neplatí.",
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Google spája e-maily, kalendár a vybavovanie úloh v Gemini",
+          "body": "Nová karta Agent drží priebežnú konverzáciu a vie z pripojených aplikácií upozorniť napríklad na konflikt v kalendári či dôležitý e-mail. Google ju nasadil v USA, Kanade, Austrálii a Južnej Kórei.",
+          "impact": "Nové schopnosti Gemini Live majú širšiu jazykovú dostupnosť. Tá však neznamená, že plná karta Agent je už dostupná na Slovensku.",
+          "sources": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "DeepSeek zrýchľuje úlohy, pri ktorých model používa nástroje",
+          "body": "DeepSeek vydal V4.1-Flash-1214. Model môže nezávislé volania nástrojov vykonať naraz a podľa vlastných testov tak skrátil niektoré kódovacie a dlhšie úlohy pri podobnej dĺžke odpovedí.",
+          "impact": "Pri skúške v praxi porovnávaj čas dokončenia celej úlohy aj správnosť výsledku, nie len rýchlosť generovania textu.",
+          "sources": [
+            {
+              "label": "DeepSeek dokumentácia",
+              "url": "https://api-docs.deepseek.com/news/news261214/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Apple rozširuje Siri AI a pridáva zvislé karty do Safari",
+          "body": "Apple sprístupnil aktualizácie 27.3. Siri AI zvláda viac úloh medzi aplikáciami Apple, Safari dostalo zvislé karty a Zdravie prepracované rozhranie.",
+          "impact": "Dostupnosť Siri AI závisí od zariadenia a jazyka. Samotné číslo aktualizácie nezaručuje rovnaké funkcie pre každého.",
+          "sources": [
+            {
+              "label": "Apple Newsroom",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Claude vytvorí vlastný widget pre telefón",
+          "body": "Anthropic sprístupnil beta tvorbu widgetov pre domovskú obrazovku iPhonu, iPadu a Androidu. Funkcia je pre plány Pro, Max a Ultra; widget možno použiť napríklad na najbližšie schôdzky či prehľad úloh.",
+          "impact": "Vytváranie aj obnovovanie widgetu sa započítava do limitov Claude. Má zmysel začať tým, čo naozaj kontroluješ každý deň.",
+          "sources": [
+            {
+              "label": "Anthropic",
+              "url": "https://claude.com/resources/articles/make-widgets"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Výpadok Azure zasiahol databázy vo viacerých regiónoch",
+          "body": "Microsoft zmiernil približne 11-hodinový výpadok úložísk Azure, ktorý pokračoval do pondelkového rána. Problémy hlásili aj služby MongoDB Atlas a Snowflake v dotknutých regiónoch. Microsoft v prvotnom vyšetrovaní nenašiel známky kybernetického incidentu.",
+          "impact": "Pri pláne obnovy over, či záložný región a závislé služby skutočne prežijú rovnaký typ zlyhania.",
+          "sources": [
+            {
+              "label": "Microsoft Azure Status",
+              "url": "https://azure.status.microsoft/en-us/status/history/"
+            },
+            {
+              "label": "Computerworld",
+              "url": "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "npm určil termín pre zmenu automatického vydávania balíkov",
+          "body": "GitHub chce 28. februára 2027 ukončiť priame vydávanie balíkov npm cez tokeny, ktoré obchádzajú dvojfaktorové overenie. Priame vydávanie s dvojfaktorovým overením zostane dostupné.",
+          "impact": "Tímy s automatickým vydávaním v CI majú čas otestovať Trusted Publishing a pripraviť sa na výmenu pôvodných tokenov.",
+          "sources": [
+            {
+              "label": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "AWS formálne overil jednu vlastnosť úložiska Aurora",
+          "body": "Amazon Science ukázal dôkaz v Lean 4, že bezpečne uložené dáta zostanú v analyzovanom distribuovanom systéme zachované aj pri súčasnom zlyhaní dvoch zo šiestich úložných jednotiek v podmienkach modelu. AI pomohla vytvoriť špecifikácie a dôkazy, Lean ich skontroloval.",
+          "impact": "Je to overenie konkrétneho protokolu a predpokladov, nie všeobecná záruka dostupnosti databázy. Podobný prístup vie sprísniť kontrolu kritických dátových pravidiel.",
+          "sources": [
+            {
+              "label": "Amazon Science",
+              "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nvidia ukázala, kde sa šetrí čas pri tréningu agentov",
+          "body": "Nvidia zverejnila rozbor benchmarku MLPerf Training v6.1. Jej konfigurácia Vera Rubin s 56 akcelerátormi dosiahla cieľovú presnosť v konkrétnej post-tréningovej úlohe Qwen za 28,47 minúty.",
+          "impact": "Ide o porovnateľný výsledok jednej úlohy, nie o čas výcviku celého modelu. Pri nákupe kapacity by mali tímy merať aj cenu dosiahnutia požadovanej kvality.",
+          "sources": [
+            {
+              "label": "NVIDIA Technical Blog",
+              "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street neudržala ranný rast",
+          "body": "Tri hlavné americké akciové indexy skončili v pondelok v mínuse o viac ako 1 %. Nasdaq Composite klesol z 23 587,96 na 23 308,75 bodu (−1,18 %); Nvidia odpísala približne 3,1 %.",
+          "impact": "Pokles zasiahol viac než jednu akciu. Pri porovnávaní portfólia je vhodné oddeliť výsledky jednotlivých firiem od pohybu celého technologického sektora.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+            },
+            {
+              "label": "FRED – Nasdaq Composite",
+              "url": "https://fred.stlouisfed.org/data/NASDAQCOM"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Tesla rástla proti trhu; čínska ponuka FSD ostáva nejasná",
+          "body": "Tesla zavrela na 362,57 USD (+3,84 %). Správy z pondelka upozornili, že anglický prehľad predplatného FSD uviedol Čínu, ale miestny predajný kanál naďalej opisoval jednorazový balík.",
+          "impact": "Údaj na globálnej stránke sám osebe nepotvrdzuje plošný štart miestneho predplatného. FSD Supervised vyžaduje dohľad vodiča.",
+          "sources": [
+            {
+              "label": "Ceny TSLA",
+              "url": "https://stockanalysis.com/stocks/tsla/history/"
+            },
+            {
+              "label": "Report o čínskej ponuke",
+              "url": "https://evxnews.com/stock-watch-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Akcionári Trump Media a TAE podporili spojenie",
+          "body": "Podľa hlásenia pre SEC akcionári Trump Media v pondelok schválili vydanie akcií pre navrhovanú fúziu s TAE Technologies a firma oznámila aj súhlas akcionárov TAE.",
+          "impact": "Hlasovanie je krok k dokončeniu transakcie, nie potvrdenie, že už bola uzavretá alebo že technológia jadrovej fúzie je komerčne pripravená.",
+          "sources": [
+            {
+              "label": "Hlásenie pre SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926039730/djt20261214_8k.htm"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Vojna na Ukrajine rozdelila účastníkov G20 v Miami",
+          "body": "V pondelok sa na summite G20 britský premiér Andy Burnham a talianska premiérka Giorgia Meloni ohradili voči vystúpeniu Vladimira Putina o vojne na Ukrajine. Putin vystúpil cez videoprenos.",
+          "impact": "Verejné vyjadrenia ukázali rozdielne postoje; nepreukazujú dohodu o prímerí.",
+          "sources": [
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine"
+            },
+            {
+              "label": "Európska komisia – summit G20",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-299408"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Europarlament otvoril decembrové rokovania v Štrasburgu",
+          "body": "Medzi témami plenárneho týždňa sú návrhy k emisným pravidlám pre nové autá, digitálny obchod s Južnou Kóreou a pravidlá platobných služieb. Pondelok bol prvým dňom zasadnutia.",
+          "impact": "Pre automobilky a poskytovateľov platieb bude dôležité konečné znenie a výsledok hlasovaní. Zaradenie do programu ešte nemení povinnosti.",
+          "sources": [
+            {
+              "label": "Európsky parlament – program a podklady",
+              "url": "https://research.europarl.europa.eu/home/topics/plenary-session/plenary-session-december-2026.html"
+            },
+            {
+              "label": "Oficiálny kalendár zasadnutí",
+              "url": "https://data.europarl.europa.eu/en/datasets/meetings-of-the-european-parliament-year2026"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Meta testovala AI ako pomocníka pri kontrolách súkromia",
+          "body": "Meta zverejnila výsledky interného projektu, ktorý pomáha preverovať, či implementácia produktu zodpovedá pravidlám ochrany súkromia. Pri hodnotení výsledkov po úpravách dosiahla podľa vlastnej metodiky 76 % v metrike správne pozitívnych nálezov.",
+          "impact": "Výsledok platí pre hodnotený interný súbor. AI môže pomôcť triediť podnety na kontrolu, ale nenahrádza odborné posúdenie ani nepreukazuje, že našla všetky problémy.",
+          "sources": [
+            {
+              "label": "Meta Engineering",
+              "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
