@@ -1480,6 +1480,229 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Oracle vyskočil, Wall Street klesla. Google a Nvidia ukázali nové AI modely",
+      "summary": "Spravodajské obdobie: utorok 15. decembra 2026. Šestnásť overených správ. Oracle pridal 9,86 %, S&P 500 klesol o 1,30 % a slovenská novembrová inflácia dosiahla 2,4 %. Google a Nvidia predstavili modely na rozhodovanie agentov, kým nové nástroje menia úpravu hudby a dabing.",
+      "stories": [
+        {
+          "category": "Trhy",
+          "title": "Wall Street klesla aj napriek skoku Oracle",
+          "body": "15. decembra uzavrel S&P 500 na 6 893,46 bodu (−1,30 %), Nasdaq Composite na 23 106,43 (−0,87 %) a Dow Jones na 47 713,51 (−1,62 %). Reuters medzi slabými časťami trhu uviedol energetiku a financie; Nvidia podľa historických kurzov klesla o 3,56 % na 119,22 USD.",
+          "impact": "Výsledok jednej veľkej firmy sa nepreniesol na celý trh. Pri AI akciách má zmysel sledovať aj to, či sa rast rozširuje mimo niekoľkých titulov.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.lse.co.uk/news/us-stocks-oracle-jumps-but-us-stocks-close-down-as-energy-shares-weigh-jodc4w41ndgsvyf.html"
+            },
+            {
+              "label": "Historické kurzy NVDA",
+              "url": "https://stockanalysis.com/stocks/nvda/history/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Oracle po výsledkoch vzrástol o 9,86 %",
+          "body": "Oracle 15. decembra uzavrel na NYSE na 108,32 USD, oproti 98,60 USD deň predtým. Bol to prvý riadny obchodný deň po oznámení kvartálnych výsledkov: tržby z cloudovej infraštruktúry dosiahli približne 10 mld. USD, medziročne +146 %.",
+          "impact": "Rast cloudových tržieb potešil trh, ale pri ďalšom kvartáli sa oplatí sledovať aj kapitálové výdavky a prevádzkový cash flow.",
+          "sources": [
+            {
+              "label": "Historické kurzy ORCL",
+              "url": "https://stockanalysis.com/stocks/orcl/history/"
+            },
+            {
+              "label": "Oracle / SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Cloudflare po veľkej AI dohode pridal 10,27 %",
+          "body": "Akcia NET uzavrela 15. decembra na 343,54 USD, oproti 311,54 USD v pondelok. Firma deň predtým predstavila sedemročnú zmluvu za viac než 8,6 mld. USD na výpočtovú infraštruktúru založenú na CPU pre nemenovanú americkú AI firmu. Odhaduje dodatočné kapitálové výdavky asi 2,3 mld. USD.",
+          "impact": "Hodnota kontraktu nie je okamžitá tržba. Dôležité bude tempo nábehu služieb, investície a závislosť od jedného veľkého zákazníka.",
+          "sources": [
+            {
+              "label": "Cloudflare",
+              "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+            },
+            {
+              "label": "Historické kurzy NET",
+              "url": "https://stockanalysis.com/stocks/net/history/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americké výrobné ceny medzimesačne klesli, medziročne stále rástli",
+          "body": "BLS 15. decembra zverejnil novembrový index cien výrobcov pre konečný dopyt. Po sezónnom očistení klesol o 0,1 % oproti októbru, no oproti novembru 2025 bol vyšší o 5,7 %.",
+          "impact": "Mierny pokles za jeden mesiac nie je návrat k nízkej inflácii. PPI navyše meria ceny výrobcov, nie účty domácností.",
+          "sources": [
+            {
+              "label": "Bureau of Labor Statistics",
+              "url": "https://www.bls.gov/ppi/detailed-report/ppi-detailed-report-november-2026.pdf"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Brent aj WTI uzavreli na najnižšej úrovni od augusta",
+          "body": "Podľa Reuters sa 15. decembra Brent vyrovnal na 83,17 USD a americká WTI na 76,08 USD za barel. Oba benchmarky klesli približne o 1,9 %. Obavy zo slabšieho dopytu prevážili nad rizikami pre dopravu ropy.",
+          "impact": "Trh zatiaľ prikladá väčšiu váhu dopytu než riziku výpadkov. Maloobchodné ceny palív však závisia aj od kurzu, daní a spracovateľských marží.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://uk.marketscreener.com/news/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats-ce7850dfda88f52c"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Slovenská inflácia dosiahla 2,4 %, bývanie a energie zdraželi výraznejšie",
+          "body": "Štatistický úrad 15. decembra oznámil novembrovú medziročnú infláciu 2,4 %. Bývanie a energie zdraželi o 7,6 %, kým potraviny boli medziročne lacnejšie o 3,1 %.",
+          "impact": "Celková inflácia nemusí vystihovať osobný rozpočet: domácnosti s vyšším podielom nákladov na bývanie môžu pocítiť iný vývoj než priemer.",
+          "sources": [
+            {
+              "label": "Štatistický úrad SR",
+              "url": "https://slovak.statistics.sk/wps/portal/ext/products/informationmessages/inf_sprava_detail/%21ut/p/z0/fY3LDoIwFES_hmVzC0jBJZiIoDExxIjdmCtcFdGWR9Po39svcDVzkskZkFCDVGi7O5pOK3w5PktxOcRFkmV-ynm2C3lRbqv9ZrUO8mMEFSkoQf4fOUv3HEeZgmy0MvQxUOvrjA9GinXqxrA3HndFT2_3bBWxeZjQfj1uZzK9y4Ywpigi1sQUsEXIfYYiSliboFiKsBUhb2Ho89MPf841kg%21%21/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gemini Decision 2 triedi požiadavky bez písania odpovedí",
+          "body": "Google 15. decembra predstavil Gemini Decision 2, model určený na výber z vopred daných možností. Vo firemnej ukážke rozdeľoval nahrávky zákazníckych hovorov medzi fakturáciu, IT, doručovanie a predaj bez samostatného prepisu.",
+          "impact": "Na triedenie tiketov sa dá merať presnosť a rýchlosť priamo. Nesprávne zatriedené a nejednoznačné prípady by mali ísť na človeka.",
+          "sources": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Nvidia vydala otvorený 8-miliardový model na rozhodovanie agentov",
+          "body": "Nvidia 15. decembra sprístupnila Nemotron 3.5 Decision 8B. Model vyberá kategóriu, odhaduje pravdepodobnosť odpovede áno alebo nie a hodnotí vstupy podľa zadanej škály. Váhy sú dostupné na Hugging Face.",
+          "impact": "Samostatný menší model sa dá otestovať na prideľovanie úloh alebo eskaláciu. Pred pripojením k reálnym akciám treba zmerať, ako spoľahlivo skóre rozlišuje neisté prípady.",
+          "sources": [
+            {
+              "label": "NVIDIA Technical Blog",
+              "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+            },
+            {
+              "label": "Karta modelu NVIDIA",
+              "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Databricks chce nachádzať opakované chyby AI agentov v prevádzke",
+          "body": "Databricks 15. decembra ukázal funkciu Issue Detection v MLflow. Po nájdení vzoru chýb možno vytvoriť hodnotiace pravidlo, zmerať výskyt v minulých záznamoch a sledovať vzorku nových behov.",
+          "impact": "Tím môže zistiť, či oprava naozaj znižuje konkrétnu chybu, napríklad nesprávne smerovanie požiadaviek, namiesto sledovania jediného priemerného skóre.",
+          "sources": [
+            {
+              "label": "Databricks",
+              "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Lyria 4 vo Flow Music vie vymeniť nástroj bez prerábania celej skladby",
+          "body": "Google 15. decembra spustil Lyria 4 vo Flow Music. Model dokáže vychádzať z nahratej melódie, meniť jednotlivé zvukové stopy a prekladať text so zachovaním melódie. Dostupnosť nahrávania vokálov sa líši podľa regiónu.",
+          "impact": "Pri znelke alebo hudbe ku krátkemu videu možno zachovať schválený motív a skúsiť iba iné bicie, nástroj alebo dĺžku konkrétneho úseku.",
+          "sources": [
+            {
+              "label": "Google Flow Music",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "ElevenLabs pridáva k dabingu aj spev",
+          "body": "ElevenLabs 15. decembra predstavil Dubbing v2.5. Podľa firmy prenáša charakter hlasu do viac ako 90 jazykov a spracuje aj pasáže, kde sa strieda reč a spev.",
+          "impact": "Lokalizácia krátkeho videa môže získať jeden spoločný postup pre dialóg aj pesničku. Pred zverejnením má zmysel skontrolovať výslovnosť, načasovanie a práva k použitým hlasom.",
+          "sources": [
+            {
+              "label": "ElevenLabs",
+              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Trimble dohodol predaj logistickej divízie za 2,2 mld. USD",
+          "body": "Trimble 15. decembra ohlásil dve záväzné dohody o predaji celého segmentu Transportation & Logistics za spolu 2,2 mld. USD v hotovosti pred prípadnými úpravami. Predávané firmy vykázali približne 545 mil. USD tržieb za dvanásť mesiacov končiacich fiškálnym tretím kvartálom.",
+          "impact": "Ohlásenie ešte nie je uzavretie obchodov. Zákazníkov bude zaujímať prevádzková kontinuita a investorov to, ako Trimble použije výnos.",
+          "sources": [
+            {
+              "label": "Trimble / SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/trimbletodivesttlpressrele.htm"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Slovensko pripravuje generátory pre tri ukrajinské oblasti",
+          "body": "Slovenský rezort diplomacie 15. decembra informoval o telefonáte Juraja Blanára s Andrijom Sybihom. Generátory pre Sumskú, Chmeľnyckú a Vinnyckú oblasť zabezpečuje SAMRS; dodanie sa plánuje do konca roka.",
+          "impact": "Ide o ohlásenú zimnú pomoc, nie potvrdené doručenie. Ďalším overiteľným krokom bude odovzdanie techniky.",
+          "sources": [
+            {
+              "label": "Ministerstvo zahraničných vecí SR",
+              "url": "https://www.mzv.sk/pressreleasedetail?articleId=61114730&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0"
+            },
+            {
+              "label": "TASR",
+              "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026121500000607"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ predbežne uzavrela ďalšie kapitoly s Čiernou Horou a Albánskom",
+          "body": "Na konferenciách 15. decembra Čierna Hora predbežne uzavrela kapitoly finančných služieb a dopravy (celkom 27). Albánsko predbežne uzavrelo duševné vlastníctvo a rybolov s akvakultúrou (celkom šesť).",
+          "impact": "Je to konkrétny posun v rokovaniach, nie dátum vstupu. Predbežne uzavreté kapitoly ešte neznamenajú členstvo.",
+          "sources": [
+            {
+              "label": "Rada EÚ – Čierna Hora",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/"
+            },
+            {
+              "label": "Rada EÚ – Albánsko",
+              "url": "https://www.consilium.europa.eu/it/meetings/international-ministerial-meetings/2026/12/15/albania/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Deklarácia z Doralu kladie dôraz na energiu, siete a odolné dodávky",
+          "body": "Biely dom 15. decembra zverejnil deklaráciu zo summitu G20 v Dorale. Text vyzýva na diverzifikáciu dodávateľských reťazcov, bezpečné námorné trasy a odolné elektrické siete. Pri jadrovej energii výslovne rozlišuje postoje krajín.",
+          "impact": "Deklarácia ukazuje priority spolupráce, ale sama o sebe neznamená schválenie nového projektu, dotácie alebo záväznej regulácie.",
+          "sources": [
+            {
+              "label": "Text deklarácie",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Sakharovovu cenu prevzali predstavitelia Medzinárodného trestného súdu",
+          "body": "Európsky parlament 15. decembra v Štrasburgu odovzdal Sakharovovu cenu Medzinárodnému trestnému súdu a jeho predstaviteľom. Pri udeľovaní vystúpili obaja podpredsedovia súdu aj jeho tajomník.",
+          "impact": "Cena je politickým a symbolickým vyjadrením podpory medzinárodnej spravodlivosti; nemení právomoci súdu.",
+          "sources": [
+            {
+              "label": "Európsky parlament – záznam ceremónie",
+              "url": "https://api.multimedia.europarl.europa.eu/documents/20125/100299761/1796886171858_I299246%5BSD-EN%5D.pdf#page=1"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
