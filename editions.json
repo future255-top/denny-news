@@ -1703,6 +1703,201 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Wall Street sa odrazila, Apple objednáva pamäte od Micronu",
+      "summary": "Spravodajské obdobie: streda 16. decembra 2026. Pätnásť overených správ. Nasdaq Composite pridal 1,48 %, Apple a Micron oznámili dohodu za približne 8,5 mld. USD a Slovensko sa priblížilo k posledným platbám z plánu obnovy. EÚ vymenovala budúceho prezidenta ECB.",
+      "stories": [
+        {
+          "category": "Trhy",
+          "title": "Wall Street sa odrazila, Nasdaq Composite pridal 1,48 %",
+          "body": "16. decembra uzavrel S&P 500 na 6 974,08 bodu (+1,17 %), Nasdaq Composite na 23 448,50 (+1,48 %) a Dow Jones na 47 916,42 (+0,43 %). Reuters pripísal časť rastu návratu kupcov do technologických a polovodičových akcií.",
+          "impact": "Rast po dvoch slabších seansách ukazuje návrat kupcov, sám však nepotvrdzuje trvalý obrat. Technologický Nasdaq v stredu rástol výraznejšie než Dow.",
+          "sources": [
+            {
+              "label": "Reuters / Euronext",
+              "url": "https://live.euronext.com/en/financial-news/us-stocks-jump-tech-us-yields-dollar-also-rise"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americký maloobchod v novembri medzimesačne stagnoval",
+          "body": "Census Bureau 16. decembra odhadol tržby maloobchodu a stravovacích služieb na 748,7 mld. USD. Po sezónnom očistení boli prakticky bez zmeny oproti októbru, medziročne stúpli o 6,2 %. Údaje nie sú očistené o infláciu.",
+          "impact": "Medziročný rast hodnoty nákupov nehovorí, o koľko viac tovaru a služieb si ľudia kúpili. Časť môže odrážať vyššie ceny.",
+          "sources": [
+            {
+              "label": "U.S. Census Bureau",
+              "url": "https://www.census.gov/retail/marts/www/marts_current.pdf?release=20261216#page=1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa vymazala utorkový pokles, Brent sa vrátil nad 86 USD",
+          "body": "Reuters 16. decembra uviedol vyrovnávaciu cenu Brentu 86,18 USD za barel (+3,62 %) a WTI 78,34 USD (+2,97 %). Medzi dôvodmi uviedol nečakaný pokles amerických zásob ropy a obavy o námornú prepravu.",
+          "impact": "Zásoby a riziko prepravy dokážu krátkodobo zmeniť smer ceny. Stredajší rast sám osebe nevyvracia obavy zo slabšieho dopytu.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://au.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-4836743"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Rast aktivity eurozóny spomalil na šesťmesačné minimum",
+          "body": "Predbežný decembrový kompozitný PMI S&P Global zverejnený 16. decembra klesol z 51,9 na 51,3. Stále bol nad hranicou 50, teda signalizoval expanziu, ale najslabšiu od júna.",
+          "impact": "Eurozóna podľa prieskumu neklesá, no slabšie tempo je signálom pre firmy, ktoré plánujú predaj, objednávky alebo nábor v prvom štvrťroku.",
+          "sources": [
+            {
+              "label": "S&P Global",
+              "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Apple a Micron rozšírili dohodu o pamätiach za 8,5 mld. USD",
+          "body": "Apple 16. decembra oznámil približne 8,5 mld. USD v priamych finančných záväzkoch vrátane nákupu pamätí z prevádzky Micronu v Manassase vo Virgínii. Akcie Micronu podľa Reuters do konca riadnej seansy stúpli približne o 7,9 %.",
+          "impact": "Apple si zazmluvnil americkú výrobu pamätí. Pre Micron je podstatný nábeh dodávok; samotný záväzok nie je tržba vykázaná v deň oznámenia.",
+          "sources": [
+            {
+              "label": "Apple",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "label": "Reuters / Euronext",
+              "url": "https://live.euronext.com/en/financial-news/us-stocks-jump-tech-us-yields-dollar-also-rise"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "STMicroelectronics rozšíril dohodu s AWS o laseroch pre dátové centrá",
+          "body": "STMicroelectronics 16. decembra oznámil ďalšiu viacročnú dohodu s AWS na dodávky laserov pre optické prepojenia. AWS získal warranty až na 13,6 mil. akcií ST, ktorých nadobúdanie je vo veľkej miere viazané na platby za produkty. ST zároveň ohlásil rozšírenie laserových kapacít o technológiu Almae.",
+          "impact": "Rast AI infraštruktúry sa prenáša aj do optických komponentov. Warranty znamenajú možné budúce zriedenie, nie okamžité vydanie všetkých uvedených akcií.",
+          "sources": [
+            {
+              "label": "STMicroelectronics – AWS dohoda",
+              "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+            },
+            {
+              "label": "STMicroelectronics – optická výroba",
+              "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "The New York Times a Google uzavreli licenčnú dohodu pre AI",
+          "body": "The Verge 16. decembra informoval o viacročnej dohode, ktorá Googlu umožňuje používať obsah The New York Times pri trénovaní modelov a používať úryvky či súhrny v AI produktoch.",
+          "impact": "Pre vydavateľov je to ďalší príklad plateného licencovania obsahu. Z dohody nevyplýva všeobecné povolenie používať spravodajské texty bez licencie.",
+          "sources": [
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "LangChain predstavil model, ktorý hodnotí celé behy AI agentov",
+          "body": "LangChain 16. decembra predstavil raven-1. Podľa firmy pri vyhodnocovaní najskôr prejde celý záznam behu a náročnejší model potom posúdi vybrané časti. Opísaná metóda má zvládnuť záznamy do piatich miliónov tokenov.",
+          "impact": "Pri dlhšej automatizácii možno skúmať, v ktorom kroku vznikla chyba, nie iba hodnotiť konečnú odpoveď. Výsledky testov uvádza samotný dodávateľ.",
+          "sources": [
+            {
+              "label": "LangChain",
+              "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nvidia ukázala podpisované balíky pre rozšírenia AI agentov",
+          "body": "Nvidia 16. decembra opísala distribúciu vybraných rozšírení cez podpísané balíky vo formáte OCI. Tím si pri prevzatí môže overiť vydavateľa aj to, či obsah zodpovedá schválenej verzii.",
+          "impact": "Pri pracovných agentoch má zmysel nasadzovať konkrétnu overenú verziu z interného úložiska. Podpis overuje pôvod a integritu, nie bezchybnosť obsahu.",
+          "sources": [
+            {
+              "label": "NVIDIA Technical Blog",
+              "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nvidia ukázala lokálny opis obrazu z kamery na Jetson",
+          "body": "V prehľade zo 16. decembra Nvidia ukázala projekty s otvorenými modelmi na zariadeniach Jetson. Jeden z nich pomocou Cosmos 3 Edge opisuje obraz z kamery lokálne na doske Jetson Orin Nano Super.",
+          "impact": "Keď obraz netreba posielať do cloudu, dá sa lepšie kontrolovať jeho spracovanie. Pri nasadení však treba overiť rýchlosť a presnosť na vlastnom zariadení.",
+          "sources": [
+            {
+              "label": "NVIDIA Technical Blog",
+              "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Pablo Hernández de Cos bude viesť ECB od februára",
+          "body": "Európska rada 16. decembra vymenovala Pabla Hernándeza de Cosa za budúceho prezidenta ECB. Christine Lagarde vystrieda 8. februára 2027. Do Výkonnej rady ECB lídri vymenovali aj Laurence Boone a Markusa Brunnermeiera.",
+          "impact": "Personálne rozhodnutie určuje, kto povedie centrálnu banku, ale samo osebe nemení aktuálne sadzby ani nepredurčuje najbližšie hlasovania.",
+          "sources": [
+            {
+              "label": "Európska rada",
+              "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Slovensko sa priblížilo k posledným dvom platbám z plánu obnovy",
+          "body": "Úrad podpredsedu vlády 16. decembra oznámil legislatívne riešenie, voči ktorému podľa úradu Európska komisia nemá výhrady. Umožňuje pokračovať pri dvoch platbách za viac ako miliardu eur. Príslušné orgány Komisie sa nimi majú zaoberať 17. decembra.",
+          "impact": "Ide o postup v schvaľovaní, nie potvrdenie, že peniaze už prišli. Rozhodujúce bude rozhodnutie o platbe a následné vyplatenie.",
+          "sources": [
+            {
+              "label": "Plán obnovy SR",
+              "url": "https://www.planobnovy.sk/aktuality/slovensko-smeruje-k-vyplateniu-poslednych-platieb-z-planu-obnovy/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ a India podpísali dohodu o pridružení k Horizontu Európa",
+          "body": "Po rokovaní v Bruseli 16. decembra lídri privítali podpis dohody o indickom pridružení k programu Horizont Európa a spustenie finančného balíka 500 mil. eur na podporu dekarbonizácie Indie.",
+          "impact": "Výskumným tímom sa otvára priestor na spoločné projekty. Podmienky účasti budú závisieť od konkrétnych výziev.",
+          "sources": [
+            {
+              "label": "Spoločné vyhlásenie EÚ a Indie",
+              "url": "https://www.consilium.europa.eu/pl/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ určila legislatívne priority na rok 2027",
+          "body": "Na rokovaní 16. decembra lídri prerokovali nové spoločné priority troch inštitúcií EÚ pre rok 2027. Pri kontrole plánu One Europe, One Market uviedli 13 dohôd Rady a Parlamentu o kľúčových legislatívnych návrhoch od jeho spustenia.",
+          "impact": "Pre firmy má význam sledovať konkrétne prijaté predpisy a termíny účinnosti. Spoločná deklarácia sama nepridáva povinnosti.",
+          "sources": [
+            {
+              "label": "Európska rada – výsledky rokovania",
+              "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Združenie krajských miest K8 povedie Ján Nosko",
+          "body": "TASR 16. decembra informovala, že novým predsedom K8 je primátor Banskej Bystrice Ján Nosko. Na stretnutí v Žiline zástupcovia miest zdôraznili, že mestá majú mať aj v ďalšom programovom období priamy vplyv na rozhodovanie o svojich zdrojoch.",
+          "impact": "Je to požiadavka samospráv do rokovaní o budúcich programoch, nie schválené nové financovanie krajských miest.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026121600000490"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
