@@ -1901,81 +1901,9 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Nasdaq vyskočil o 4 %, AI rieši bezpečnosť a autorské práva",
-      "summary": "Spravodajské obdobie: 17.12.2026 (Europe/Bratislava). Hlavné témy: prudký odraz čipových akcií, žaloba Newsweeku, incident Mercor, zvýšenie sadzieb ECB a kyberútok na Orlen. Dnes sleduj udržateľnosť odrazu akcií, ceny energií a reakcie na rozhodnutia centrálnych bánk. Obmedzenia: skrátené vydanie, niektoré AI novinky len zo sekundárnych zdrojov, presné záverečné ceny ropy a bitcoinu nepotvrdené, rozporné údaje o Microne vynechané.",
+      "title": "Nasdaq vyskočil o 4 %, ECB zvýšila sadzby a slovenská inflácia spomalila",
+      "summary": "Vydanie za štvrtok 17. decembra 2026. Americké akcie výrazne posilnili, ropa zdražela o 4 % a ECB zvýšila depozitnú sadzbu na 2,75 %. NBS upozorňuje, že slovenská novembrová inflácia 2,2 % odzrkadľuje aj dočasné zľavy na cestovné. V AI sledujeme dôsledky incidentu Mercor, žalobu Newsweeku a novinku v bezpečnostných filtroch Claude.",
       "stories": [
-        {
-          "category": "AI",
-          "title": "Anthropic pozastavuje spoluprácu s Mercorom",
-          "body": "Reuters 17. decembra sprostredkoval správu Forbes o kybernetickom incidente z konca novembra. Anthropic uviedol, že nemá dôkaz o zásahu do svojich modelov či zákazníckych dát. Rozsah incidentu nie je jasný.",
-          "impact": "Dodávatelia tréningových dát sú súčasťou bezpečnostného reťazca AI. Firmy môžu sprísniť audit externých partnerov.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "AI",
-          "title": "Newsweek žaluje OpenAI",
-          "body": "Vydavateľ podal návrh hromadnej žaloby pre údajné neoprávnené využitie článkov pri tréningu modelov. OpenAI argumentuje zákonným primeraným použitím verejne dostupných materiálov. Súd zatiaľ nerozhodol o merite sporu.",
-          "impact": "Výsledok môže ovplyvniť licenčné náklady a dostupnosť kvalitných tréningových dát pre celý sektor.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "AI",
-          "title": "Gemini smeruje k prirodzenejším rozhovorom",
-          "body": "Prehľad AI Affairs zo 17. decembra opisuje Gemini Live Duplex 1, ktorý podľa Google dokáže súčasne prijímať zvuk a obraz aj hovoriť. Výkonové tvrdenia výrobcu neboli nezávisle overené.",
-          "impact": "Takéto rozhranie môže zlepšiť asistenciu pri práci s obrazovkou alebo pri zákazníckej podpore, kde sa požiadavky menia počas rozhovoru.",
-          "sources": [
-            {
-              "label": "AI Affairs",
-              "url": "https://www.aiaffairs.com/audio/2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "AI",
-          "title": "Perplexity vstupuje do vývojárskych nástrojov",
-          "body": "Denný technologický prehľad Logic of Logic informuje o Perplexity for Engineering a nástroji CLI. Ide o ďalšieho konkurenta existujúcich programátorských agentov.",
-          "impact": "Pre tímy bude dôležité porovnať spoľahlivosť úprav kódu, integrácie, cenu a kontrolu oprávnení, nie iba výsledky benchmarkov.",
-          "sources": [
-            {
-              "label": "Logic of Logic",
-              "url": "https://logicoflogic.com/news/2026-12-17"
-            }
-          ]
-        },
-        {
-          "category": "Technológie",
-          "title": "Adobe ponúka vypnutie generatívnej AI",
-          "body": "The Neuron 17. decembra informoval o novom nastavení generatívnych funkcií Adobe. Primárna dokumentácia nebola samostatne overená.",
-          "impact": "Používatelia získavajú väčšiu kontrolu nad pracovným postupom, čo môže byť užitočné pri zákazkách s obmedzeniami použitia AI.",
-          "sources": [
-            {
-              "label": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
-            }
-          ]
-        },
-        {
-          "category": "AI",
-          "title": "Reuters hodnotí rok umelej inteligencie",
-          "body": "Nová koncoročná analýza Reuters upozorňuje na rast podnikového využitia, kybernetické riziká a nejednotnú reguláciu. Ide o retrospektívu z 17. decembra, nie o nové uvedenie modelu.",
-          "impact": "V roku 2027 bude popri schopnostiach modelov podstatná ekonomika ich nasadenia a bezpečnostné riadenie.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/technology/artificial-intelligence/ai-2026-five-surprises-that-defined-year-2026-12-17/"
-            }
-          ]
-        },
         {
           "category": "Trhy",
           "title": "Wall Street prudko rastie",
@@ -1990,61 +1918,145 @@
         },
         {
           "category": "Trhy",
-          "title": "Nvidia vedie čipový sektor",
-          "body": "Reuters uvádza rast Nvidia o 11,7 % a polovodičového indexu o 8,6 %. Sentiment podporila možnosť širšieho exportu čipov do Číny. Micron podľa Reuters klesol približne o 6 %; AP uvádza odlišný priebežný vývoj, preto jeho záverečnú zmenu neuvádzame.",
-          "impact": "Politické rozhodnutia o exporte môžu výrazne meniť očakávania tržieb výrobcov čipov.",
+          "title": "Nvidia vedie odraz čipových akcií",
+          "body": "Nvidia vo štvrtok posilnila podľa Reuters o 11,7 %. Reuters spája pohyb s návratom kupujúcich po dlhšom poklese a s debatou o amerických vývozných obmedzeniach.",
+          "impact": "Samotný pohyb neznamená, že sa pravidlá vývozu zmenili. Pre ďalšie výsledky sú dôležité oficiálne rozhodnutia o licenciách.",
           "sources": [
+            {
+              "label": "Reuters / MarketScreener",
+              "url": "https://ca.marketscreener.com/news/nasdaq-rises-4-as-ai-linked-shares-rally-euro-up-after-ecb-hike-ce7850dddc8cff23"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Brent aj WTI uzavreli o štyri percentá vyššie",
+          "body": "Brent uzavrel na 89,66 USD za barel (+4,04 %) a americká WTI na 81,51 USD (+4,05 %). Podľa Reuters ceny reagovali na obavy z narušenia dodávok po útokoch na ropné tankery.",
+          "impact": "Drahšia ropa zvyšuje náklady dopravy; dlhšie trvajúci rast by mohol brzdiť pokles inflácie.",
+          "sources": [
+            {
+              "label": "Reuters / Euronext",
+              "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "ECB zdvihla sadzby, britská banka ich nezmenila",
+          "body": "ECB 17. decembra zvýšila všetky tri kľúčové sadzby o 25 bázických bodov; depozitná stúpla na 2,75 %. Bank of England ponechala sadzbu na 4 % hlasovaním 5 : 4.",
+          "impact": "Rozdiel medzi rozhodnutiami je relevantný pre kurz eura voči libre aj pre firmy financované v oboch menách.",
+          "sources": [
+            {
+              "label": "ECB",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "label": "Bank of England",
+              "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Inflácia v eurozóne spomalila na 3,7 %",
+          "body": "Eurostat 17. decembra potvrdil novembrovú medziročnú infláciu eurozóny na 3,7 %. Energia prispela 1,63 percentuálneho bodu a služby 1,44 bodu.",
+          "impact": "Spomalenie celkového čísla neznamená, že ustúpili všetky cenové tlaky. Energia a služby vysvetľujú väčšinu rastu cien.",
+          "sources": [
+            {
+              "label": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-17122026-ap"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "NBS: slovenská inflácia klesla na 2,2 %",
+          "body": "NBS 17. decembra uviedla, že slovenská inflácia v novembri spomalila z októbrových 2,9 % na 2,2 %. Bez dočasne zníženého cestovného by podľa jej výpočtu bola približne 2,7 %.",
+          "impact": "Novembrová úľava pre domácnosti sa nemusí zopakovať: NBS očakáva, že s odznievaním zliav na dopravu sa rast cien znova zrýchli.",
+          "sources": [
+            {
+              "label": "NBS",
+              "url": "https://nbs.sk/komentare/inflacia-je-najnizsia-od-maja-2021-no-ulava-bude-len-docasna/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Mercor potvrdil bezpečnostný incident",
+          "body": "Šéf dodávateľa tréningových dát Mercor vo štvrtok potvrdil kybernetický útok. Pri správe o pozastavení spolupráce Anthropic uviedol, že nemá dôkaz o zásahu do svojich modelov alebo zákazníckych dát.",
+          "impact": "Pri nákupe tréningových dát je dôležité preveriť aj bezpečnostné procesy dodávateľa a včasné oznamovanie incidentov.",
+          "sources": [
+            {
+              "label": "Reuters: potvrdenie Mercoru",
+              "url": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/"
+            },
+            {
+              "label": "Reuters: vyjadrenie Anthropic",
+              "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Newsweek podal žalobu pre tréning AI",
+          "body": "Newsweek 17. decembra podal v New Yorku návrh hromadnej žaloby. Tvrdí, že OpenAI používala chránené texty bez povolenia pri tréningu modelov. Ide o tvrdenia žalobcu, nie rozhodnutie súdu.",
+          "impact": "Predmetom sporu je, za akých podmienok musia vývojári AI licencovať spravodajský obsah.",
+          "sources": [
+            {
+              "label": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/ip-law/newsweek-adds-to-chorus-of-outlets-suing-openai-over-scraping"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Anthropic rozšíril podnikové bezpečnostné filtre",
+          "body": "Podľa poznámok k vydaniu zo 17. decembra môžu schválené firmy ponúknuť Enterprise Frontier Safeguards vlastným oprávneným zákazníkom. Ide o betu, nie o všeobecnú dostupnosť.",
+          "impact": "Firmy zabudovávajúce Claude do svojich produktov môžu pri splnení podmienok použiť rovnakú ochranu aj pre svojich zákazníkov.",
+          "sources": [
+            {
+              "label": "Claude Platform",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Micron čaká rekordný kvartál, akcie po výsledkoch klesli",
+          "body": "Micron 17. decembra zverejnil rekordné výsledky a na ďalší kvartál očakáva tržby 68 mld. USD ± 1,5 mld. USD. Podľa Reuters akcie v obchodovaní po riadnej seanse klesli o viac než 6 %; firma upozornila na obmedzenia vývozu a slabší spotrebiteľský dopyt v Číne.",
+          "impact": "Pozornosť sa presúva od rekordných tržieb k tempu ďalšieho rastu a rozdielu medzi silným dopytom dátových centier a spotrebiteľským trhom.",
+          "sources": [
+            {
+              "label": "Micron",
+              "url": "https://micron.gcs-web.com/node/51311"
+            },
             {
               "label": "Reuters",
-              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
+              "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
             }
           ]
         },
         {
-          "category": "Trhy",
-          "title": "Zlato a striebro sa odrazili",
-          "body": "Decembrový futures kontrakt zlata na Comex uzavrel na 3 714,30 USD za uncu (+2,67 %), striebro na 43,322 USD (+4,69 %). WSJ spája pohyb s oslabením dolára a nákupmi po poklese.",
-          "impact": "Vyššie výnosy dlhopisov zostávajú potenciálnou protiváhou rastu drahých kovov.",
+          "category": "Biznis",
+          "title": "Accenture potvrdila výhľad rastu na celý rok",
+          "body": "Accenture 17. decembra oznámila nové objednávky za 21,5 mld. USD. Celoročný výhľad rastu tržieb v lokálnych menách ostáva 3 až 6 %.",
+          "impact": "Objednávky dávajú predstavu o dopyte po poradenstve a technológiách, no nie sú okamžite vykázanými tržbami.",
           "sources": [
             {
-              "label": "Wall Street Journal",
-              "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a"
+              "label": "Accenture – výsledky",
+              "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf"
             }
           ]
         },
         {
-          "category": "Trhy",
-          "title": "Ropa rastie pre riziká dodávok",
-          "body": "Reuters uvádza približne štvorpercentný rast ropy v súvislosti s útokmi na tankery na Blízkom východe. Presné štvrtkové uzatváracie ceny Brent a WTI neboli potvrdené.",
-          "impact": "Drahšia energia môže komplikovať boj centrálnych bánk s infláciou.",
+          "category": "Biznis",
+          "title": "Nike vykázala pokles tržieb o 11 %",
+          "body": "V druhom fiškálnom kvartáli klesli tržby Nike na 11,02 mld. USD z 12,43 mld. USD rok predtým. Prevádzková marža klesla z 8,1 % na 7,4 %.",
+          "impact": "Ozdravenie značky zatiaľ nevidno vo výsledkoch. Ďalšie kvartály ukážu, či sa skôr stabilizuje predaj alebo ziskovosť.",
           "sources": [
             {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Bitcoin sa zotavuje, riziká zadlžených firiem pretrvávajú",
-          "body": "Reuters zaznamenal rast bitcoinu a etheru vo štvrtok, bez spoľahlivo potvrdenej koncovej kotácie. Samostatná analýza opisuje finančné problémy Trump Media a American Bitcoin po poklese kryptomien.",
-          "impact": "Firmy financujúce kryptomenové pozície dlhom môžu byť zraniteľnejšie než samotné podkladové aktívum.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "ECB zvyšuje sadzby, Bank of England vyčkáva",
-          "body": "ECB zvýšila sadzby o 25 bázických bodov, zatiaľ čo britská centrálna banka prekvapivo ponechala sadzby bez zmeny. Euro posilnilo voči libre.",
-          "impact": "Rozdielne menové politiky ovplyvňujú financovanie podnikov aj menové riziko investorov.",
-          "sources": [
-            {
-              "label": "Reuters / LSE",
-              "url": "https://www.lse.co.uk/news/global-markets-tech-rally-lifts-shares-as-europes-central-banks-diverge-4awqa3cxs57nmca.html"
+              "label": "Nike Investor Relations",
+              "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
             }
           ]
         },
@@ -2062,37 +2074,25 @@
         },
         {
           "category": "Politika",
-          "title": "Americký Kongres prelomil prezidentské veto",
-          "body": "Podľa večerného prehľadu AP Kongres prelomil veto zákona o zverejnení ďalších dokumentov súvisiacich s Epsteinom. Zákon nadobudol platnosť.",
-          "impact": "Ide o výrazný prejav nezávislosti zákonodarnej moci. Rozsah praktického zverejnenia bude závisieť od vykonania zákona.",
+          "title": "Kongres prelomil veto zákona o zverejnení spisov",
+          "body": "Americký Kongres 17. decembra prelomil veto prezidenta Donalda Trumpa. Opatrenie o sprístupnení ďalších dokumentov súvisiacich s Jeffreym Epsteinom sa tak stalo zákonom.",
+          "impact": "Ďalším testom bude, ktoré ďalšie dokumenty úrady skutočne sprístupnia. Zákon a konkrétne zverejnenie nie sú to isté.",
           "sources": [
             {
               "label": "Associated Press",
-              "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-17-220108338.html"
+              "url": "https://apnews.com/article/de06349c70ec020b657821abf48e9105"
             }
           ]
         },
         {
           "category": "Politika",
-          "title": "Filipínsky Senát rozhodol v procese s viceprezidentkou",
-          "body": "AP 17. decembra informovala, že senátori uznali Saru Duterteovú vinnou v konaní týkajúcom sa nevysvetleného majetku.",
-          "impact": "Rozhodnutie môže ovplyvniť politickú súťaž pred ďalšími prezidentskými voľbami; konkrétne právne následky treba ďalej sledovať.",
+          "title": "Vláda očakáva dve platby z plánu obnovy do konca decembra",
+          "body": "Úrad vlády 17. decembra citoval premiéra Roberta Fica, podľa ktorého majú ôsma a deviata platba prísť do konca roka. Vyhlásenie neznamená, že peniaze už boli vyplatené.",
+          "impact": "Pre projekty a verejné financie je rozhodujúci až potvrdený prevod; s termínom zatiaľ narábaj ako s očakávaním vlády.",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-17-123524131.html"
-            }
-          ]
-        },
-        {
-          "category": "Zaujímavosti",
-          "title": "Video dňa: svetové správy AP",
-          "body": "Večerný videoprehľad zo 17. decembra prináša americkú politiku, vypočutie ministra obchodu a návštevu kardinála v Gaze.",
-          "impact": "Krátky doplnok k písanému vydaniu s medzinárodným kontextom.",
-          "sources": [
-            {
-              "label": "Associated Press / Canadian Press",
-              "url": "https://www.youtube.com/watch?v=lq9TQ_dP2kE"
+              "label": "Úrad vlády SR",
+              "url": "https://www.vlada.gov.sk/tlacove-spravy/r-fico-po-samite-eu-tri-odkazy-pre-slovensko-z-paluby-lietadla-po-samite-v-bruseli/?highlight=vlada"
             }
           ]
         }
