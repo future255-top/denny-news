@@ -1898,6 +1898,205 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Nasdaq vyskočil o 4 %, AI rieši bezpečnosť a autorské práva",
+      "summary": "Spravodajské obdobie: 17.12.2026 (Europe/Bratislava). Hlavné témy: prudký odraz čipových akcií, žaloba Newsweeku, incident Mercor, zvýšenie sadzieb ECB a kyberútok na Orlen. Dnes sleduj udržateľnosť odrazu akcií, ceny energií a reakcie na rozhodnutia centrálnych bánk. Obmedzenia: skrátené vydanie, niektoré AI novinky len zo sekundárnych zdrojov, presné záverečné ceny ropy a bitcoinu nepotvrdené, rozporné údaje o Microne vynechané.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Anthropic pozastavuje spoluprácu s Mercorom",
+          "body": "Reuters 17. decembra sprostredkoval správu Forbes o kybernetickom incidente z konca novembra. Anthropic uviedol, že nemá dôkaz o zásahu do svojich modelov či zákazníckych dát. Rozsah incidentu nie je jasný.",
+          "impact": "Dodávatelia tréningových dát sú súčasťou bezpečnostného reťazca AI. Firmy môžu sprísniť audit externých partnerov.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Newsweek žaluje OpenAI",
+          "body": "Vydavateľ podal návrh hromadnej žaloby pre údajné neoprávnené využitie článkov pri tréningu modelov. OpenAI argumentuje zákonným primeraným použitím verejne dostupných materiálov. Súd zatiaľ nerozhodol o merite sporu.",
+          "impact": "Výsledok môže ovplyvniť licenčné náklady a dostupnosť kvalitných tréningových dát pre celý sektor.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gemini smeruje k prirodzenejším rozhovorom",
+          "body": "Prehľad AI Affairs zo 17. decembra opisuje Gemini Live Duplex 1, ktorý podľa Google dokáže súčasne prijímať zvuk a obraz aj hovoriť. Výkonové tvrdenia výrobcu neboli nezávisle overené.",
+          "impact": "Takéto rozhranie môže zlepšiť asistenciu pri práci s obrazovkou alebo pri zákazníckej podpore, kde sa požiadavky menia počas rozhovoru.",
+          "sources": [
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/audio/2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Perplexity vstupuje do vývojárskych nástrojov",
+          "body": "Denný technologický prehľad Logic of Logic informuje o Perplexity for Engineering a nástroji CLI. Ide o ďalšieho konkurenta existujúcich programátorských agentov.",
+          "impact": "Pre tímy bude dôležité porovnať spoľahlivosť úprav kódu, integrácie, cenu a kontrolu oprávnení, nie iba výsledky benchmarkov.",
+          "sources": [
+            {
+              "label": "Logic of Logic",
+              "url": "https://logicoflogic.com/news/2026-12-17"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Adobe ponúka vypnutie generatívnej AI",
+          "body": "The Neuron 17. decembra informoval o novom nastavení generatívnych funkcií Adobe. Primárna dokumentácia nebola samostatne overená.",
+          "impact": "Používatelia získavajú väčšiu kontrolu nad pracovným postupom, čo môže byť užitočné pri zákazkách s obmedzeniami použitia AI.",
+          "sources": [
+            {
+              "label": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Reuters hodnotí rok umelej inteligencie",
+          "body": "Nová koncoročná analýza Reuters upozorňuje na rast podnikového využitia, kybernetické riziká a nejednotnú reguláciu. Ide o retrospektívu z 17. decembra, nie o nové uvedenie modelu.",
+          "impact": "V roku 2027 bude popri schopnostiach modelov podstatná ekonomika ich nasadenia a bezpečnostné riadenie.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/technology/artificial-intelligence/ai-2026-five-surprises-that-defined-year-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street prudko rastie",
+          "body": "Štvrtková seansa: Nasdaq Composite 24 420,18 (+4,1 %), S&P 500 7 196,60 (+3,2 %), Dow 48 973,79 (+2,2 %), Russell 2000 2 667,86 (+2,3 %).",
+          "impact": "Odraz je široký, no jediná silná seansa nepotvrdzuje trvalú zmenu trendu.",
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Nvidia vedie čipový sektor",
+          "body": "Reuters uvádza rast Nvidia o 11,7 % a polovodičového indexu o 8,6 %. Sentiment podporila možnosť širšieho exportu čipov do Číny. Micron podľa Reuters klesol približne o 6 %; AP uvádza odlišný priebežný vývoj, preto jeho záverečnú zmenu neuvádzame.",
+          "impact": "Politické rozhodnutia o exporte môžu výrazne meniť očakávania tržieb výrobcov čipov.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato a striebro sa odrazili",
+          "body": "Decembrový futures kontrakt zlata na Comex uzavrel na 3 714,30 USD za uncu (+2,67 %), striebro na 43,322 USD (+4,69 %). WSJ spája pohyb s oslabením dolára a nákupmi po poklese.",
+          "impact": "Vyššie výnosy dlhopisov zostávajú potenciálnou protiváhou rastu drahých kovov.",
+          "sources": [
+            {
+              "label": "Wall Street Journal",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa rastie pre riziká dodávok",
+          "body": "Reuters uvádza približne štvorpercentný rast ropy v súvislosti s útokmi na tankery na Blízkom východe. Presné štvrtkové uzatváracie ceny Brent a WTI neboli potvrdené.",
+          "impact": "Drahšia energia môže komplikovať boj centrálnych bánk s infláciou.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa zotavuje, riziká zadlžených firiem pretrvávajú",
+          "body": "Reuters zaznamenal rast bitcoinu a etheru vo štvrtok, bez spoľahlivo potvrdenej koncovej kotácie. Samostatná analýza opisuje finančné problémy Trump Media a American Bitcoin po poklese kryptomien.",
+          "impact": "Firmy financujúce kryptomenové pozície dlhom môžu byť zraniteľnejšie než samotné podkladové aktívum.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "ECB zvyšuje sadzby, Bank of England vyčkáva",
+          "body": "ECB zvýšila sadzby o 25 bázických bodov, zatiaľ čo britská centrálna banka prekvapivo ponechala sadzby bez zmeny. Euro posilnilo voči libre.",
+          "impact": "Rozdielne menové politiky ovplyvňujú financovanie podnikov aj menové riziko investorov.",
+          "sources": [
+            {
+              "label": "Reuters / LSE",
+              "url": "https://www.lse.co.uk/news/global-markets-tech-rally-lifts-shares-as-europes-central-banks-diverge-4awqa3cxs57nmca.html"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Kybernetický útok na Orlen zasahuje aj Česko",
+          "body": "Poľský energetický koncern prerušil burzové obchodovanie s plynom a oddelil rafinériu v Płocku od IT siete. Výroba podľa firmy pokračovala. Obmedzenia sa dotkli aj českého Unipetrolu a litovských staníc. Pôvod útoku nie je nezávisle potvrdený.",
+          "impact": "Incident ukazuje význam oddelenia výrobných systémov od podnikových sietí a záložných platobných procesov.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Americký Kongres prelomil prezidentské veto",
+          "body": "Podľa večerného prehľadu AP Kongres prelomil veto zákona o zverejnení ďalších dokumentov súvisiacich s Epsteinom. Zákon nadobudol platnosť.",
+          "impact": "Ide o výrazný prejav nezávislosti zákonodarnej moci. Rozsah praktického zverejnenia bude závisieť od vykonania zákona.",
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-17-220108338.html"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Filipínsky Senát rozhodol v procese s viceprezidentkou",
+          "body": "AP 17. decembra informovala, že senátori uznali Saru Duterteovú vinnou v konaní týkajúcom sa nevysvetleného majetku.",
+          "impact": "Rozhodnutie môže ovplyvniť politickú súťaž pred ďalšími prezidentskými voľbami; konkrétne právne následky treba ďalej sledovať.",
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-17-123524131.html"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Video dňa: svetové správy AP",
+          "body": "Večerný videoprehľad zo 17. decembra prináša americkú politiku, vypočutie ministra obchodu a návštevu kardinála v Gaze.",
+          "impact": "Krátky doplnok k písanému vydaniu s medzinárodným kontextom.",
+          "sources": [
+            {
+              "label": "Associated Press / Canadian Press",
+              "url": "https://www.youtube.com/watch?v=lq9TQ_dP2kE"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
