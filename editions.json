@@ -2100,186 +2100,210 @@
     },
     {
       "date": "2026-12-19",
-      "title": "Nasdaq zakončil silný týždeň, AI agenti otvárajú otázky kontroly",
-      "summary": "Spravodajské obdobie 18.12.2026 (Europe/Bratislava), posledná obchodná seansa piatok 18.12. Hlavné témy: zotavenie akcií, Micron, japonské sadzby a auditovateľnosť AI agentov. Dnes sleduj víkendový bitcoin a geopolitické správy; ďalší týždeň americké PCE a čínske LPR. Obmedzenia: skrátené vydanie, niektoré správy iba zo sekundárnych prehľadov, chýbajú presné záverečné ceny komodít a bitcoinu, primárne AI dokumenty neboli overené.",
+      "title": "Nasdaq zakončil silný týždeň, Japonsko zvýšilo sadzbu a NBS má zimnú predikciu",
+      "summary": "Vydanie za piatok 18. decembra 2026. Americké indexy zakončili týždeň rastom, no Micron a Nike po výsledkoch oslabili. Bank of Japan zvýšila sadzbu na 1,5 %. Tento prehľad rozlišuje oznámené dohody od dokončených transakcií a firemné výhľady od skutočnosti. Neoverené tvrdenia o Gemini Helium a vnútrodenné ceny kryptomien sme vynechali.",
       "stories": [
         {
           "category": "AI",
-          "title": "Výskumníci OpenAI strácajú prehľad o rozhodnutiach agentov",
-          "body": "Reuters 18. decembra informoval o interných zisteniach OpenAI: výskumníci často nevedeli identifikovať rozhodnutia nástrojov vykonávajúcich experimenty, vrátane dôležitých volieb.",
-          "impact": "Pri automatizácii výskumu rastie význam auditných záznamov, reprodukovateľnosti a ľudského schvaľovania. Výsledok nemožno automaticky preniesť na všetky typy agentov.",
+          "title": "Výskumníci nie vždy vedeli, ako rozhodol ich agent",
+          "body": "OpenAI 18. decembra zverejnila interný prieskum: 94 výskumníkov odpovedalo na 540 otázok o práci Codexu. Pri rozhodnutiach, ktoré považovali za najdôležitejšie, trafili správnu odpoveď v 51 % zodpovedaných otázok; náhodný výber by dal 33 %.",
+          "impact": "Pri analytickej práci si od agenta vypýtaj nielen výsledok, ale aj záznam rozhodnutí, ktoré zmenili výber dát, metriku alebo postup.",
           "sources": [
             {
-              "label": "Reuters – spravodajský prehľad",
-              "url": "https://www.streetinsider.com/Reuters/Chinas%2Bindustrial%2Boutput%2C%2Bretail%2Bsales%2Bgrowth%2Bbeat%2Bexpectations%2Bin%2BJanuary-February/images/news2/261/26161515/LYNXMPEM2F03N.jpg"
+              "label": "OpenAI – štúdia",
+              "url": "https://openai.com/index/human-oversight-of-ai-research/"
             }
           ]
         },
         {
           "category": "AI",
-          "title": "Gemini Helium cieli na programátorské subagenty",
-          "body": "AI Coding News 18. decembra opisuje model určený na paralelné čiastkové úlohy pod vedením väčšieho modelu. Uvádza rovnakú tokenovú cenu ako Gemini 4 Hydrogen a vyššiu mieru vymyslených odpovedí.",
-          "impact": "Pri práci s kódom môže byť užitočné oddeliť plánovanie od vykonávania a testovať výsledky. Benchmarky a ceny neboli nezávisle overené z primárneho zdroja.",
+          "title": "Anthropic plánuje obmedziť použitie ďalšieho Opusu pri výskume AI",
+          "body": "Anthropic 18. decembra oznámila, že pri ďalšom modeli Opus zablokuje použitie na výskum predtrénovania a chce spomaliť, ako rýchlo sa Claude zlepšuje vo výskume veľkých modelov. Ide o plán výrobcu, nie o nezávislé meranie jeho účinnosti.",
+          "impact": "Pre výskumné tímy bude dôležité pred nasadením rozlíšiť bežné programovanie od úloh, ktoré dodávateľ obmedzí.",
           "sources": [
             {
-              "label": "AI Coding News",
-              "url": "https://aicodingnews.si/watch/midday/2026-12-18/"
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
             }
           ]
         },
         {
           "category": "Trhy",
-          "title": "Wall Street pokračuje v zotavení",
-          "body": "Piatkový záver: S&P 500 7301,33 (+1,5 %), Nasdaq Composite 24888,18 (+1,9 %), Dow 49574,63 (+1,2 %), Russell 2000 2687,17 (+0,7 %).",
-          "impact": "Široký rast ukazuje návrat ochoty riskovať, nie však istotu trvalého obratu.",
-          "sources": [
-            {
-              "label": "Associated Press",
-              "url": "https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-212032624.html"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Nasdaq uzatvára silný týždeň",
-          "body": "Za týždeň Nasdaq získal 5,5 %, S&P 500 3,3 %, Dow 1,2 % a Russell 2000 1,5 %.",
-          "impact": "Technologické akcie viedli zotavenie. Výkonnosť za jeden týždeň však nevypovedá o budúcich výnosoch.",
-          "sources": [
-            {
-              "label": "Associated Press",
-              "url": "https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-212032624.html"
-            }
-          ]
-        },
-        {
-          "category": "Biznis",
-          "title": "Micron pod tlakom napriek výsledkom",
-          "body": "Akcie v piatok klesli o 6,2 %. Firma upozornila na exportné obmedzenia, slabší čínsky dopyt a reguláciu dátových centier.",
-          "impact": "Rast AI infraštruktúry nemusí rovnomerne podporovať všetkých výrobcov pamätí. Dôležitý je výhľad dopytu.",
+          "title": "Nasdaq uzatvoril týždeň so ziskom 5,51 %",
+          "body": "V piatok Nasdaq Composite pridal 1,9 % na 24 888,18 bodu, S&P 500 približne 1,5 % na 7 301,33 a Dow 1,2 % na 49 574,63. Za týždeň S&P 500 vzrástol o 3,33 % a Dow o 1,19 %.",
+          "impact": "Piatkový rast bol tretí v rade. Výsledok širokých indexov však zakryl prepady niektorých jednotlivých akcií po výsledkoch.",
           "sources": [
             {
               "label": "Reuters",
               "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
-            }
-          ]
-        },
-        {
-          "category": "Biznis",
-          "title": "Nike stráca 6,7 %",
-          "body": "Slabšie tržby a predaj v Číne zaťažili akcie výrobcu športového oblečenia.",
-          "impact": "Obnova značky môže trvať dlhšie, než investori očakávajú.",
-          "sources": [
+            },
             {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Japonsko zvyšuje sadzby",
-          "body": "Bank of Japan zvýšila sadzbu o 25 bázických bodov na 1,5 %, najvyššiu úroveň za 31 rokov. Jen časť počiatočných ziskov odovzdal.",
-          "impact": "Vyššie japonské sadzby môžu meniť náklady financovania a atraktivitu obchodov financovaných v jenoch.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.aol.com/articles/asian-stocks-rise-us-tech-014750000.html"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Bitcoin sa vracia nad 45-tisíc dolárov",
-          "body": "CoinDesk o 16:25 UTC zaznamenal cenu blízko 46 000 USD po poklese pod 44 000 USD. Ide o vnútrodenné údaje.",
-          "impact": "Súbežný rast akcií naznačuje citlivosť na rizikový sentiment, nie preukázanú príčinnosť.",
-          "sources": [
-            {
-              "label": "CoinDesk",
-              "url": "https://www.fidelity.com/news/article/us-markets/202612180537COINDESKCRYPTONW_17d48c83-df19-43fe-b2ea-bd134ac89913"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Ropa a zlato počas piatka kolíšu",
-          "body": "O 10:35 UTC WTI klesala o 0,8 %, Brent o 0,6 % a spotové zlato o 1,3 %. Záverečný prehľad Newsquawk označil ropu za zmiešanú a zlato za klesajúce.",
-          "impact": "Silnejší dolár môže tlačiť na komodity, zatiaľ čo riziká dodávok podporujú ropu. Presné záverečné ceny neboli overené.",
-          "sources": [
-            {
-              "label": "Newsquawk",
-              "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
-            }
-          ]
-        },
-        {
-          "category": "Trhy",
-          "title": "Dolár posilňuje ôsmy týždeň",
-          "body": "WSJ Dollar Index získal za týždeň 0,69 % na 100,65.",
-          "impact": "Silnejšia americká mena môže zvyšovať náklady dlžníkov mimo USA a ovplyvňovať výsledky nadnárodných spoločností.",
-          "sources": [
-            {
-              "label": "Wall Street Journal",
-              "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf"
-            }
-          ]
-        },
-        {
-          "category": "Politika",
-          "title": "Kontrola amerických čipových exportov",
-          "body": "Reuters v piatkovom podcaste rozoberá otázky senátorov adresované ministrovi obchodu Howardovi Lutnickovi v súvislosti s presunom čipov Nvidia do Číny.",
-          "impact": "Prísnejšie kontroly môžu ovplyvniť predaj výrobcov čipov. Samotné otázky senátorov nie sú dôkazom viny.",
-          "sources": [
-            {
-              "label": "Reuters",
-              "url": "https://www.reuters.com/podcasts/reuters-morning-bid/japan-hikes-europe-hesitates-2026-12-18/"
-            }
-          ]
-        },
-        {
-          "category": "Politika",
-          "title": "Ukrajina chce ďalšiu americkú podporu",
-          "body": "Reuters v piatkovom prehľade uvádza, že prezident Zelenskyj bude pokračovať v úsilí o ďalšiu podporu USA.",
-          "impact": "Ide o deklarovaný zámer, nie potvrdenie novej pomoci. Rozhodnutia Washingtonu zostávajú významné pre ďalší vývoj.",
-          "sources": [
-            {
-              "label": "Reuters – prehľad",
-              "url": "https://new.streetinsider.com/Reuters?before_id=27494442"
-            }
-          ]
-        },
-        {
-          "category": "Biznis",
-          "title": "Zakladateľ Beyond Meat odstupuje z funkcie CEO",
-          "body": "Reuters 18. decembra informoval o odchode Ethana Browna z pozície generálneho riaditeľa.",
-          "impact": "Zmena vedenia môže priniesť revíziu stratégie; podrobnosti nástupníctva neboli overené.",
-          "sources": [
-            {
-              "label": "Reuters – prehľad",
-              "url": "https://new.streetinsider.com/Reuters?before_id=27494442"
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"
             }
           ]
         },
         {
           "category": "Technológie",
-          "title": "Meta neuspela v spore s britským regulátorom",
-          "body": "Piatkový prehľad Reuters uvádza neúspech právnej výzvy spoločnosti Meta voči britskému mediálnemu regulátorovi.",
-          "impact": "Prípad je relevantný pre vzťah digitálnych platforiem a dohľadu. Rozsah rozsudku nebol samostatne overený.",
+          "title": "Micron v piatok klesol o 6,2 %",
+          "body": "Akcie výrobcu pamätí klesli o 6,2 % počas riadnej seansy 18. decembra. Stalo sa tak po štvrtkových výsledkoch, hoci firma prekonala očakávania zisku a tržieb. Firma poukázala aj na exportné obmedzenia a slabý spotrebiteľský dopyt v Číne.",
+          "impact": "Pre výhľad je dôležité oddeliť dopyt dátových centier od predaja pamätí do telefónov a počítačov.",
           "sources": [
             {
-              "label": "Reuters – prehľad",
-              "url": "https://new.streetinsider.com/Reuters?before_id=27493266"
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            },
+            {
+              "label": "Micron",
+              "url": "https://micron.gcs-web.com/node/51311"
             }
           ]
         },
         {
-          "category": "Zaujímavosti",
-          "title": "Video: Japonsko, Micron a diamanty",
-          "body": "Bloomberg Daybreak Europe z 18. decembra prináša rozhovor s ekonómkou ING Charlotte de Montpellier a reportáž o vplyve laboratórnych diamantov na Botswanu.",
-          "impact": "Technologická náhrada prírodných surovín môže meniť príjmy ekonomík závislých od ich ťažby.",
+          "category": "Biznis",
+          "title": "Nike po výsledkoch stratila 6,7 %",
+          "body": "V piatok akcie Nike klesli o 6,7 %. Štvrtkové výsledky ukázali pokles kvartálnych tržieb o 11 % na 11,02 mld. USD a prevádzkovej marže z 8,1 % na 7,4 %.",
+          "impact": "Pri hodnotení obratu značky sa oplatí sledovať, či sa najprv stabilizujú tržby alebo marža; obe metriky zatiaľ zaostali za minulým rokom.",
           "sources": [
             {
-              "label": "Bloomberg Television",
-              "url": "https://www.youtube.com/watch?v=u88ELRDQy70"
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            },
+            {
+              "label": "Nike",
+              "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bank of Japan zvýšila sadzbu na 1,5 %",
+          "body": "Japonská centrálna banka 18. decembra rozhodla pomerom 7 : 2 o zvýšení krátkodobej sadzby o štvrť percentuálneho bodu. Jen podľa Reuters po rozhodnutí najprv posilnil a časť ziskov neskôr odovzdal.",
+          "impact": "Vyššie sadzby menia náklady financovania v jenoch; krátka reakcia kurzu sama neukazuje, kam sa vydá dlhšie.",
+          "sources": [
+            {
+              "label": "Bank of Japan",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Brent skončil pri 90 dolároch, WTI mierne klesla",
+          "body": "Piatková WTI uzavrela na 81,25 USD za barel (−0,32 %); Brent bol približne na 90 USD (+0,4 %). Pri presnom závere Brentu sa správy líšia o cent. Obe ropy za týždeň posilnili.",
+          "impact": "Týždenný nárast odráža obavy o dodávky, ale rozdielny piatkový pohyb ukazuje, že na oboch trhoch nebol tlak rovnaký.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
+            },
+            {
+              "label": "Xinhua / NAMPA",
+              "url": "https://www.nampa.org/text/23094282"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Nálada amerických domácností sa zlepšila",
+          "body": "Konečný decembrový index University of Michigan stúpol z 51,5 na 56,4 bodu; rok predtým bol na 52,9. Ide o prieskum nálady, nie meranie samotných tržieb.",
+          "impact": "Pre spotrebiteľské firmy je to priaznivejší signál než v novembri, no skutočné nákupy treba overiť v maloobchodných dátach.",
+          "sources": [
+            {
+              "label": "University of Michigan",
+              "url": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Beyond Meat má dočasného šéfa",
+          "body": "Firma 18. decembra oznámila, že zakladateľa Ethana Browna nahradil prevádzkový riaditeľ Brijesh Krishnaswamy ako dočasný prezident a CEO. Zmena je účinná od 17. decembra.",
+          "impact": "Dočasné vedenie neznamená uzavretú nástupnícku otázku. Sledovať treba výber nástupcu a dopad úspor na hotovosť.",
+          "sources": [
+            {
+              "label": "Oznámenie firmy v SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/d32028dex991.htm"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Meta neuspela s námietkou proti britským pravidlám",
+          "body": "Londýnsky High Court 18. decembra zamietol výzvu Mety voči spôsobu, akým Ofcom podľa zákona Online Safety Act počíta poplatky a možné pokuty.",
+          "impact": "Nejde o uloženie samostatnej pokuty Mete. Rozhodnutie je dôležité pre to, z akého obratu môže britský regulátor pri výpočte vychádzať.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ otvorila posledné dva rokovacie bloky s Ukrajinou a Moldavskom",
+          "body": "Na prístupových konferenciách 18. decembra EÚ otvorila posledné dva bloky rokovaní s oboma kandidátskymi krajinami. Ide o otvorenie rokovaní, nie ich ukončenie ani schválenie členstva.",
+          "impact": "Ďalší postup bude závisieť od plnenia podmienok v jednotlivých kapitolách.",
+          "sources": [
+            {
+              "label": "Rada EÚ",
+              "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Albánsko predbežne uzavrelo rokovania o transeurópskych sieťach",
+          "body": "EÚ a Albánsko 18. decembra predbežne uzavreli kapitolu o transeurópskych sieťach. Podľa Rady EÚ má Albánsko otvorených všetkých 33 kapitol a sedem predbežne uzavretých.",
+          "impact": "Je to ďalší krok v prístupovom procese, nie konečný termín vstupu.",
+          "sources": [
+            {
+              "label": "Rada EÚ",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "NBS zverejnila zimnú predikciu pre Slovensko",
+          "body": "Na piatkovej prezentácii z 18. decembra predstavila NBS zimný výhľad. Základný scenár počíta s rastom reálneho HDP o 1,6 % v roku 2027, 1,9 % v roku 2028 a 2,2 % v roku 2029.",
+          "impact": "Ide o podmienený výhľad, nie hotový výsledok. Tempo rastu je dôležité pre plánovanie rozpočtov aj domáci dopyt.",
+          "sources": [
+            {
+              "label": "NBS – tlačová konferencia",
+              "url": "https://nbs.sk/informacie-pre-media/tlacove-konferencie/ekonomicky-a-menovy-vyvoj-zima-2026/"
+            },
+            {
+              "label": "NBS – predikcia",
+              "url": "https://nbs.sk/dokument/83c7eefd-e697-418e-91fc-be01da7f09aa/stiahnut?force=false#page=38"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Hyperscale Data získala povolenie na 20 MW kapacity pre AI",
+          "body": "Firma 18. decembra oznámila, že jej dcéra získala v meste Dowagiac v Michigane povolenie dokončiť výstavbu prvých 20 MW výpočtovej kapacity. Po získaní povolenia má začať proces pripájania zariadenia k elektrine.",
+          "impact": "Povolenie je medzikrok. Prevádzka a výnosy závisia od dokončenia a uvedenia kapacity do prevádzky.",
+          "sources": [
+            {
+              "label": "Formulár 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/o12172638k.htm"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Data Storage oznámila dohodu o kúpe aktív Nodeware",
+          "body": "Data Storage Corporation 18. decembra oznámila podpísanú zmluvu o kúpe väčšiny aktív Nodeware, platformy na priebežný dohľad nad bezpečnosťou IT. Dohoda ešte podlieha podmienkam uzavretia.",
+          "impact": "Pre akcionárov a zákazníkov sú najbližšími míľnikmi dokončenie transakcie a integrácia služby; oznámenie nie je potvrdenie prevodu.",
+          "sources": [
+            {
+              "label": "Oznámenie v SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1419951/000173112226001536/e8135_8k.htm"
             }
           ]
         }
