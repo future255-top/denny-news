@@ -2308,6 +2308,145 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Claude obmedzuje AI výskum, Taiwan preveruje export čipov",
+      "summary": "Spravodajské obdobie 19. decembra 2026, posledná burzová seansa 18. decembra. Hlavné témy: Claude, juniorské pracovné miesta, Taiwan, kybernetické incidenty a Francúzsko. Skrátené vydanie: 11 položiek vrátane trhového kontextu a dvoch mediálnych tipov; presné záverečné ceny zlata, ropy, jednotlivých akcií a sobotný bitcoin neboli dostatočne overené. Dnes sleduj kryptomeny, reakcie na obmedzenia Claude a vývoj kybernetických incidentov.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Claude obmedzí výskum tréningu modelov",
+          "body": "Reuters 19. decembra informoval o nových obmedzeniach Claude pri predtrénovaní jazykových modelov. Anthropic chce spomaliť šírenie algoritmických zlepšení znižujúcich výpočtové náklady.",
+          "impact": "Vývojári budú musieť rozlišovať medzi bežným využitím AI a výskumom základných modelov. Bezpečnostný prínos zatiaľ nie je preukázaný.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "AI a juniorské pracovné miesta",
+          "body": "Reuters 19. decembra opisuje pokles náboru absolventov v indickom IT a podobné signály v ďalších krajinách. Niektoré školy hlásia pokles náboru o 10 až 50 percent.",
+          "impact": "AI môže meniť kariérne dráhy, ale samotná korelácia nepreukazuje príčinnosť. Firmy potrebujú zachovať cestu k získavaniu skúseností.",
+          "sources": [
+            {
+              "label": "www.reuters.com",
+              "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "India predstavila návrh ochrany detí online",
+          "body": "Indický úrad 19. decembra vysvetlil návrh pravidiel pre sociálne siete a hry. Pripomienky prijíma do 20. januára 2027. Nejde o plošný zákaz.",
+          "impact": "Platformy môžu potrebovať upraviť odporúčania, predvolené nastavenia a ochranu maloletých.",
+          "sources": [
+            {
+              "label": "www.pib.gov.in",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Taiwan preverí exportérov čipov",
+          "body": "Ministerstvo hospodárstva 19. decembra oznámilo preverovanie firiem z amerického zoznamu obmedzených subjektov. Zoznam zahŕňa desať taiwanských spoločností a dve osoby.",
+          "impact": "Dôslednejšie preverovanie odberateľov môže zvýšiť náklady dodávateľského reťazca. Zaradenie na zoznam samo osebe nepreukazuje vinu.",
+          "sources": [
+            {
+              "label": "www.fidelity.com",
+              "url": "https://www.fidelity.com/news/article/company-news/202612190825RTRSNEWSCOMBINED_L1N47U00G_1"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Kmart oznámil únik zákazníckych údajov",
+          "body": "Austrálsky reťazec 19. decembra oznámil neoprávnený prístup k údajom u externého poskytovateľa Yotpo. Podľa firmy neboli zasiahnuté platobné údaje ani heslá.",
+          "impact": "Incident ukazuje riziko dodávateľov marketingových systémov a následného phishingu.",
+          "sources": [
+            {
+              "label": "www.devdiscourse.com",
+              "url": "https://www.devdiscourse.com/article/international/4023430-australian-retailers-kmart-aldi-disclose-cyberattacks?amp="
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Aldi rieši samostatný kybernetický incident",
+          "body": "Aldi Australia 19. decembra potvrdil problémy interných aplikácií a dodávateľských systémov. Podľa firmy neboli zasiahnuté zákaznícke dáta ani dodávky.",
+          "impact": "Vianočná sezóna zvyšuje význam kontinuity prevádzky a záložných procesov.",
+          "sources": [
+            {
+              "label": "bdnews24.com",
+              "url": "https://bdnews24.com/technology/brm6v6m00g"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Francúzsko zasiahli protesty proti životným nákladom",
+          "body": "Podľa ministerstva vnútra demonštrovalo 19. decembra približne 73-tisíc ľudí. Polícia zadržala stovky osôb; väčšina protestov bola pokojná.",
+          "impact": "Obmedzenia zhromažďovania vyvolávajú spor o občianske práva, obchodníci čelia riziku slabších predvianočných tržieb.",
+          "sources": [
+            {
+              "label": "www.aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Kolumbia schválila oslabenú daňovú reformu",
+          "body": "Reuters 19. decembra informoval o schválení reformy s odhadovaným rozpočtovým efektom 50 biliónov pesos. Obe komory ešte musia zosúladiť text.",
+          "impact": "Menší než plánovaný efekt môže komplikovať stabilizáciu dlhu a rokovania s MMF.",
+          "sources": [
+            {
+              "label": "www.investing.com",
+              "url": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Posledná seansa: americké indexy",
+          "body": "V piatok 18. decembra Nasdaq Composite uzavrel na 24 888,18 (+1,9 %), S&P 500 na 7 301,33 (+1,5 %), Dow na 49 574,63 (+1,2 %) a Russell 2000 na 2 687,17 (+0,7 %). Ide o víkendové zopakovanie poslednej seansy, nie nový sobotný pohyb.",
+          "impact": "Zotavenie po výpredaji nie je potvrdením dlhodobého obratu. AP uvádza mierny rast Brentu a stabilné výnosy dlhopisov; presné záverečné ceny komodít a sobotný bitcoin sa nepodarilo overiť.",
+          "sources": [
+            {
+              "label": "apnews.com",
+              "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Video: francúzske protesty",
+          "body": "Franceinfo 19. decembra zverejnila reportáž o bezpečnostných opatreniach a obmedzeniach demonštrácií.",
+          "impact": "Doplňujúci pohľad na konflikt medzi ochranou verejného poriadku a právom protestovať.",
+          "sources": [
+            {
+              "label": "www.youtube.com",
+              "url": "https://www.youtube.com/watch?v=81o69HTdHc8"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Rozhovor o bezpečnosti šifrovania",
+          "body": "ABC News priniesla 19. decembra austrálskeho času rozhovor o zrýchlení prechodu Microsoftu na odolnejšie šifrovanie. Samotné oznámenie bolo už 18. decembra.",
+          "impact": "Podniky by mali mapovať používané kryptografické algoritmy; nejde o dôkaz, že dnešné šifrovanie bolo plošne prelomené.",
+          "sources": [
+            {
+              "label": "www.abc.net.au",
+              "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
