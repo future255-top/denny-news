@@ -2311,17 +2311,29 @@
     },
     {
       "date": "2026-12-20",
-      "title": "Claude obmedzuje AI výskum, Taiwan preveruje export čipov",
-      "summary": "Spravodajské obdobie 19. decembra 2026, posledná burzová seansa 18. decembra. Hlavné témy: Claude, juniorské pracovné miesta, Taiwan, kybernetické incidenty a Francúzsko. Skrátené vydanie: 11 položiek vrátane trhového kontextu a dvoch mediálnych tipov; presné záverečné ceny zlata, ropy, jednotlivých akcií a sobotný bitcoin neboli dostatočne overené. Dnes sleduj kryptomeny, reakcie na obmedzenia Claude a vývoj kybernetických incidentov.",
+      "title": "Amazon rozšíril satelitnú sieť, Taiwan preverí exportérov čipov",
+      "summary": "Vydanie z 20. decembra: 16 správ a trhových referencií. Sobotné udalosti z 19. decembra dopĺňa piatková burzová seansa a výslovne označené piatkové oznámenia. V centre sú satelity Amazonu, austrálske incidenty, čipy a francúzske protesty. Sobotný bitcoin uvádzame oddelene od amerických trhov.",
       "stories": [
         {
           "category": "AI",
+          "title": "Rattle skúša formálne overovanie kódu od AI",
+          "body": "Anthropic cez víkend predstavil výskumný prototyp jazyka podobného Rustu. Jeho cieľom je umožniť kontrolu matematického dôkazu, že program spĺňa zadané vlastnosti. Projekt nie je udržiavaný a autori ho neodporúčajú do produkcie.",
+          "impact": "Dôkaz pomáha iba v rozsahu správne špecifikovaných vlastností. Pre firemné tímy je to zatiaľ experiment, nie náhrada kontrol, testov a bezpečnostného auditu.",
+          "sources": [
+            {
+              "label": "Anthropic – repozitár",
+              "url": "https://github.com/anthropics/rattle"
+            }
+          ]
+        },
+        {
+          "category": "AI",
           "title": "Claude obmedzí výskum tréningu modelov",
-          "body": "Reuters 19. decembra informoval o nových obmedzeniach Claude pri predtrénovaní jazykových modelov. Anthropic chce spomaliť šírenie algoritmických zlepšení znižujúcich výpočtové náklady.",
+          "body": "Anthropic v piatok 18. decembra oznámil nové ochrany pre výskum predtrénovania jazykových modelov v budúcom Claude Opus. Nejde o plošný zákaz bežného programovania ani o oznámenie výsledku bezpečnostného testu.",
           "impact": "Vývojári budú musieť rozlišovať medzi bežným využitím AI a výskumom základných modelov. Bezpečnostný prínos zatiaľ nie je preukázaný.",
           "sources": [
             {
-              "label": "www.reuters.com",
+              "label": "Reuters",
               "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
             }
           ]
@@ -2329,7 +2341,7 @@
         {
           "category": "AI",
           "title": "AI a juniorské pracovné miesta",
-          "body": "Reuters 19. decembra opisuje pokles náboru absolventov v indickom IT a podobné signály v ďalších krajinách. Niektoré školy hlásia pokles náboru o 10 až 50 percent.",
+          "body": "Reuters 19. decembra opísal slabší záujem o niektorých absolventov v indickom IT a signály z ďalších krajín. Hlásený pokles náboru o 10 až 50 % pochádza od niektorých indických škôl, nie z celonárodnej štatistiky. Vývoj súčasne ovplyvňujú všeobecné škrty a štruktúra dopytu.",
           "impact": "AI môže meniť kariérne dráhy, ale samotná korelácia nepreukazuje príčinnosť. Firmy potrebujú zachovať cestu k získavaniu skúseností.",
           "sources": [
             {
@@ -2341,11 +2353,11 @@
         {
           "category": "Technológie",
           "title": "India predstavila návrh ochrany detí online",
-          "body": "Indický úrad 19. decembra vysvetlil návrh pravidiel pre sociálne siete a hry. Pripomienky prijíma do 20. januára 2027. Nejde o plošný zákaz.",
+          "body": "Indický úrad NCPCR 19. decembra vysvetlil návrh zverejnený o deň skôr. Od sociálnych sietí a hier chce bezpečné predvolené nastavenia pre používateľov do 18 rokov. Pripomienky prijíma do 20. januára 2027; nejde o plošný zákaz.",
           "impact": "Platformy môžu potrebovať upraviť odporúčania, predvolené nastavenia a ochranu maloletých.",
           "sources": [
             {
-              "label": "www.pib.gov.in",
+              "label": "Indická vláda – NCPCR",
               "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48"
             }
           ]
@@ -2357,16 +2369,16 @@
           "impact": "Dôslednejšie preverovanie odberateľov môže zvýšiť náklady dodávateľského reťazca. Zaradenie na zoznam samo osebe nepreukazuje vinu.",
           "sources": [
             {
-              "label": "www.fidelity.com",
-              "url": "https://www.fidelity.com/news/article/company-news/202612190825RTRSNEWSCOMBINED_L1N47U00G_1"
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
             }
           ]
         },
         {
           "category": "Technológie",
           "title": "Kmart oznámil únik zákazníckych údajov",
-          "body": "Austrálsky reťazec 19. decembra oznámil neoprávnený prístup k údajom u externého poskytovateľa Yotpo. Podľa firmy neboli zasiahnuté platobné údaje ani heslá.",
-          "impact": "Incident ukazuje riziko dodávateľov marketingových systémov a následného phishingu.",
+          "body": "Kmart Australia 19. decembra uviedol, že incident u marketingového dodávateľa Yotpo zasiahol mená, e-mailové adresy, čísla objednávok a objednaný tovar. Podľa firmy nešlo o heslá, adresy ani platobné údaje.",
+          "impact": "Zákazníci by si mali dať pozor na nečakané e-maily o objednávkach a stav si overovať priamo v účte. Firmy by mali mapovať aj údaje držané subdodávateľmi.",
           "sources": [
             {
               "label": "www.devdiscourse.com",
@@ -2377,7 +2389,7 @@
         {
           "category": "Biznis",
           "title": "Aldi rieši samostatný kybernetický incident",
-          "body": "Aldi Australia 19. decembra potvrdil problémy interných aplikácií a dodávateľských systémov. Podľa firmy neboli zasiahnuté zákaznícke dáta ani dodávky.",
+          "body": "Austrálsky Aldi 19. decembra oznámil samostatný incident, ktorý sa dotkol interných aplikácií a systémov pre dodávateľov. Podľa vyjadrenia firmy neboli zasiahnuté zákaznícke údaje ani dodávky do predajní. Nejde o ten istý incident ako v Kmarte.",
           "impact": "Vianočná sezóna zvyšuje význam kontinuity prevádzky a záložných procesov.",
           "sources": [
             {
@@ -2387,58 +2399,114 @@
           ]
         },
         {
-          "category": "Politika",
-          "title": "Francúzsko zasiahli protesty proti životným nákladom",
-          "body": "Podľa ministerstva vnútra demonštrovalo 19. decembra približne 73-tisíc ľudí. Polícia zadržala stovky osôb; väčšina protestov bola pokojná.",
-          "impact": "Obmedzenia zhromažďovania vyvolávajú spor o občianske práva, obchodníci čelia riziku slabších predvianočných tržieb.",
+          "category": "Biznis",
+          "title": "Amazon Leo vypustil ďalších 24 satelitov",
+          "body": "Amazon potvrdil, že 19. decembra misia LF-04 na rakete Falcon 9 nasadila 24 ďalších satelitov. Amazon Leo tak podľa firmy prekročil 450 vypustených satelitov. Počet vypustených satelitov nie je počet pripojených zákazníkov ani údaj o dostupnosti služby v konkrétnej krajine.",
+          "impact": "Družicový internet získava ďalšieho konkurenta. Najbližší merateľný krok je komerčná dostupnosť služby, nie len tempo štartov.",
           "sources": [
             {
-              "label": "www.aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+              "label": "Amazon – výsledok misie",
+              "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Piatkový záver USA: indexy rástli, Micron klesol",
+          "body": "Posledná seansa 18. decembra: Nasdaq Composite 24 888,18 (+1,9 %), S&P 500 7 301,33 (+1,5 %), Dow 49 574,63 (+1,2 %). Za týždeň Nasdaq Composite pridal približne 5,51 % a S&P 500 3,33 %. Micron v piatok klesol o 6,2 %; Nike o 6,7 %. Sobota nebola obchodným dňom.",
+          "impact": "Široké zotavenie sa neprenieslo na všetky tituly. Pri porovnávaní s technologickým portfóliom si treba odlíšiť Nasdaq Composite od Nasdaq-100.",
+          "sources": [
+            {
+              "label": "apnews.com",
+              "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+            },
+            {
+              "label": "Reuters – indexy a akcie",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa skončila týždeň vyššie",
+          "body": "Podľa piatkového záverečného prehľadu Reuters sa 18. decembra WTI uzavrela na 81,25 USD za barel a Brent približne na 90 USD. Ide o ceny z poslednej piatkovej seansy podľa prehľadu, nie o nové sobotné ceny ani o výnos konkrétneho futures mesiaca.",
+          "impact": "Vyššia ropa zvyšuje nákladové riziko pre dopravu. Na týždenné porovnanie futures treba používať rovnaký kontraktný mesiac, najmä pred vypršaním januárovej WTI.",
+          "sources": [
+            {
+              "label": "Reuters – ropný trh",
+              "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa v sobotu dostal nad 47 000 USD",
+          "body": "V dennej sérii Investing.com bol 19. decembra záver BTC 47 073 USD (+2,92 % podľa zdroja), s rozpätím približne 45 712 až 47 432 USD. Ide o dennú sériu konkrétneho poskytovateľa, nie o rovnaký čas odčítania ako v týždennom prehľade Coinbase/FRED.",
+          "impact": "Kryptopohyb pokračuje mimo akciovej seansy, ale sám osebe nepredpovedá pondelkové otvorenie technologických akcií.",
+          "sources": [
+            {
+              "label": "Investing.com – denná história BTC",
+              "url": "https://ca.investing.com/crypto/bitcoin/historical-data"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Francúzsko zasiahli protesty proti životným nákladom",
+          "body": "Reuters 19. decembra zaznamenal protesty proti vysokým životným nákladom vo viacerých francúzskych mestách a stovky zadržaní. V Paríži úrady zakázali pochod, ale povolili zhromaždenie mimo hlavných nákupných ulíc. Predajne sa na protesty pripravovali počas posledného víkendu pred Vianocami.",
+          "impact": "Obmedzenia menia podmienky pre maloobchod v najrušnejšom období roka. Dopad na tržby jednotlivých reťazcov ešte nie je vyčíslený.",
+          "sources": [
+            {
+              "label": "Reuters – priebeh",
+              "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+            },
+            {
+              "label": "AP – verejné opatrenia",
+              "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120"
             }
           ]
         },
         {
           "category": "Politika",
           "title": "Kolumbia schválila oslabenú daňovú reformu",
-          "body": "Reuters 19. decembra informoval o schválení reformy s odhadovaným rozpočtovým efektom 50 biliónov pesos. Obe komory ešte musia zosúladiť text.",
+          "body": "Kolumbijský kongres schválil užšiu verziu reformy. Podľa odhadov citovaných Reuters má priniesť približne 50 biliónov pesos (14,5 mld. USD) kombináciou vyšších príjmov a škrtov, asi polovicu pôvodného zámeru. Komory ešte musia zosúladiť text.",
           "impact": "Menší než plánovaný efekt môže komplikovať stabilizáciu dlhu a rokovania s MMF.",
           "sources": [
             {
-              "label": "www.investing.com",
-              "url": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517"
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/"
             }
           ]
         },
         {
-          "category": "Trhy",
-          "title": "Posledná seansa: americké indexy",
-          "body": "V piatok 18. decembra Nasdaq Composite uzavrel na 24 888,18 (+1,9 %), S&P 500 na 7 301,33 (+1,5 %), Dow na 49 574,63 (+1,2 %) a Russell 2000 na 2 687,17 (+0,7 %). Ide o víkendové zopakovanie poslednej seansy, nie nový sobotný pohyb.",
-          "impact": "Zotavenie po výpredaji nie je potvrdením dlhodobého obratu. AP uvádza mierny rast Brentu a stabilné výnosy dlhopisov; presné záverečné ceny komodít a sobotný bitcoin sa nepodarilo overiť.",
+          "category": "Politika",
+          "title": "Biely dom chce predĺžiť prácu skupiny pre voľby 2020",
+          "body": "Donald Trump 19. decembra podľa Reuters povedal, že požiadal pracovnú skupinu preverujúcu možné čínske zasahovanie do volieb v roku 2020, aby pokračovala do 28. januára 2027. Je to oznámenie zamýšľaného predĺženia, nie výsledok vyšetrovania ani dôkaz zásahu.",
+          "impact": "Pre posúdenie veci budú rozhodujúce zverejnené zistenia a ich dôkazy, nie dĺžka mandátu skupiny.",
           "sources": [
             {
-              "label": "apnews.com",
-              "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/trump-says-he-wants-group-probing-alleged-china-interference-work-longer-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Moody’s ponechala Slovensku rating A3",
+          "body": "Ministerstvo financií v piatok informovalo TASR, že Moody’s potvrdila Slovensku rating A3 so stabilným výhľadom. TASR výsledok zaradila do prehľadu z 19. decembra. Potvrdenie nie je zvýšenie ratingu ani záruka nižších úrokov.",
+          "impact": "Rating je jedným z podkladov, ktoré investori používajú pri nákupe slovenských dlhopisov. Skutočná cena nového financovania závisí aj od trhových sadzieb a rozpočtového výhľadu.",
+          "sources": [
+            {
+              "label": "TASR – prehľad slovenskej ekonomiky",
+              "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026121900000189"
             }
           ]
         },
         {
           "category": "Zaujímavosti",
-          "title": "Video: francúzske protesty",
-          "body": "Franceinfo 19. decembra zverejnila reportáž o bezpečnostných opatreniach a obmedzeniach demonštrácií.",
-          "impact": "Doplňujúci pohľad na konflikt medzi ochranou verejného poriadku a právom protestovať.",
-          "sources": [
-            {
-              "label": "www.youtube.com",
-              "url": "https://www.youtube.com/watch?v=81o69HTdHc8"
-            }
-          ]
-        },
-        {
-          "category": "Zaujímavosti",
-          "title": "Rozhovor o bezpečnosti šifrovania",
-          "body": "ABC News priniesla 19. decembra austrálskeho času rozhovor o zrýchlení prechodu Microsoftu na odolnejšie šifrovanie. Samotné oznámenie bolo už 18. decembra.",
-          "impact": "Podniky by mali mapovať používané kryptografické algoritmy; nejde o dôkaz, že dnešné šifrovanie bolo plošne prelomené.",
+          "title": "Microsoft podľa ABC urýchľuje ochranu šifrovania",
+          "body": "ABC News 19. decembra austrálskeho času priniesla rozhovor o pláne Microsoftu presunúť cieľ prechodu kritických systémov z roku 2029 na koniec 2027. Je to preventívna modernizácia a plán jednej firmy, nie tvrdenie o plošnom prelomení dnešného šifrovania.",
+          "impact": "Firmy môžu začať inventúrou kryptografie a overením plánov svojich dodávateľov; nie je to dôvod na svojpomocné zmeny bezpečnostných protokolov.",
           "sources": [
             {
               "label": "www.abc.net.au",
