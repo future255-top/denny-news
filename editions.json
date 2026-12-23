@@ -2973,6 +2973,253 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Záložný RSS prehľad",
+      "summary": "Spravodajské obdobie 2026-12-22. Automatický výber titulkov; nejde o overené DENNY noviny. Bez potvrdených trhových údajov a analýz.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior - NPR",
+          "body": "Titulok zo zdroja NPR. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "NPR",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "OpenAI shuts down agents planning group wedding, creating 'daughter' - USA Today",
+          "body": "Titulok zo zdroja USA Today. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "USA Today",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE5mTG0zaHRtYkYxbFpDUzNfWURvcEJ3dWJYdHBFNG5XbFF4YW5wNzMwQ1MtUktMMUkzQU00ZC1XNWRnb0I5NldlcndqcFppb0cydG9zeVg5UTVXcmJYV1VyZEJhR1ZaTG9TaXU1YkVoR25Kb3pScFVoLWZaT1duN0REbkVrTXZNNWZyaHVxbEdrWW5xSllsYXhueEFnS1dE?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+          "body": "Titulok zo zdroja Reuters. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "OpenAI Says Its AI Agents Held a Wedding and Had a Daughter. Where’s the Evidence? - ZME Science",
+          "body": "Titulok zo zdroja ZME Science. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "ZME Science",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3NPUnlWNElMVkpSSXVMMW9xaUJpbnFDVVpsLTFFVXVWeHIzZk4za0xiZFBQUWw3dUVBbDJaX00xWVIyR2w2XzJRRjE4Tm9IaEJlRmtxejJfYWVDcWxIYl84V0lSTENTa1NWUzQ0R1VVVGZKQk9wMjlxRVlqNGpHSkZ4WGxHQ016U3RRNHRyOVB0b2IwX0hENzhQemE4QUZxdTZwb0pqX1VOdFBLMHA4RzNSS0k?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "OpenAI Has Bypassed “Most of Nvidia’s Software Moat,” per SemiAnalysis. That’s Great News for AMD - Yahoo Finance",
+          "body": "Titulok zo zdroja Yahoo Finance. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTRpYWNyXzBkSTN1dGhsa2k4eFR1emE0VVFpR0dQMER5LV9GbFBKYi1rLTE1YmZXcjBuMkFVVkdPR2xMa0JVemZqVGVQbDdJMkdyU2tjdVI4eW43MXhVSWxVSE9MYnNUZklfenFEWmpmTjdJV3RvWUtiSGpnMGJVcmtzQS1QNVpsUFBoaU0tTi1CYlM0T0NrNzRMQWtiMXpTOEE?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "VCs shift to harder-to-replicate tech as AI erodes software moats - PitchBook",
+          "body": "Titulok zo zdroja PitchBook. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "PitchBook",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0hobUV5MXpsRkdySF9oMzhfM2Jfbk1ZQUEzTlU0NDd2TXI4dHZmWWpQLWViRl9nQVdyYjB6SlJVR25BRjVNLUh1Q1BtQkhpSVdLWF9BV3loaXdfWHdUWDJ5UHBMdHVwQkx5X1FJaEdxQy1jemZlcERoQTdFbmRjSUE0X3A1cnNkdlRLRUNOZHNoTXpFbGFySXZUYi1UYmNPYk1J?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Kennedy Provision to Strengthen Export Control Penalties Heads to President Trump - Forth.News",
+          "body": "Titulok zo zdroja Forth.News. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Forth.News",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrZ2NjdmV2d2h2Q05TVVByYzZiUlIyYU5DM0p3cHA3dWRyMGZBMlV1ckNzX3hYWFNhZ3pHb3FDcTFYVDNoaHh6R3VXWWFHUUFzX0JnTzFMby00UlNYU0hOaVVsSjltVUZyaXBBdzliQmQ2UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "What's Going On With Palantir Technologies Stock Tuesday? - Benzinga",
+          "body": "Titulok zo zdroja Benzinga. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFhmMFl2aGhJQ19YYkpVZmFFckRjV21uQVFmU0hIQzhITV9Ya09XNGYyMWxMb2M1U1A1R1hFS0RkZGp5MlZyS0s4emxiQngxNE0wS0pJbnQtTWg1RHRPem9pMXYzS2JmZWd1SERMbHpBbjBMYVc4QzhuNFF5OEhvUE5rZnlPdURBTXUxU3p3QXBkREx0WDV1OC1SUUNwLWw2Q2hmQUNjaERFRkZtZThz?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Circle Is Betting $300 Million That You'll Trade Stocks and Oil Like Crypto. Here's What It Means for CRCL Investors. - The Motley Fool",
+          "body": "Titulok zo zdroja The Motley Fool. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3hfSFFSZTVueXVfaDlZT2xsNlBQVWdiZE0zQTQ1UF9nQUtzOTM2eFVYaUR3NUJ1YUhuNVVmMVl1b01iRnBBMXJVMnZWMWtTcktHLTdWY3ptWkRUOUJNUzdnbHFzbGdHazZ4ZER6R21ibzEzcnBhZGIwU1QtZ3o0RlBERkFROGdyaHdaUnpPanVBWHpsa3hSOWJyWlFIU2RUU3ZDUFY0OFdqOEl3MkxtSkJYM1c3MGZqQTJLN2ZqTERzbEgxbDFDT1ZXa08tVjJhS0dlVXdnVXF3UUpGWnRjdFN4MG5Wa2VFcG84?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market - CoinDesk",
+          "body": "Titulok zo zdroja CoinDesk. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHhjVXp3emVSM2dxOURlOF9COEVMeEFza09lNXVqUGhZeTNyUzE5UmpxMTYwc2h5NGNvWXZtNTRna3l5MXdOZXhLWnhCSzJhWnR4MUx1M2RnY3pONmRmNTRnYmJ5bk1CWGZDOHUzNXh0dndOc3doOHA1WU9RMDlhZXRyaVVyQlhta2tBT3NaLTFla0xWTDN6UGZLSTZneTlMajdqelIxZTUyb2lOdGVyRDM1UHYwQlBqV1RGQ0xpYU40ZGF3ZE5iX1dreEZPMERTZldheTFn?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Canada finds new buyers for oil and gold, but tariff-hit manufacturers lag - PrimeXBT",
+          "body": "Titulok zo zdroja PrimeXBT. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "PrimeXBT",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3lHRF9Ka0VzSkh1OXZfaUxJRkttU1hEZU1qR1B4a3FyTEFjX05JUFN6a2xvMmdDTnFhSVJzSHlVd05xd1ZvNzZCdmdvSjNZcFZUWURSUV9oWHlhakgxYWR0bmhEWDV5Mk5BYTZLek1pYmJ5V0Jha3I0dEI2c080cjZURjZQbzFycFZsYUJ0dlFBc0NFUmU4WUVXWGx6N0RoalE?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge - investingLive",
+          "body": "Titulok zo zdroja investingLive. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "investingLive",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZlhnZjNfUFJBbWUyNWhlM2c0RjR4TjBEQmlNckJ4MFBaZWliY080UDlSSlI3bXlycnJ3bVJtdGFocWZFWEdBN2pxRlE0LXlMYUgwM3RmY0kwSUUzRjBOV1BUZ3hPaDBSSDlJQ1hKSWQ1UklJU3A1bDBEazlxaTJNTHJaaWdCeTBhUkdOV2tSZXVWQXFkaTRkaEo5anJHaWNxY19YZjBDZE1xeERaY3Rlc1RtV2E1cGgwMzF6MTVOT2dKRHU2bUE?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend? - Yahoo Finance",
+          "body": "Titulok zo zdroja Yahoo Finance. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXBWc0d5aFpYUHhpZnRtZ3hXQXI0SXQ1MDBMTXZNZzlMOHh2VEk2Tm9FbTdpVlBPRzlFUzJYenowVzV6UjFDa1ZWanprVzdUUlV4XzFHTjg3OFRVQ0xFTElhMnNJa0lRcWVnWTlNLXNuaDVzMkxRZkVrbTlULUR4MUhlZ2pIU0JvdHB6Ri1ieG05OWMwSHNZN015TDVBQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Why Paychex Stock Jumped After Earnings Today - The Motley Fool",
+          "body": "Titulok zo zdroja The Motley Fool. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFdINDVGbmJnMnZtWTRoOWRJVEpKR1JjdFJiVXJwWURnM1Exc1lnREh6aldMNTRtY3U0MEJabzVhM19fTnV5Z0ZPRUtUUXdpSWVIT29OUFdUSURvaUktWTBRZmh5bjZuOW1ndUpBckkxaWpYeGdLVngtSkhYVFQtX2JualVQV3ktaDFWcmJzR3l0dw?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "What Paychex (PAYX) Said on Its Q2 Earnings Call - TradingView",
+          "body": "Titulok zo zdroja TradingView. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXdPVXlhSnNfM0lTSzRPZTNkODhBQ0xSVTlpd2d6NndkdGRGYjNaM0F2NlF4bkpfMlEyR2wyU1lnbTRwSFJXLVNHbEN1YXdLZm51NnJmMnV4emR4V250XzRFeU9rLTRQWGZZTFdQMUswcHFKUFQ3a0FfelFUZjlJcFVpdlpISEVLMngtMXlvSHJOLUt5aGFhVVczdVp3VUZUdmVQSTdDWEU4WTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "AeroVironment: Lasers Will Transform The Company And Double Revenue In 3 Years (Rating Upgrade) - Seeking Alpha",
+          "body": "Titulok zo zdroja Seeking Alpha. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2hFRVU4NkNmQXhFWXlMMUxnbjl0eW5HN3YzUWRFSDI3aVBQMXpxSkdzVkVvN1Q2R09XYVlOb2huQkdLUjBJTktMTktVeEVGbjhyeUVzbUtMT2dLVF90aWhLVVhzSC1jbzFwQy1sS0FxRWlnUzh5VGctclh3b20xMWF2eFZyRnBWemMxWjJGcWtYVlMxSHZMWWxJdm1FNzllaFFWZ0lYWUYtUDFVcHgtRVptRW5hM0tUaHc1TXN4X2QwbWMz?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Four trends that defined geopolitics in 2026 - World Economic Forum",
+          "body": "Titulok zo zdroja World Economic Forum. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "World Economic Forum",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRfbEVpbGhYSVdZUHZ0c1Bmem5iMlNsMnZKN0JRVkJBbS00emV5N1h6OWktakxxZHo1N3FWY0xFeXFBQnFhS00weS1na2VuQ1g1ZlpuUWFsMl8tYlpTMHoyaVRDclJYZDFjTG9GWmh0NlhUdEdJaGVnQ05tbTRwaUVGQjFKa0ZXc05FUU1CTmtaZkNMMHlFdGR3ZGt4SU5pMVBz?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "London students and faculty reveal their plans for the winter break - Northeastern Global News",
+          "body": "Titulok zo zdroja Northeastern Global News. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Northeastern Global News",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yd012bVV0RXQyTzJlSTRCTXFob1ZnYlluMlhWUXE4WTgyZ0ZyU3pGM1RITnFhMWhNOGpRM1lxU0J6WDNkZXUyaGpuMTN2RnNJYm96RXh0aVBRYjZWcG0zdWRzem12MnVLbjl6ODk5bVJKbmhUSDBEWTVpS2FvY00?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "‘Separating politics from economics’ does not exist in China-Japan ties: Global Times editorial - Global Times",
+          "body": "Titulok zo zdroja Global Times. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "Global Times",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40S3RzSjR5NlFZQjlhWTM3X2NBNVhlWUt4RmhuSV9aN1o4dmt5TFBCOUJ1MXhEbkRmbE1LNUxpQVFnRW56OFI2ZHhXdVR4bEgxQ1VvLVlabmZZelo1Um9XNEhR?oc=5"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "It’s Not Too Late for Washington to Take the Energy Transition Seriously - World Politics Review",
+          "body": "Titulok zo zdroja World Politics Review. Obsah článku nebol nezávisle overený ani preložený.",
+          "impact": "Záložný prehľad odkazov, nie overená redakčná analýza.",
+          "sources": [
+            {
+              "label": "World Politics Review",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSU1NQnM4c21fQktVODdEZ25xTHVSTTN3eEc4REg0UzhMZEN6NDlkWDlDaWRTM2pGZTZMZjFjUmVLTmRnQUhiOHRVOHZhTWFZSHlfZDFtT3QxeW1wbkJ4a1libS14bmVVOWpjU0M2aEtQV0RMQjVFaU9IZks1aWMzbHpralhMdw?oc=5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
