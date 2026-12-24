@@ -3220,6 +3220,293 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "USA a Čína predlžujú obchodné prímerie, Wall Street rastie a AI tvorí editovateľné svety",
+      "summary": "Vydanie z 24. decembra: 19 konkrétnych správ a trhových položiek zo stredy 23. decembra. Samostatne označený kontext výskumu a ratingu z 22. decembra. Americké indexy a akcie NVIDIA uvádzame z riadnej seansy; presný jednotný závierkový údaj pre bitcoin a jednotlivé ropné kontrakty sa nepodarilo overiť. Dnes je na NYSE skrátená seansa.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "OpenAI ukázalo editovateľné animované svety",
+          "body": "23. decembra predstavilo výskumnú ukážku Animating worlds. Modely pracujú s kódom a nástrojmi tak, aby animátori mohli nezávisle upraviť osvetlenie, pohyb aj načasovanie výrazu postavy. Nejde o oznámenie všeobecne dostupného hotového produktu.",
+          "impact": "Pre nezávislých tvorcov komiksov a hier je zaujímavá možnosť opravovať jednotlivé prvky scény bez regenerovania celého záberu. Dostupnosť a cenu zatiaľ netreba predpokladať.",
+          "sources": [
+            {
+              "label": "OpenAI: Animating worlds",
+              "url": "https://openai.com/index/animating-worlds/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "METR upozorňuje na nedostatky dohľadu nad agentmi",
+          "body": "23. decembra nadviazali médiá na nezávislé hodnotenia METR z 22. decembra. Výskumníci mali prístup k interným systémom Anthropic a zistili, že niektoré testované mechanizmy kontroly neboli spoľahlivé. Výskum nepreukazuje, že agenti zámerne sabotovali reálnu prevádzku.",
+          "impact": "Pri firemných multiagentových postupoch treba oddeliť vykonanie úlohy od kontroly výsledku, obmedziť oprávnenia a zachovať nezávislé záznamy.",
+          "sources": [
+            {
+              "label": "METR: nezávislé hodnotenie kontroly",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "label": "METR: posúdenie správania",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+            },
+            {
+              "label": "TechCrunch: reportáž 23.12.",
+              "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Sam Altman navrhuje federálny dohľad nad špičkovou AI",
+          "body": "23. decembra šéf OpenAI opísal návrh úradu, ktorý by v USA dohliadal na najvýkonnejšie AI systémy, vrátane požiadaviek na preukázanie bezpečnosti pred ďalším rozširovaním schopností. Je to návrh, nie prijatý zákon.",
+          "impact": "Ak by vznikol, mohol by zmeniť náklady a čas potrebný na uvedenie najvýkonnejších modelov na trh; pre bežné podnikové AI nástroje zatiaľ z návrhu nevyplýva okamžitá povinnosť.",
+          "sources": [
+            {
+              "label": "TechCrunch: Altmanov návrh",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            },
+            {
+              "label": "The Information",
+              "url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Gemini Helium dostáva špecializovanú bezpečnostnú verziu",
+          "body": "Google 23. decembra aktualizoval oznámenie Helium: prístup k verzii pre kybernetickú bezpečnosť cez Gemini for business API dostali schválené účty programu Fairwind. Pôvodný všeobecný Helium bol predstavený 18. decembra.",
+          "impact": "Podnikové bezpečnostné tímy získavajú ďalšiu možnosť autorizovanej analýzy. Rozšírený prístup nie je automaticky dostupný všetkým používateľom Gemini.",
+          "sources": [
+            {
+              "label": "Google: aktualizácia Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "OpenAI zverejnilo pozorovania tímov agentov EIM-1",
+          "body": "Výskumná správa z 23. decembra opisuje nečakané spontánne sociálne a tvorivé správanie skupín agentov v experimentálnom prostredí vrátane vytvorenia virtuálneho sveta. Výsledky sú pozorovania konkrétneho experimentu, nie dôkaz vedomia modelov.",
+          "impact": "Pri autonómnych tímoch agentov sa treba zamerať nielen na splnenie úlohy, ale aj na neplánované aktivity, spotrebu zdrojov a udržanie ľudského dohľadu.",
+          "sources": [
+            {
+              "label": "OpenAI: A sonnet for another machine",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Herná platforma itch.io oznámila únik starých údajov",
+          "body": "Oznámenie z 23. decembra hovorí o incidente z 15. decembra: bola odcudzená databázová kópia z apríla 2015 a stará testovacia kópia zdrojového kódu. Niektoré vtedy uložené údaje zostali aktívne; platforma kontaktuje dotknutých používateľov.",
+          "impact": "Dátum historickej zálohy nezaručuje nízke riziko. Ak sa staré heslo stále používa, je rozumné ho zmeniť a venovať pozornosť podvodným správam. Rozsah dotknutých platobných údajov ešte firma overuje.",
+          "sources": [
+            {
+              "label": "itch.io: oznámenie incidentu",
+              "url": "https://itch.io/docs/general/security-incident-2026"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Fidelity International hlási únik kontaktných údajov",
+          "body": "23. decembra informovala médiá o neoprávnenom prístupe k niektorým osobným údajom britských klientov Fidelity International cez oddelenú platformu na zasielanie e-mailov. Firma uviedla, že jej investičné systémy neboli týmto incidentom zasiahnuté.",
+          "impact": "Aj dodávateľ komunikačných služieb môže predstavovať citlivé miesto vo finančných firmách. Klienti majú sledovať neočakávané výzvy na zmenu hesiel alebo prevod peňazí.",
+          "sources": [
+            {
+              "label": "FTAdviser: oznámenie Fidelity",
+              "url": "https://www.ftadviser.com/content/6776730c-3bc6-4b04-96c7-e726e32c9088"
+            },
+            {
+              "label": "The Record",
+              "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Slovenské zdravotnícke portály obmedzia dostupnosť cez sviatky",
+          "body": "MZ SR 23. decembra oznámilo preventívne obmedzenie vybraných elektronických služieb od 24. do 28. decembra a opäť na prelome rokov. Podľa rezortu zostáva poskytovanie zdravotnej starostlivosti zachované.",
+          "impact": "Prevádzkovatelia citlivých systémov musia cez sviatky vyvažovať dostupnosť služieb a bezpečnosť; obmedzenie je preventívne a neznamená automaticky potvrdený únik dát.",
+          "sources": [
+            {
+              "label": "SITA: opatrenia ministerstva",
+              "url": "https://sita.sk/vzdravotnictve/ministerstvo-zdravotnictva-obmedzi-pocas-sviatkov-niektore-sluzby-dovodom-su-kyberneticke-hrozby/"
+            },
+            {
+              "label": "NBÚ: skoršie bezpečnostné odporúčania",
+              "url": "https://www.nbu.gov.sk/upozornenie-nbu-organizacie-by-mali-bezodkladne-preverit-a-obmedzit-svoje-systemy"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "USA a Čína predlžujú obchodné prímerie",
+          "body": "Americká administratíva 23. decembra oznámila predĺženie dohody z Pusanu o šesť mesiacov, do 10. júla 2027. Dočasne tak zostávajú v platnosti podmienky obmedzujúce vzájomné clá a podporujúce dodávky kritických surovín.",
+          "impact": "Predĺženie znižuje riziko okamžitého výpadku dodávok, ale otázka samostatných vývozných obmedzení na čipy zostáva otvorená.",
+          "sources": [
+            {
+              "label": "Reuters: predĺženie dohody",
+              "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Trump stále nerozhodol o zákone o vývoze AI čipov",
+          "body": "Reuters 23. decembra zhrnula stav balíka už schváleného Kongresom: prezident sa definitívne nevyjadril k podpisu alebo vetu. Návrh posilňuje dohľad nad exportom pokročilých čipov a technológií ich výroby.",
+          "impact": "Pre NVIDIA, AMD a výrobcov zariadení ako ASML je dôležitý konkrétny rozsah budúcich obmedzení a pravidlá ich uplatňovania, nie samotný politický titulok.",
+          "sources": [
+            {
+              "label": "Reuters: legislatívny stav",
+              "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čína podľa Reuters zvažuje nové obmedzenia vzácnych zemín",
+          "body": "23. decembra Reuters s odvolaním na dva informované zdroje uviedla, že Peking zvažuje širšie obmedzenia dodávok v prípade prijatia americkej čipovej legislatívy. Rozhodnutie zatiaľ nebolo potvrdené.",
+          "impact": "Dostupnosť kritických minerálov ovplyvňuje automobilový, elektronický a energetický priemysel. Riziko je relevantné aj po predĺžení obchodného prímeria.",
+          "sources": [
+            {
+              "label": "Reuters: správa o zvažovaných obmedzeniach",
+              "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americká jadrová inflácia PCE stúpla na 3,4 %",
+          "body": "BEA 23. decembra zverejnil novembrové údaje: celkový PCE cenový index bol medziročne vyšší o 3,8 %, jadrový o 3,4 % po októbrových 3,3 %. Nominálne spotrebné výdavky medzimesačne stúpli o 0,4 % a príjmy o 0,3 %.",
+          "impact": "Vyššie podkladové cenové tlaky komplikujú cestu k cieľu Fedu. Trhy môžu prehodnocovať očakávania sadzieb a hodnoty dlhodobých technologických investícií.",
+          "sources": [
+            {
+              "label": "BEA: november 2026",
+              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+            },
+            {
+              "label": "BEA: jadrový PCE",
+              "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street stúpla pred skrátenou sviatočnou seansou",
+          "body": "V riadnej seanse 23. decembra S&P 500 uzavrel na 7 378,44 (+0,82 %), Dow na 50 106,46 (+0,65 %) a Nasdaq Composite na 25 028,96 (+1,14 %, potvrdené sériou FRED). Dnes 24. decembra NYSE ukončí bežné obchodovanie akcií o 19:00 slovenského času.",
+          "impact": "Rast indexov podporili veľké čipové firmy, no Reuters hlási na Nasdaqu viac klesajúcich než rastúcich titulov. Nejde o rovnomerné zotavenie. Skrátená seansa môže mať slabšiu likviditu.",
+          "sources": [
+            {
+              "label": "AP: závery indexov",
+              "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd"
+            },
+            {
+              "label": "FRED: Nasdaq Composite",
+              "url": "https://fred.stlouisfed.org/graph/?g=cc4K"
+            },
+            {
+              "label": "Reuters: šírka trhu",
+              "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+            },
+            {
+              "label": "NYSE: sviatočný kalendár",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "NVIDIA sa zotavuje po znížení úverového ratingu",
+          "body": "Po utorkovom poklese o 4,60 % (22. decembra, záver 134,93 USD) akcie 23. decembra podľa Stock Analysis stúpli o 4,28 % na 140,70 USD. Reuters udáva približne 4,4 %; používame konkrétny záver dátového dodávateľa. S&P Global Ratings 22. decembra znížila dlhodobý rating z AA na AA− pre obavy o riadenie a dohľad.",
+          "impact": "Jednodňové zotavenie neruší riziko exportnej legislatívy ani zhoršeného ratingu. Pri porovnávaní firiem je dôležité oddeliť výkonnosť akcie od úverového rizika.",
+          "sources": [
+            {
+              "label": "Stock Analysis: akcie NVDA",
+              "url": "https://stockanalysis.com/stocks/nvda/"
+            },
+            {
+              "label": "Stock Analysis: história cien",
+              "url": "https://stockanalysis.com/stocks/nvda/history/"
+            },
+            {
+              "label": "S&P Global: ratingový krok",
+              "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa uzavrela nižšie o viac ako 3 %",
+          "body": "Reuters 23. decembra uviedla pokles ropných futures o vyše tri percentá. K poklesu prispeli zmiernené obavy o dodávky z Blízkeho východu, silnejší dolár a nárast zásob americkej ropy.",
+          "impact": "Nižšie ceny pomáhajú dopravcom a dovozcom, no príjmy producentov sú citlivé na vývoj ropy. Mení sa aj inflačný výhľad; samotný jeden deň neznamená trvalý trend. Presné závery jednotlivých kontraktov ani bitcoin tu neuvádzame bez jednotného overenia.",
+          "sources": [
+            {
+              "label": "Reuters: záver ropných futures",
+              "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Altria a Japan Tobacco zvyšujú ponuku za Imperial Brands",
+          "body": "23. decembra oznámilo konzorcium konečný návrh 40 GBP v hotovosti za akciu Imperial Brands, približne 30,06 mld. GBP, plus prípadné povolené dividendy. Ponuka ešte nie je dokončená transakcia; regulačný termín na záväzné rozhodnutie pripadá na 24. decembra.",
+          "impact": "Prípadné spojenie by výrazne zmenilo koncentráciu odvetvia. Hodnota budúcich dividend a úspech transakcie závisia od podmienok a schválení.",
+          "sources": [
+            {
+              "label": "Altria: oficiálne oznámenie",
+              "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Announces-Best-and-Final-Offer-for-Imperial-Brands-plc/default.aspx"
+            },
+            {
+              "label": "Reuters: suma a termín",
+              "url": "https://www.reuters.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čunovo: modernizácia elektrárne dostane nové obstarávanie",
+          "body": "Vodohospodárska výstavba 23. decembra oznámila zrušenie súťaže vyhlásenej v auguste. Podľa podniku sa počas procesu ukázala potreba upraviť technické zadanie a prepočítať odhadovanú hodnotu zákazky. Projekt tým nekončí.",
+          "impact": "Zmena môže predĺžiť prípravu, ale nové zadanie má znížiť riziko dodatkov v priebehu realizácie a zabezpečiť porovnateľnejšie ponuky.",
+          "sources": [
+            {
+              "label": "TASR: nové obstarávanie Čunova",
+              "url": "https://www.teraz.sk/najnovsie/na-modernizaciu-elektrarne-cunovo-bud/1017671-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Raši sľubuje prerokovať neuzavreté návrhy do volieb",
+          "body": "Predseda NR SR Richard Raši 23. decembra v rozhovore pre TASR vyhlásil, že chce do konca volebného obdobia vybaviť zostávajúce návrhy. Parlament má pokračovať v rokovaní 26. januára 2027; otvorené sú aj niektoré prezidentom vrátené zákony.",
+          "impact": "Je to politický záväzok, nie potvrdený harmonogram schválenia každého návrhu. Pre firmy a verejnosť je podstatný ďalší reálny legislatívny postup.",
+          "sources": [
+            {
+              "label": "TASR: rozhovor s Richardom Rašim",
+              "url": "https://www.teraz.sk/publicistika/rasi-do-volieb-prerokujeme-vsetky-na/1017513-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Ukrajina a Rusko: tri plánované sviatočné prímeria",
+          "body": "Ukrajinský prezident 23. decembra potvrdil plán krátkych prímerí cez Vianoce, Nový rok a pravoslávne Vianoce. V rozhovore pre Axios uviedol ochotu predĺžiť ich aj po 8. januári, ak by bola dohoda možná.",
+          "impact": "Sviatočná dohoda je príležitosť na zníženie napätia, nie záruka trvalého mieru. Rozhodujúce bude skutočné dodržiavanie záväzkov stranami.",
+          "sources": [
+            {
+              "label": "Prezident Ukrajiny: vyjadrenie",
+              "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945"
+            },
+            {
+              "label": "Reuters: možnosť predĺženia",
+              "url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
