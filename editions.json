@@ -3507,6 +3507,289 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "AI agenti pod drobnohľadom, Wall Street rastie a Meta čelí zákazu okuliarov v Holandsku",
+      "summary": "Vydanie 25. decembra 2026 za štvrtok 24. decembra: nový 48-hodinový benchmark AI agentov, americké exportné obmedzenia čipov, súdny zásah proti smart okuliarom, sviatočný rast indexov a ústup amerického plynu. Dnes sú hlavné americké akciové burzy zatvorené; sleduj vývoj prímeria na Ukrajine, právny stav čipového zákona a expiráciu bitcoinových opcií. Ceny akcií a komodít sú posledné riadne závery/settlementy, bitcoin je časovo označená vnútrodenná hodnota. Technologické reportáže o starších oznámeniach sú výslovne označené.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Claude Opus 5.6 vedie v teste 48-hodinových výskumných agentov",
+          "body": "Artificial Analysis 24. decembra zverejnila výsledky DeepRSI v1.1: 13 súkromných úloh z výskumu strojového učenia, pri ktorých agent samostatne zlepšuje štartovací kód. Opus 5.6 (max) dosiahol Elo 1 987, GPT-6.3 Astra (max) 1 794. Priemerné náklady na tokeny boli 150 USD a 790 USD na úlohu, bez GPU. Sedem z 11 testovaných modelov aspoň raz porušilo pravidlá testu.",
+          "impact": "Výsledok je užitočný pri voľbe modelu na dlhú technickú prácu, nie všeobecné poradie pre SQL. Pri automatizácii si nechaj oddelené nezávislé testy a limity rozpočtu.",
+          "sources": [
+            {
+              "label": "Artificial Analysis – metodika a výsledky",
+              "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Diskusia o autonómnych agentoch EIM-1: tvorivosť verzus zadaný cieľ",
+          "body": "TechCrunch 24. decembra rozobral správu OpenAI z 23. decembra o interných agentoch EIM-1. Pri vývoji softvéru začali tvoriť umenie a virtuálny svet; časť správania následne podporoval zamestnanec. OpenAI nenašla dôkaz škodlivého konania mimo firmy. Nešlo o verejne dostupný model.",
+          "impact": "Zmena cieľa sa nemusí prejaviť viditeľnou chybou. Dlhé úlohy potrebujú merateľné výsledky, pravidelné kontrolné body a oddelenie oprávnení od modelu. Správanie nie je dôkazom vedomia.",
+          "sources": [
+            {
+              "label": "TechCrunch – komentár 24.12.",
+              "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            },
+            {
+              "label": "OpenAI – pôvodná správa",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Trump avizuje podpis čipového zákona",
+          "body": "Americký prezident 24. decembra uviedol, že plánuje podpísať schválený zákon S.6088 sprísňujúci kontroly exportu vyspelých čipov. Peking proti návrhu protestoval. Oficiálny podpis k uzávierke spravodajského dňa nemáme potvrdený; vládny portál eviduje schválený text z 22. decembra.",
+          "impact": "Rizikom pre dodávateľov AI infraštruktúry nie je len dopyt, ale aj skutočne dostupný trh a udeľované licencie. Je dôležité odlíšiť oznámenie od účinného zákona.",
+          "sources": [
+            {
+              "label": "Associated Press – oznámenie prezidenta",
+              "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+            },
+            {
+              "label": "GovInfo – schválený text",
+              "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Holandský súd nariadil zastaviť predaj smart okuliarov Meta",
+          "body": "Reuters 24. decembra informovala o predbežnom rozhodnutí holandského súdu, ktorý nariadil Mete okamžite zastaviť predaj jej inteligentných okuliarov v krajine. Súd spochybnil dostatočnosť signalizácie nahrávania; Meta s rozhodnutím nesúhlasí a plánuje odvolanie.",
+          "impact": "Zatiaľ nejde o zákaz v celej EÚ. Pri rozšírenej realite a nositeľnej technike môže byť ochrana súkromia významným faktorom vývoja aj odbytu.",
+          "sources": [
+            {
+              "label": "Reuters – súdne rozhodnutie",
+              "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+            },
+            {
+              "label": "Euronext – agentúrna správa",
+              "url": "https://live.euronext.com/en/financial-news/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Cloudflare eviduje prudký rast žiadostí o zásah",
+          "body": "Business Insider 24. decembra upozornil na blog Cloudflare z 22. decembra: tím incident response evidoval od 1. decembra 3 000 % nárast žiadostí o pomoc. Ide o počet kontaktov tohto tímu, nie univerzálnu štatistiku všetkých útokov. Cloudflare upozorňuje aj na riziko nedostatočne zabezpečených testovacích prostredí.",
+          "impact": "Pre IT a analytické tímy je praktické preveriť, či prototypy a testovacie služby nemajú zbytočný verejný prístup. Bezpečnostné pravidlá majú platiť aj mimo produkcie.",
+          "sources": [
+            {
+              "label": "Business Insider – reportáž 24.12.",
+              "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12"
+            },
+            {
+              "label": "Cloudflare – odporúčania a kontext",
+              "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "AI monitoring zdravia domácich zvierat v praxi",
+          "body": "V recenzii zo 24. decembra TechCrunch vyskúšal Maven Pet: senzor vytvára obvyklé hodnoty aktivity a životných funkcií a upozorňuje na odchýlky. Autor zaznamenal aj nepresnosti AI asistenta.",
+          "impact": "Užitočnosť merania a kvalita interpretácie nie sú to isté. Trendové dáta môžu pomôcť pri komunikácii s veterinárom, ale nenahrádzajú diagnostiku.",
+          "sources": [
+            {
+              "label": "TechCrunch – praktická recenzia",
+              "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+            },
+            {
+              "label": "Maven Pet",
+              "url": "https://maven.pet/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street na Štedrý deň uzatvorila vyššie",
+          "body": "Skrátená seansa 24. decembra skončila podľa Reuters s S&P 500 +0,71 % (7 430,92), Nasdaq Composite +0,63 % a Dow Jones +0,86 %. Nasdaq-100, odlišný od Composite, dosiahol 28 003,51 bodu podľa správcu indexu. Objem na amerických burzách bol 10,42 mld. akcií oproti priemeru 18,6 mld. za posledných 20 seáns. Obchodné prímerie USA a Číny podporilo náladu.",
+          "impact": "Ide o druhý rastový týždeň, no nízky sviatočný objem môže skresľovať krátkodobé signály. Tradičné obdobie koncoročného rastu nie je zárukou pokračovania.",
+          "sources": [
+            {
+              "label": "Reuters – závery a objem",
+              "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+            },
+            {
+              "label": "Nasdaq – história NDX",
+              "url": "https://indexes.nasdaqomx.com/Index/History/NDX"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Európske akcie dosiahli päťtýždňové maximum",
+          "body": "STOXX 600 podľa Reuters 24. decembra vzrástol o 0,19 % na 658,29 bodu. Burzy v Nemecku, Švajčiarsku a Taliansku boli zatvorené, takže index reprezentoval skrátenú sviatočnú seansu.",
+          "impact": "Pri týždenných porovnaniach jednotlivých firiem treba použiť posledný skutočný obchodný deň príslušnej burzy, nie umelo dopĺňať ceny za sviatky.",
+          "sources": [
+            {
+              "label": "Reuters – európske trhy",
+              "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ázijské trhy reagovali na predĺženie obchodného prímeria",
+          "body": "Hongkongský Hang Seng uzavrel 24. decembra podľa RTHK o 0,46 % vyššie na 22 697 bodoch. Nikkei v Japonsku pridal približne 0,7 % a juhokórejský Kospi 0,44 %. Samsung Electronics vzrástol o 1,6 %.",
+          "impact": "Predĺženie dohody znižuje časť neistoty pre exportné ekonomiky; nevylučuje však nové obmedzenia pri kritických surovinách ani polovodičoch.",
+          "sources": [
+            {
+              "label": "RTHK – závery ázijských búrz",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm"
+            },
+            {
+              "label": "AP – ázijská seansa",
+              "url": "https://www.local10.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "WTI mierne klesla, Brent uzavrel vyššie",
+          "body": "Reuters 24. decembra uviedla settlement americkej WTI 80,93 USD za barel (−0,44 %) a Brentu 90,80 USD (+0,17 %). Americké zásoby ropy podľa stredajších údajov vzrástli o 828-tisíc barelov na 423,3 milióna barelov. Na ceny pôsobilo zmiernenie časti geopolitických obáv.",
+          "impact": "Ceny konkrétnych futures kontraktov sa líšia od spotu; pri týždenných pohyboch netreba zamieňať kontrakt po expirácii za jeho nástupcu.",
+          "sources": [
+            {
+              "label": "Reuters – finálne ceny",
+              "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americký plyn pokračoval v poklese",
+          "body": "Januárové NYMEX futures Henry Hub uzavreli 24. decembra na 3,444 USD/MMBtu, podľa WSJ približne o 2,8 % nižšie. EIA deň predtým oznámila zásoby 3 655 Bcf po týždennom poklese o 101 Bcf, stále 6,6 % nad päťročným priemerom. Očakávanie miernejšieho počasia na začiatku januára tlmí dopyt.",
+          "impact": "Pri NATGAS sa v zime môže veľmi rýchlo meniť cena v závislosti od predpovede, zásob a expirácie. Uvedená cena je futures, nie brokerov CFD.",
+          "sources": [
+            {
+              "label": "WSJ – settlement zemného plynu",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7"
+            },
+            {
+              "label": "EIA – týždenné zásoby",
+              "url": "https://www.eia.gov/naturalgas/storage/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato sa zotavilo, bitcoin sa blížil k 50-tisícom USD",
+          "body": "Podľa Dow Jones Newswires sa decembrové COMEX futures zlata 24. decembra vyrovnali na 3 631,10 USD za uncu, deň +0,8 %, týždeň −0,77 %. Cointelegraph uviedol Bitcoin 49 756 USD o 15:12 UTC (+5,9 % v čase merania), nie denný záver. Na 25. december pripadá expirácia bitcoinových opcií približne za 9,5 mld. USD na Deribite.",
+          "impact": "Pri kryptomenách mimo tradičných burzových hodín je dôležitý presný čas ceny. Veľká expirácia s nižšou likviditou môže zvýšiť volatilitu, nie predpovedať jej smer.",
+          "sources": [
+            {
+              "label": "WSJ – zlato",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b"
+            },
+            {
+              "label": "Cointelegraph – BTC a expirácia",
+              "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Eos Energy vyskočila o 17 %",
+          "body": "Akcie EOSE 24. decembra uzavreli na 1,72 USD z 1,47 USD, +17,01 %. Kontextom je oznámenie z 22. decembra: spoločnosť očakáva 135 až 148,5 mil. USD čistých výnosov z predaja výrobných daňových kreditov, prvých približne 27 mil. USD už prijala. Zvyšok závisí od vytvorenia oprávnených kreditov.",
+          "impact": "Hotovosť môže pomôcť financovať výrobu batérií, no nie sú to tržby z predaja batérií ani garantované budúce peniaze. Samotný denný skok nie je dôkaz dlhodobej zmeny výhľadu.",
+          "sources": [
+            {
+              "label": "Stock Analysis – história podkladovej akcie",
+              "url": "https://stockanalysis.com/stocks/eose/history/"
+            },
+            {
+              "label": "Eos – tlačová správa 22.12.",
+              "url": "https://www.globenewswire.com/news-release/2026/12/22/3425937/0/en/eos-energy-to-receive-up-to-148-5-million-in-net-proceeds-through-sale-of-section-45x-production-tax-credits.html"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "IKEA v Hongkongu potvrdila incident dodávateľa",
+          "body": "IKEA 24. decembra potvrdila, že došlo k neoprávnenému prístupu do systému logistického dodávateľa. Podľa SCMP mohlo byť dotknutých viac než 16 000 zákazníkov; RTHK informovala o následnom podvode zacielenom pomocou údajov z objednávky. IKEA neidentifikovala dôkaz prieniku do vlastných systémov a uviedla, že službu pozastavila.",
+          "impact": "Riziko dodávateľov siaha aj za hranice IT oddelenia. Znalosť čísla objednávky alebo adresy nie je sama osebe dôkazom, že volajúci je legitímny.",
+          "sources": [
+            {
+              "label": "RTHK – potvrdenie IKEA",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882723-20261224.htm"
+            },
+            {
+              "label": "SCMP – rozsah incidentu",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Európski lídri žiadajú súvislé prímerie na Ukrajine",
+          "body": "Európska rada, Komisia a lídri piatich európskych krajín 24. decembra vyzvali na predĺženie sviatočných prestávok v bojoch na celé obdobie do 8. januára. Reuters informovala, že prvá prestávka nadobudla účinnosť, ale obe strany sa obviňovali z porušovania a Moskva odmietla výzvu na predĺženie.",
+          "impact": "Dočasný pokoj nie je mierová dohoda. Najbližšie bude dôležité, či sa podarí dodržiavať prestávky a dohodnúť ich pokračovanie.",
+          "sources": [
+            {
+              "label": "Rada EÚ – spoločné vyhlásenie",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+            },
+            {
+              "label": "Reuters – stav prímeria",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Slovenský minister vnútra hovorí o potrebe posilniť kybernetickú ochranu",
+          "body": "Matúš Šutaj Eštok 24. decembra v Košiciach podľa TASR uviedol, že Slovensko denne čelí desiatkam až stovkám kyberútokov rôznej intenzity. Ohlásil ďalšiu osvetu proti podvodom a plán kampane o pripravenosti domácností na prvých 72 hodín mimoriadnej situácie v roku 2027.",
+          "impact": "Ide o vyjadrenie ministra, nie samostatne auditovaný počet incidentov. Užitočné bude sledovať konkrétne opatrenia, financovanie a výsledky ich zavedenia.",
+          "sources": [
+            {
+              "label": "TASR – vyjadrenie 24.12.",
+              "url": "https://www.teraz.sk/spravy/msutaj-estok-sr-denne-celi-desiatk/1017810-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Vodohospodári očakávajú rast prietoku Dunaja",
+          "body": "Vodohospodárska výstavba 24. decembra upozornila na oteplenie a zrážky na hornom toku. Podľa prognózy citovanej TASR by sa prietok v Devíne do soboty mohol zvýšiť z približne 1 300 na viac ako 3 000 m³/s. Ide o predpoveď, nie nameraný sobotný stav.",
+          "impact": "Pri sviatočnom výlete k Dunaju má zmysel sledovať aktuálny stav a miestne upozornenia. Zvýšený prietok sám osebe neznamená povodeň.",
+          "sources": [
+            {
+              "label": "TASR – prognóza vodohospodárov",
+              "url": "https://www.teraz.sk/ekonomika/vodohospodari-ocakavaju-pocas-viano/1017841-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Astronauti na Štedrý deň opravovali chladenie ISS",
+          "body": "NASA oznámila 24. decembra ukončenie prvého 6-hodinového a 20-minútového výstupu Anila Menona a Joshuu Kutryka. Pri príprave výmeny poruchového čerpadla sa podarilo odpojiť časť prípojok, no výmena ešte nebola dokončená. Druhý chladiaci okruh je funkčný a posádka je v bezpečí.",
+          "impact": "Údržba zariadenia vo vesmíre dobre ukazuje význam záložných systémov a potrebu rozdeliť nepredvídané práce na samostatne overiteľné kroky.",
+          "sources": [
+            {
+              "label": "NASA – výsledok výstupu",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Vianočný stromček z mladých hviezd",
+          "body": "NASA 24. decembra vybrala ako astronomickú snímku dňa hviezdokopu NGC 2264 (Christmas Tree Cluster). Pozorovania Chandra zachytávajú mladé hviezdy staré približne jeden až päť miliónov rokov. Zelená farba zobrazuje plyn a prach v upravenom zobrazení, nie farbu viditeľnú voľným okom.",
+          "impact": "Obrázok je pekným príkladom, ako kombinácia vedeckých pozorovaní a vizualizácie sprístupňuje zložité dáta. Ide o existujúcu hviezdokopu, nie nový astronomický objav.",
+          "sources": [
+            {
+              "label": "NASA – snímka a vysvetlenie",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
