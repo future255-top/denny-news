@@ -3790,6 +3790,285 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Sakana AI urýchľuje vývoj modelov, Bitcoin skúša 50 000 USD",
+      "summary": "Spravodajské obdobie piatok 25. decembra 2026. V centre pozornosti sú japonské AI projekty, agenti v nákupoch, bezpečnostný incident Coinbase, napätie okolo vývozu čipov a výhľad amerického počasia. Sviatočné vydanie: USA a väčšina Európy boli zatvorené; poslednú seansu 24.12. uvádzame výslovne ako kontext. Časové snímky zlata a bitcoinu nie sú denné uzávierky. Dnes sleduj aktualizáciu počasia v USA, ďalší vývoj čipového zákona a kryptomeny; americké akcie najbližšie v pondelok. Niektoré firemné správy vychádzajú z dostupných redakčných súhrnov.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Sakana AI získala japonský projekt na zrýchlenie vývoja modelov",
+          "body": "Sakana AI 25. decembra oznámila výber do programu NEDO. Výskumníci chcú od základov trénovať jazykový model pre agentov a model fyzického sveta; AI má pomáhať pri experimentovaní, najprv na menších modeloch. Program má rozpočtový strop 22 miliárd JPY, ale suma pridelená Sakane nie je zverejnená.",
+          "impact": "Ak agenti skrátia cyklus experimentov, menšie výskumné tímy môžu efektívnejšie využívať výpočty. Nejde o dôkaz samočinného neobmedzeného zdokonaľovania.",
+          "sources": [
+            {
+              "label": "Sakana AI",
+              "url": "https://sakana.ai/nedo-sawara/"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Japonský NII podpísal dohodu o kombinovaní otvorených modelov s agentmi",
+          "body": "Národný informatický inštitút NII a Sakana AI 25. decembra uzavreli dohodu o integrácii LLM-jp do systému Fugu, ktorý rozdeľuje úlohy medzi viac modelov a spája ich výsledky. Pilot pre akademických výskumníkov plánujú na rok 2027.",
+          "impact": "Pre analytické tímy je zaujímavý princíp: priradiť úlohu vhodnému modelu a výstup overiť druhým krokom. Partneri chcú posúdiť aj bezpečné spracovanie citlivých údajov.",
+          "sources": [
+            {
+              "label": "NII – oficiálne oznámenie",
+              "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Amazon zvažuje integráciu nákupných agentov OpenAI a Meta",
+          "body": "Financial Times 25. decembra priniesli informáciu o rokovaniach Amazonu s OpenAI a Meta. Tento týždeň Amazon otvoril odporúčanie produktov externému asistentovi Instinct; ďalšie dohody zatiaľ potvrdené nie sú.",
+          "impact": "Súboj sa presúva od vyhľadávania v e-shope k odporúčaniam agenta. Amazon môže získať nový predajný kanál, ale časť príjmov z reklamy a kontroly nad zákazníckou cestou je v stávke.",
+          "sources": [
+            {
+              "label": "Financial Times",
+              "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Plaud upravuje aktivity v Číne, financovanie už oznámil v pondelok",
+          "body": "Výrobca zariadení na prepis a sumarizáciu rozhovorov 25. decembra podľa The Next Web potvrdil úpravu stratégie v Číne, nie úplný odchod. Šéf firmy začiatkom týždňa uviedol investíciu Series A vo výške 73 miliónov USD a viac ako tri milióny používateľov.",
+          "impact": "Dopyt po automatizovaných zápisniciach rastie, no pri pracovných rozhovoroch rozhoduje aj súhlas účastníkov a ochrana údajov. Nové financovanie samo osebe nedokazuje ziskovosť.",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/plaud-china-exit-denial-73m-series-a-ai-recorder"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "India diskutuje o pravidlách pre autonómnych agentov",
+          "body": "Indian Express 25. decembra informoval o konzultačnom dokumente z predchádzajúceho dňa. Návrhy zahŕňajú preukázateľnú identitu agenta, obmedzenie práv, schvaľovanie citlivých úkonov človekom a možnosť zastavenia agenta.",
+          "impact": "Pre podnikové automatizácie je to praktický rámec kontroly. Najmä agenti s právom zapisovať údaje potrebujú jasné hranice; konzultácia ešte nie je platný zákon.",
+          "sources": [
+            {
+              "label": "Indian Express",
+              "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čínske poisťovníctvo rieši praktické nasadenie AI",
+          "body": "Odborné periodikum Asia Insurance Review 25. decembra opisuje posun od otázky, či AI použiť, k voľbe konkrétnych procesov a rozsahu. Verejne čitateľná časť článku neposkytuje údaje o úsporách alebo výsledkoch jednotlivých poisťovní.",
+          "impact": "Pre CRM je užitočné začať merateľným procesom, napríklad kontrolou reportu na syntetických dátach, a nehodnotiť úspech len počtom nasadených agentov.",
+          "sources": [
+            {
+              "label": "Asia Insurance Review – verejný úvod",
+              "url": "https://www.asiainsurancereview.com/News/View-NewsLetter-Article/id/98032/type/eCin/AI-emerges-as-key-infrastructure-for-China-s-insurance-industry-as-large-models-and-agents-gain-ground"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Coinbase potvrdila bezpečnostný incident",
+          "body": "Kryptomenová burza 25. decembra uviedla, že zneužitie softvérovej chyby zasiahlo vlastné firemné prostriedky a chyba bola opravená. Podľa firmy klientské prostriedky neboli dotknuté. Externý analytik upozornil na približne 80 miliónov USD podozrivých výberov, no Coinbase túto sumu ako stratu nepotvrdila.",
+          "impact": "Treba odlíšiť potvrdený incident od odhadov škody. Pre investorov zostáva otvorené, či bude potrebný dodatočný finančný odpis alebo zverejnenie detailov.",
+          "sources": [
+            {
+              "label": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+            },
+            {
+              "label": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Japonsko investuje do alternatívnych dodávok vzácnych zemín",
+          "body": "Podľa Reuters 25. decembra Japonsko plánuje 370 miliárd JPY na päťročný program získavania vzácnych zemín pri ostrove Minamitori. V rozpočte na fiškálny rok 2027 je 20,52 miliardy JPY; cieľ komerčnej produkcie je fiškálny rok 2031.",
+          "impact": "Projekt môže znížiť závislosť od Číny v dlhom horizonte, ale technologické náklady a overenie komerčnej životaschopnosti zostávajú rizikami.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Americké obmedzenia čipov: čínska reakcia, podpis zatiaľ nepotvrdený",
+          "body": "Reuters 25. decembra zhrnula zmenu postoja amerického prezidenta k návrhu sprísňujúcemu vývoz pokročilých AI čipov do Číny. Donald Trump oznámil zámer podpísať ho; Peking avizoval protiopatrenia. Samotné podpísanie zákona nebolo v citovanej správe potvrdené.",
+          "impact": "Dôležitými rizikami sú predaj čipov a výrobných zariadení či protiopatrenia v dodávkach strategických materiálov. Pred trhovými závermi treba overiť finálny zákon a vykonávacie opatrenia.",
+          "sources": [
+            {
+              "label": "Reuters – vývoj 25. decembra",
+              "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+            },
+            {
+              "label": "Kongres USA – S.6088",
+              "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Tokijská jadrová inflácia dosiahla 3,1 %",
+          "body": "Dáta zverejnené 25. decembra ukázali medziročné zvýšenie jadrového indexu cien v Tokiu o 3,1 %, najviac od júna 2025. Trh čakal 3,2 %. Index zahŕňa energie, ale nie čerstvé potraviny.",
+          "impact": "Je to ďalší podklad pre debatu o zvyšovaní sadzieb Bank of Japan. Kurz jenu a japonské výnosy môžu reagovať na januárové projekcie centrálnej banky.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Japonská vláda schválila rekordný rozpočet",
+          "body": "Kabinet premiérky Sanae Takaichi 25. decembra schválil návrh rozpočtu na ďalší fiškálny rok v prepočte približne 937 miliárd USD. Očakáva daňové príjmy 99,8 bilióna JPY, oproti odhadu 94,1 bilióna v aktuálnom roku.",
+          "impact": "Inflácia dočasne podporuje nominálne príjmy štátu, ale vyššie úroky postupne zvyšujú náklady na obsluhu dlhu. Schválenie kabinetom ešte nie je konečné prijatie parlamentom.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Čínske akcie ukončili slabý týždeň, Tokio tiež kleslo",
+          "body": "Na burzách otvorených 25. decembra klesol čínsky CSI 300 podľa záverečnej správy Reuters o 0,7 % a za týždeň o 2,2 %. Shanghai Composite skončil približne na 3 557 bodoch; Nikkei 225 klesol približne o 0,6 %. USA a veľká časť Európy neobchodovali.",
+          "impact": "V Číne zavážili obavy z exportných obmedzení a neprítomnosť konkrétnych nových podporných krokov centrálnej banky. Sviatočné objemy môžu zvyšovať citlivosť na správy.",
+          "sources": [
+            {
+              "label": "Reuters / Arab News",
+              "url": "https://www.arabnews.pk/world/china-stocks-log-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-3011028"
+            },
+            {
+              "label": "RTHK",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa počas Vianoc dotkol 50 200 USD",
+          "body": "Cointelegraph uviedol 25. decembra maximum 50 200 USD na Bitstamp. O 09:00 UTC bol Bitcoin podľa tohto zdroja približne o 1,3 % vyššie za deň. Americké spotové BTC ETF pritiahli na Štedrý deň podľa Farside 281,7 milióna USD čistých prítokov. Ide o časový snímok, nie piatkovú uzávierku.",
+          "impact": "Kryptomeny obchodujú aj cez sviatky. Pretrvanie rastu je neisté, najmä pri nižšej likvidite a možných návratoch pod okrúhlu hranicu.",
+          "sources": [
+            {
+              "label": "Cointelegraph",
+              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americký výhľad počasia ostáva pre plyn nepriaznivý",
+          "body": "NOAA/CPC zverejnil 25. decembra o 15:00 EST výhľad na 31.12.–4.1.: zvýšenú pravdepodobnosť nadpriemerných teplôt má väčšina kontinentálnych USA, nad 80 % v časti horného povodia Mississippi. Aj na 2.–8. januára prevažuje teplejší výhľad. Predpoveď neznamená istotu a netýka sa priamo každého dňa víkendu.",
+          "impact": "Teplejšie počasie môže znížiť dopyt po vykurovaní a pôsobiť proti cenám plynu. Posledná seansa pred sviatkom už zohľadňovala miernejší výhľad; ďalší pohyb závisí od zmeny predpovede, zásob a kontraktu.",
+          "sources": [
+            {
+              "label": "NOAA CPC – predpoveď z 25. decembra",
+              "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+            },
+            {
+              "label": "WSJ – posledná seansa 24.12.",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Sviatočný kontext: posledná seansa USA, ropa a zlato",
+          "body": "Americké akcie 25. decembra neobchodovali. V skrátenej seanse 24. decembra podľa Reuters vzrástol S&P 500 o 0,71 %, Dow o 0,86 % a Nasdaq Composite o 0,63 %. Podľa WSJ vtedy WTI uzavrela na 80,93 USD za barel (-0,4 %), Brent približne na 90,82 USD (+0,2 %). Spotové zlato o 10:10 UTC 24.12. stálo 3 652,03 USD za uncu (+0,8 %); nejde o záverečnú kotáciu.",
+          "impact": "Ide výhradne o posledné dostupné údaje pred prestávkou, nie o nové pohyby 25. decembra. Po otvorení sa môže premietnuť geopolitika aj nový výhľad dopytu.",
+          "sources": [
+            {
+              "label": "Reuters – Wall Street",
+              "url": "https://www.investing.com/news/stock-market-news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-5103746"
+            },
+            {
+              "label": "WSJ – ropa",
+              "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
+            },
+            {
+              "label": "Reuters – zlato",
+              "url": "https://uk.marketscreener.com/news/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger-ce7959dbd98ff125"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Vianočné prímerie na Ukrajine prinieslo čiastočné upokojenie",
+          "body": "Americké velenie v Európe podľa Reuters 25. decembra uviedlo, že počas prímeria neboli hlásené rozsiahle útoky na veľké vzdialenosti. Obe strany však uvádzali pokračujúce lokálne boje a porušenia dohody. Hlásenia nebolo možné všetky nezávisle potvrdiť.",
+          "impact": "Dočasná dohoda je odlišná od trvalého mieru. Rozhodujúce bude dodržanie ďalších dohodnutých prestávok a výsledky rokovaní.",
+          "sources": [
+            {
+              "label": "Reuters / MarketScreener",
+              "url": "https://uk.marketscreener.com/news/several-people-injured-in-strikes-on-ukraine-s-zaporizhzhia-authorities-say-ce7959dbda8af723"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Severské a pobaltské štáty vyjadrili solidaritu s Fínskom",
+          "body": "Lídri severských a pobaltských krajín v spoločnom vyhlásení 25. decembra odsúdili narušenie fínskeho vzdušného priestoru z 23. decembra a vyjadrili solidaritu s Fínskom. Uviedli, že incident pravdepodobne súvisel s Ruskom.",
+          "impact": "Pribúda tlak na koordináciu európskej bezpečnosti. Text vyjadruje spoločný politický postoj, nie potvrdenie každej okolnosti incidentu.",
+          "sources": [
+            {
+              "label": "Švédska vláda – spoločné vyhlásenie",
+              "url": "https://www.government.se/statements/2026/12/statement-from-baltic-leaders/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Pápež Lev XIV. spojil vianočné posolstvo s rizikami AI",
+          "body": "V kázni a posolstve 25. decembra pápež podľa Reuters upozornil na ľudské utrpenie vo vojnách a potrebu zohľadniť dôstojnosť človeka pri technologickom pokroku.",
+          "impact": "Etické otázky umelej inteligencie sa čoraz častejšie dostávajú do širšej verejnej diskusie; ide o spoločenský postoj, nie legislatívne opatrenie.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Bratislavské pohotovosti ošetrili na Štedrý deň vyše 390 pacientov",
+          "body": "TASR 25. decembra informovala o viac ako 390 pacientoch na bratislavských urgentoch a ambulantných pohotovostiach počas Štedrého dňa. Medzi častými dôvodmi boli bolesti brucha, respiračné ochorenia a úrazy; 22 pacientov potrebovalo hospitalizáciu.",
+          "impact": "Sviatky nemenia potrebu fungujúcej akútnej zdravotnej starostlivosti. Pri vážnych príznakoch je urgent určený aj počas sviatkov.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.teraz.sk/bratislava/lekari-osetrili-na-stedry-den-vyse/1017937-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Vesmírny snehový anjel v obraze NASA",
+          "body": "NASA 25. decembra ako astronomický obrázok dňa zverejnila oblasť vzniku hviezd Sharpless 2-106. Na snímke z Hubblovho a Subaru teleskopu mladá masívna hviezda osvetľuje dva laloky plynu. Oblasť je vzdialená približne 2 000 svetelných rokov.",
+          "impact": "Je to pohľad na vývoj hviezd a zároveň zaujímavá vizuálna inšpirácia: obraz ukazuje, ako svetlo a prúdenie plynu formujú symetrické štruktúry.",
+          "sources": [
+            {
+              "label": "NASA – obrázok a vysvetlenie",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
