@@ -4069,6 +4069,261 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI v podnikoch, financovanie dátových centier a teplý výhľad USA",
+      "summary": "Vydanie za sobotu 26. decembra 2026: 18 konkrétnych správ a analýz, vrátane starších zverejnení s novým sobotným spravodajským kontextom. Akciové trhy cez víkend bez novej seansy; posledné komoditné settlementy sú z 24. decembra. Cenové údaje nepredstavujú CFD kotácie ani investičný signál.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Čína urýchli pravidlá pre tréningové dáta AI",
+          "body": "CCTV 26. decembra informovala o pláne z konferencie Národnej dátovej správy z 25. decembra. Cieľom je uľahčiť využitie zákonne získaných dát na tréning a prevádzku modelov, spolu so zdieľaním verejných dát.",
+          "impact": "Pre vývojárov môže klesnúť právna neistota; nejde zatiaľ o konečné znenie nových pravidiel.",
+          "sources": [
+            {
+              "label": "Investing.com",
+              "url": "https://ca.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5029180"
+            },
+            {
+              "label": "Lianhe Zaobao",
+              "url": "https://www.zaobao.com.sg/en/news/china/china-fast-track-data-rules-support-ai-training-and-inference"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Ling-3.3-flash: multimodálny model s miliónovým kontextom",
+          "body": "Sobotné správy o modeli inclusionAI nadviazali na jeho zverejnenie 24.–25. decembra. Modelová karta uvádza 560 miliárd parametrov celkovo, 25 miliárd aktívnych na token a podporu textu, obrazu aj videa.",
+          "impact": "Zaujímavý pre automatizáciu zložitých pracovných postupov; rozsiahly model však potrebuje výkonnú infraštruktúru a testovanie na reálnych úlohách.",
+          "sources": [
+            {
+              "label": "Modelová karta",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            },
+            {
+              "label": "Pandaily, 26.12.",
+              "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Menej než štvrtina amerických podnikov používa AI",
+          "body": "Analýza Guardianu z 26. decembra poukazuje na údaje amerického štatistického úradu: nasadenie AI v podnikoch stále nie je plošné, len malá časť používateľov ho integrovala do všetkých funkcií.",
+          "impact": "Rozhodujú merateľné výsledky konkrétnych procesov, nie samotný počet licencií.",
+          "sources": [
+            {
+              "label": "Guardian, analýza",
+              "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Slovenské IT firmy opatrnejšie posudzujú investície",
+          "body": "Prezident ITAS Emil Fitoš 26. decembra pre TASR zhodnotil rok ako obdobie opatrnej stabilizácie. Podiel IKT majetku organizácií podľa jeho údajov dosahuje 0,96 %, druhý najnižší v EÚ.",
+          "impact": "Pri automatizácii reportingu má význam dokumentovať úsporu času, kvalitu a náklady; nejde len o kúpu nástroja.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.teraz.sk/najnovsie/fitos-ai-v-ekonomike-este-nevidno-di/1018051-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Rýchlejšie ovládanie počítača otvorenými modelmi",
+          "body": "Sobotný Agent Log upozornil na výskum FlashCUA publikovaný Carnegie Mellon 22. decembra. Autori opisujú skrátenie oneskorenia medzi obrazom a akciou bez pretrénovania modelu.",
+          "impact": "Rýchlosť rozhrania závisí aj od infraštruktúry; výsledok benchmarku negarantuje úspech na vzdialenom Power BI.",
+          "sources": [
+            {
+              "label": "Výskumný tím CMU",
+              "url": "https://cmu-l3.github.io/blog/2026/flashcua/"
+            },
+            {
+              "label": "Agent Log, 26.12.",
+              "url": "https://theagentlog.com/updates/2026-12-22-flashcua/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Blackboard odstavil vzdelávaciu platformu",
+          "body": "Blackboard 26. decembra potvrdil bezpečnostný incident a preventívne odstavenie LMS vo viacerých regiónoch. Dodávateľ vyšetroval rozsah dopadu; v sobotu nepotvrdil, že boli odcudzené všetky používateľské dáta.",
+          "impact": "Univerzity potrebujú náhradný prístup k učebným materiálom; nedostupnosť služby sama osebe nedokazuje únik dát.",
+          "sources": [
+            {
+              "label": "Blackboard – stav služieb",
+              "url": "https://status.blackboard.com/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "BBVA podľa reportáží obmedzí zdieľanie hesiel s AI agentmi",
+          "body": "Správa z 26. decembra uvádza, že španielska banka plánuje od 24. februára 2027 výslovne zakázať zdieľanie prihlasovacích údajov s botmi. Originálne individuálne zmluvné podmienky neboli overené.",
+          "impact": "Banková automatizácia má využívať povolené integračné kanály, nie odovzdávanie osobných hesiel externým nástrojom.",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+            },
+            {
+              "label": "Crypto Briefing, 26.12.",
+              "url": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čínske syntetické diamanty menia ekonomiku šperkov",
+          "body": "Reuters 26. decembra uviedol, že čínska produkcia lacnejších laboratórnych diamantov rastie, kým dopyt po diamantoch v Číne podľa odvetvovej asociácie zostáva asi 50 % pod úrovňou roku 2021.",
+          "impact": "Tradiční producenti čelia tlaku na marže; luxusný segment nemusí reagovať rovnako ako bežné šperky.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Výroba hasičských vozidiel v USA nestačí objednávkam",
+          "body": "Reuters 26. decembra opísal problémy Pierce Manufacturing: napriek investícii 150 miliónov USD do rozšírenia výroby pretrvávajú dlhé dodacie lehoty pri zákazkovej výrobe.",
+          "impact": "Pre samosprávy ide o nákladové a prevádzkové riziko; rast kapacity môže postupne skrátiť čakanie.",
+          "sources": [
+            {
+              "label": "Reuters cez WHBL",
+              "url": "https://whbl.com/2026/12/26/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Financovanie AI dátového centra SoftBank zostáva otvorené",
+          "body": "Sobotné spravodajstvo Bloomberg v Economic Times nadviazalo na správu z 25. decembra o pozastavení plánovaného IPO SB Energy. Zástupca firmy uviedol, že prvá etapa projektu má byť spustená v roku 2028.",
+          "impact": "Pozastavenie IPO nie je zrušenie projektu; podmienky financovania ostávajú dôležité aj pre dodávateľov výpočtovej infraštruktúry.",
+          "sources": [
+            {
+              "label": "Bloomberg, 25.12.",
+              "url": "https://news.bloomberglaw.com/tech-and-telecom-law/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
+            },
+            {
+              "label": "Economic Times, 26.12.",
+              "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa v sobotu vrátil pod 50 000 USD",
+          "body": "Motley Fool 26. decembra o 16:56 EST uviedol BTC 49 362,21 USD a ETH 1 575,82 USD. Ide o časový snímok kryptotrhu, nie o oficiálnu dennú uzávierku.",
+          "impact": "Počas sviatočne nižšieho objemu môžu byť cenové pohyby výraznejšie. Americké burzy v sobotu neobchodovali.",
+          "sources": [
+            {
+              "label": "Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zemný plyn: nový americký výhľad ostáva teplý",
+          "body": "NOAA/CPC 26. decembra vo výhľade 1.–5. a 3.–9. januára uprednostňuje nadnormálne teploty vo väčšine súvislých USA; pri Veľkých jazerách je pravdepodobnosť výrazná. Posledné CME settlementy 24.12.: január 3,444, február 3,125 USD/MMBtu.",
+          "impact": "Teplejšie počasie môže obmedzovať dopyt na vykurovanie. Rozdiel kontraktov nie je cenový gap, ani predpoveď otvorenia či kotácia CFD.",
+          "sources": [
+            {
+              "label": "NOAA/CPC, 26.12.",
+              "url": "https://cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+            },
+            {
+              "label": "CME settlementy",
+              "url": "https://www.cmegroup.com/markets/energy/natural-gas/natural-gas/settlements?991351%40=&videoId=6375688846112"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Po vianočnom prímerí obnovené útoky na Ukrajine",
+          "body": "AP 26. decembra uviedla nové útoky na Kyjev a ďalšie mestá, s poškodením civilnej infraštruktúry. Ďalšie dohodnuté prestávky počas sviatkov zostávajú v pláne.",
+          "impact": "Riziko ďalšieho prerušenia základných služieb počas zimy komplikuje humanitárne aj diplomatické úsilie.",
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Mjanmarský líder má navštíviť Čínu",
+          "body": "Reuters 26. decembra informoval o plánovanej návšteve Min Aung Hlainga v Číne 27.–29. decembra na regionálne rokovania pred mierovou konferenciou v Mjanmarsku.",
+          "impact": "Výsledok rokovaní môže ovplyvniť regionálne vzťahy; ukončenie občianskej vojny nie je zaručené.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Pakistan zrušil povolenie Al Jazeere",
+          "body": "Reuters 26. decembra informoval o rozhodnutí pakistanskej vlády z 24. decembra, ktoré ruší povolenie katarskej stanice pôsobiť v krajine v súvislosti so spravodajstvom o útoku pri bani Reko Diq.",
+          "impact": "Ide o ďalší spor o podmienky fungovania zahraničných médií; nejde o potvrdené prerušenie ťažby.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Hasina zopakovala zámer vrátiť sa do Bangladéša",
+          "body": "Bývalá premiérka Sheikh Hasina 26. decembra podľa Reuters zopakovala zámer návratu 28. decembra napriek súdnemu rozhodnutiu; vláda jej oznámenie odmietla.",
+          "impact": "Návrat nie je potvrdený; situácia zvyšuje politickú neistotu a riziko občianskych nepokojov.",
+          "sources": [
+            {
+              "label": "Reuters cez Investing.com",
+              "url": "https://www.investing.com/news/world-news/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-5104154"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Paríž otvoril festival historických atrakcií",
+          "body": "V Pavillons de Bercy od 26. decembra do 3. januára prebieha Festival du Merveilleux podľa mestského programu. Ponúka historické kolotoče, javiskové vystúpenia a kúzelníkov.",
+          "impact": "Príklad toho, ako sa dá historické technické a vizuálne dedičstvo sprístupniť zážitkovou formou.",
+          "sources": [
+            {
+              "label": "Paríž – oficiálny program",
+              "url": "https://prod-v3.paris.fr/evenements/le-festival-du-merveilleux-des-pavillons-de-bercy-127521"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Slovensko: sobotné výstrahy pred poľadovicou",
+          "body": "Nový Čas 26. decembra s odvolaním na SHMÚ uviedol, že nedeľné výstrahy pred poľadovicou sa týkajú všetkých okresov; v niektorých okresoch hrozí aj hmla.",
+          "impact": "Pri cestovaní skontroluj aktuálne miestne výstrahy; sobotná predpoveď nemusí byť počas nedele nemenná.",
+          "sources": [
+            {
+              "label": "Nový Čas",
+              "url": "https://www.cas.sk/spravy/meteorologovia-varuju-pred-nebezpecnym-pocasim-poladovica-hrozi-v-celej-krajine-pozor-aj-na-hmlu"
+            },
+            {
+              "label": "SHMÚ – výstrahy",
+              "url": "https://www.shmu.sk/sk/?page=987"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
