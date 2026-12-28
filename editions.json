@@ -4324,6 +4324,289 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI pamäte, kybernetické riziká a nedeľné geopolitické správy",
+      "summary": "Vydanie za nedeľu 27. decembra 2026: 20 konkrétnych správ s priamymi zdrojmi. V centre pozornosti sú HBM4E, incidenty v platobných službách a bankovníctve, čínsky priemysel, americké počasie, Slovensko a medzinárodná politika. Akciové trhy cez víkend bez novej riadnej seansy; bitcoin je datovaný časový snímok. Presné otváracie kotácie energií a zlata z dnešnej seansy nie sú súčasťou včerajšieho spravodajského obdobia.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "AI asistenti sa posúvajú k proaktívnej práci",
+          "body": "Axios 27. decembra publikoval rozhovory s predstaviteľmi Microsoftu a OpenAI o vývoji asistentov, ktorí majú vedieť ponúknuť užitočnú pomoc aj bez nového promptu.",
+          "impact": "Pri firemných agentoch treba nastaviť rozsah sledovania, súhlas s akciami a pravidlá, kedy má agent zostať ticho.",
+          "sources": [
+            {
+              "label": "Axios, 27.12.",
+              "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Google podľa reportáže obmedzuje kryptografický výskum",
+          "body": "Business Insider 27. decembra informoval, že Google sa pripája k ďalším AI laboratóriám s obmedzeniami vybraných kryptografických úloh v Gemini. Ide o reportované obmedzenia, nie zákaz celého bezpečnostného výskumu.",
+          "impact": "Organizácie musia odlišovať legitímnu obranu a migráciu šifrovania od rizikových schopností a overiť aktuálne pravidlá konkrétnej služby.",
+          "sources": [
+            {
+              "label": "Business Insider",
+              "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Prístup externých AI agentov k WhatsAppu je predmetom súťaže",
+          "body": "Financial Express 27. decembra opísal indické podanie týkajúce sa prístupu konkurenčných asistentov k rozhraniu WhatsApp Business. Podanie tvrdí, že pravidlá zvýhodňujú vlastný systém Meta; nejde o konečný verdikt.",
+          "impact": "Výber distribučného kanála pre agenta má zahŕňať kontrolu pravidiel API a riziko zmeny prístupu.",
+          "sources": [
+            {
+              "label": "Financial Express, vysvetlenie",
+              "url": "https://www.financialexpress.com/life/technology/explainer-the-anti-trust-challenge-over-ai-agent-curbs-on-whatsapp/4420358/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "OpenMOSS testuje učenie robotických agentov v simulácii",
+          "body": "V nedeľnom spravodajstve sa objavil ETA-RL-27B, multimodálny model učený pomocou overiteľných odmien v simulácii bez ľudských demonštrácií; súvisiaci OpenETA-RL framework bol publikovaný 25.12.",
+          "impact": "Výsledky simulovaných úloh nie sú automaticky prenesiteľné do reálneho robota. Užitočné je oddeliť kontrolované testy od produkčného nasadenia.",
+          "sources": [
+            {
+              "label": "OpenMOSS – zdrojový projekt",
+              "url": "https://github.com/OpenMOSS/OpenETA"
+            },
+            {
+              "label": "AI.info, 27.12.",
+              "url": "https://ai.info/news/openmoss-eta-rl-27b-simulation-trained-robot-agent"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Čínske platobné spoločnosti hlásia poškodenie účtov",
+          "body": "Reuters 27. decembra citoval Caixin: incident s údajnou pomocou AI sa týka viac než 50 poskytovateľov platobných služieb. Jedna spoločnosť podľa reportáže utrpela škodu v miliónoch jüanov; celkový rozsah nie je potvrdený.",
+          "impact": "Finančné firmy by mali vyhodnocovať nezvyčajné transakcie a prístupové práva externých systémov. Udalosť neznamená, že všetky firmy utrpeli rovnakú škodu.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "SK Hynix spustil hromadnú výrobu HBM4E",
+          "body": "Výrobca 27. decembra oznámil dokončenie vývoja a začiatok sériovej výroby 8-vrstvovej HBM4E pamäte pre AI. Produkčné vzorky smerujú ku kvalifikácii u zákazníkov; termíny plošných dodávok neuviedol.",
+          "impact": "Zvyšuje sa konkurencia v segmente AI pamätí, najmä so Samsungom. Rozhodujúce budú kvalifikácie a reálne dodané objemy.",
+          "sources": [
+            {
+              "label": "SK Hynix – oznámenie",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Electrolux: incident môže ovplyvniť 18 000 zákazníkov",
+          "body": "Podľa vyjadrenia výrobcu citovaného 27. decembra sa bezpečnostný incident týkal piatich austrálskych e-shopov; potenciálne zasiahnutých je približne 18 000 zákazníkov a platobné údaje. Firma uviedla, že problém odstránila v sobotu.",
+          "impact": "Firmy musia sledovať aj dodávateľský reťazec IT. Potenciálny počet zákazníkov sa nerovná počtu potvrdených zneužití.",
+          "sources": [
+            {
+              "label": "Reuters cez Euronext",
+              "url": "https://live.euronext.com/en/financial-news/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers"
+            },
+            {
+              "label": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "J&T banka obmedzila internetové a mobilné bankovníctvo",
+          "body": "Banka 27. decembra prostredníctvom TASR informovala o preventívnom obmedzení dostupnosti služieb a spracovania transakcií počas kybernetických útokov. Podľa jej vyjadrenia klienti neutrpeli finančné straty.",
+          "impact": "Obnova prevádzky závisí od bezpečnostného vyhodnotenia; klienti by mali používať oficiálne kontaktné kanály banky.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.teraz.sk/ekonomika/jt-banka-v-dosledku-kybernetickych-u/1018279-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čínskemu priemyslu rastú zisky pomalšie",
+          "body": "Čínsky štatistický úrad 27. decembra uviedol rast priemyselných ziskov v novembri o 4,9 % medziročne; za január až november rast o 14,8 %. Reuters uvádza v elektronike rast ziskov o 103,1 % za prvých 11 mesiacov.",
+          "impact": "Ekonomika sa vyvíja nerovnomerne: silný technologický sektor môže zakryť slabšiu spotrebu a tradičné priemyselné odvetvia.",
+          "sources": [
+            {
+              "label": "Oficiálne údaje Číny",
+              "url": "https://english.www.gov.cn/archive/statistics/202612/27/content_WS6b30c261c6d00ca5f9a0f1c2.html"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čína dokončila dve vyšetrovania amerických obchodných bariér",
+          "body": "Ministerstvo obchodu 27. decembra podľa Reuters oznámilo ukončenie dvoch vyšetrovaní, no výsledky nezverejnilo. Obchodné prímerie bolo predĺžené do 10. júla.",
+          "impact": "Samotné ukončenie vyšetrovania nie je nové clo; rizikom je prípadná následná zmena politiky pre exportérov.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Rieter presúva časť výroby textilných strojov do Číny",
+          "body": "Švajčiarska firma 27. decembra podľa Reuters oznámila plán znížiť počet miest v nemeckom Heinsbergu približne o 100 počas nasledujúcich 18 mesiacov. Špecializovaná výroba má v Nemecku zostať.",
+          "impact": "Ide o príklad presunu štandardizovanej výroby bližšie k ázijským zákazníkom; nejde o potvrdené úplné zatvorenie závodu.",
+          "sources": [
+            {
+              "label": "Reuters cez Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "SARIO uvádza 21 uzatvorených investičných projektov",
+          "body": "SARIO v rozhovore z 27. decembra uviedla, že do 1. decembra uzatvorila 21 projektov za približne 320 miliónov eur s potenciálom viac ako 1 600 pracovných miest. Dve veľké strategické investície sú v rozpracovanom portfóliu na rok 2027.",
+          "impact": "Potenciálne pracovné miesta ešte nie sú realizované. Zaujímavá je orientácia na automatizáciu, polovodiče a dátovú infraštruktúru.",
+          "sources": [
+            {
+              "label": "TASR",
+              "url": "https://www.teraz.sk/ekonomika/sario-tento-rok-uspesne-uzatvorila-min/1018206-clanok.html"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa v nedeľu priblížil k 50 000 USD",
+          "body": "Motley Fool 27. decembra o 16:47 EST uviedol BTC 49 799,82 USD a ETH 1 588,85 USD. Ide o časový snímok kryptotrhu, nie o oficiálnu dennú uzávierku.",
+          "impact": "Sviatočná likvidita je nižšia a tradičné akciové burzy nemali v nedeľu riadnu seansu. Dnes sa obnovia americké akciové obchody.",
+          "sources": [
+            {
+              "label": "Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Plyn: nedeľný americký meteorologický výhľad ostáva teplý",
+          "body": "NOAA/CPC vo výhľade vydanom 27. decembra uprednostňuje nadnormálne teploty vo väčšine súvislých USA v období 2.–6. a 4.–10. januára. Pri západných Veľkých jazerách pravdepodobnosť teplejšieho obdobia presahuje 90 %.",
+          "impact": "Riziko slabšieho vykurovacieho dopytu pretrváva. Predpoveď neudáva dennú spotrebu ani otvárací gap; kontraktné obdobia futures sa nesmú zamieňať.",
+          "sources": [
+            {
+              "label": "NOAA/CPC, 27.12.",
+              "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Šéf izraelskej centrálnej banky oznámil odchod",
+          "body": "Amir Yaron 27. decembra oznámil, že odíde najneskôr v marci 2027, približne dva roky pred pôvodným koncom mandátu. Úrad premiéra potvrdil ich rozhovor.",
+          "impact": "Trh bude sledovať výber nástupcu a kontinuitu nezávislej menovej politiky; oznámenie samo osebe nepredstavuje zmenu sadzieb.",
+          "sources": [
+            {
+              "label": "Izraelská vláda",
+              "url": "https://www.gov.il/en/pages/pm-eisenkot-speaks-with-bank-of-israel-governor-prof-amir-yaron-27-dec-2026"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Slovenský vládny špeciál pristál v Moskve",
+          "body": "STVR a Denník N 27. decembra informovali o prílete vládneho lietadla a plánovanom rokovaní premiéra Roberta Fica s Vladimirom Putinom. Samotná prítomnosť premiéra na palube a program neboli v nedeľu oficiálne potvrdené.",
+          "impact": "Dôležitý je rozdiel medzi potvrdeným príletom lietadla, tvrdením o účasti a výsledkom prípadného rokovania.",
+          "sources": [
+            {
+              "label": "STVR",
+              "url": "https://spravy.stvr.sk/2026/12/slovensky-vladny-special-pristal-v-moskve-nie-je-jasne-ci-je-na-palube-premier-robert-fico/"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/slovak-pm-fico-heads-moscow-talks-with-putin-opposition-leader-says-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Radomir Saičić má výrazný náskok v srbských voľbách",
+          "body": "Reuters 27. decembra citoval predbežné údaje od výskumnej organizácie CRTA: kandidát podporovaný študentským hnutím získal približne 83,7 % hlasov. Konečný úradný výsledok treba odlíšiť od tohto odhadu.",
+          "impact": "Zmena prezidenta môže ovplyvniť smerovanie Srbska k EÚ; úspech kandidáta ešte nie je uskutočnením reforiem.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+            },
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Americkí zákonodarcovia varujú pred vojenským konfliktom s Kubou",
+          "body": "Reuters 27. decembra uviedol, že demokrati a časť republikánov vyjadrili obavy z možného vojenského zásahu. AP popisuje súčasne energetické a finančné obmedzenia voči Kube. V nedeľu nebolo potvrdené rozhodnutie o útoku.",
+          "impact": "Rast geopolitickej neistoty nemusí automaticky vyvolať rast zlata alebo ropy; závisí od skutočného vývoja a širších trhových podmienok.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/b1a479a974d783f001f051354ef7a554"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Haiti vynechalo bývalého prezidenta zo zoznamu kandidátov",
+          "body": "Reuters 27. decembra informoval, že volebná rada nezaradila Michela Martellyho ani ďalšie prominentné osobnosti do predbežného zoznamu kandidátov pre voľby 2027. Vylúčenia ešte nie sú konečné.",
+          "impact": "Príprava volieb je súčasťou obnovy demokratických inštitúcií; predbežný zoznam nezaručuje termín ani výsledok volieb.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Hočiminovo Mesto spustilo protipovodňový projekt",
+          "body": "Dňa 27. decembra bola otvorená prvá etapa ochrany pred prílivovými záplavami. Podľa vietnamských vládnych informácií projekt chráni oblasť približne 570 km² s 6,5 milióna obyvateľov.",
+          "impact": "Dlhodobá adaptácia veľkých miest vytvára potrebu infraštruktúry, monitorovania a koordinácie vodohospodárskych systémov.",
+          "sources": [
+            {
+              "label": "Vietnamský vládny zdroj cez Vietnam.vn",
+              "url": "https://www.vietnam.vn/en/tphcm-khanh-thanh-du-an-ngan-trieu-kiem-soat-ngap-cho-khoang-6-5-trieu-nguoi-dan"
+            },
+            {
+              "label": "Tuoi Tre News",
+              "url": "https://news.tuoitre.vn/ho-chi-minh-city-inaugurates-386m-tidal-flood-control-project-to-protect-65-million-residents-103261227224540069.htm"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
