@@ -4607,6 +4607,293 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Údery na Kube, americké akcie klesli a plyn prudko zlacnel",
+      "summary": "Vydanie 29. decembra 2026 za pondelok 28. decembra. 19 overených tém: geopolitika, návrat trhov po sviatkoch, export čipov, novinky AI a firemné transakcie. Pri komoditách rozlišujeme kontrakty, obchodné snímky a denné uzávierky.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "AWS rozšírila agentov aj do GovCloud",
+          "body": "28. decembra: Amazon sprístupnil Quick Flows, výskumné funkcie a rozšírených chatových agentov v americkom regióne GovCloud West. Agenti môžu spolupracovať na úlohách, využívať zručnosti a pokračovať po zatvorení prehliadača; podporovaná je konektivita Microsoft 365 GCC High.",
+          "impact": "Agentická automatizácia sa posúva aj do regulovaného sektora. Ide o konkrétny americký región, nie všeobecnú dostupnosť pre všetky podniky EÚ.",
+          "sources": [
+            {
+              "label": "AWS",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "ASUS avizuje nové AI zariadenia na CES",
+          "body": "28. decembra: Výrobca v pondelkovom oznámení predstavil plány na januárový veľtrh vrátane agentov Zenni, notebookov, pracovných staníc a ukážky novej generácie Zenbook DUO. Využiť chce platformy AMD, Intel, Nvidia aj Qualcomm.",
+          "impact": "Praktické využitie lokálnych agentov bude dôležitejšie než samotné označenie AI PC. Ceny a reálny výkon noviniek zatiaľ nie sú potvrdené.",
+          "sources": [
+            {
+              "label": "Oznámenie ASUS",
+              "url": "https://www.prnewswire.com/news-releases/asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-and-preview-new-zenbook-duo-302974745.html"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Vyhľadávanie dodávateľov cez konverzačnú AI",
+          "body": "28. decembra: Made-in-China.com spustil AI Mode, kde sa pri nákupe medzi firmami dajú zadávať požiadavky prirodzeným jazykom, fotografiami alebo technickými výkresmi. Výsledky sa dajú ďalej spresňovať konverzáciou.",
+          "impact": "Môže uľahčiť dopytovanie komponentov bez známeho čísla dielu. Odporúčanie AI však nenahrádza kontrolu kvality a dôveryhodnosti dodávateľa.",
+          "sources": [
+            {
+              "label": "Oznámenie platformy",
+              "url": "https://www.prnewswire.com/news-releases/from-keywords-to-conversations-made-in-chinacom-launches-ai-mode-for-global-sourcing-302975325.html"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Dexmal a vLLM: podpora modelu pre robotiku",
+          "body": "28. decembra: Repozitár OpenDM oznámil natívnu podporu DM1-Flash vo vLLM-Omni s režimami s uvažovaním aj bez neho na jednej GPU. Ide o model pre riadenie fyzických robotických úloh.",
+          "impact": "Dostupnejšie inferenčné nástroje môžu zrýchliť experimentovanie s robotikou. Výkonnosť konkrétneho robota v prevádzke sa nedá odvodiť iba z oznámenia.",
+          "sources": [
+            {
+              "label": "OpenDM",
+              "url": "https://github.com/dexmal/opendm"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nové obmedzenia čipov ešte nie sú účinné",
+          "body": "28. decembra: Trump oznámil, že nový zákon o exporte pokročilých čipov nechá nadobudnúť platnosť bez podpisu. Podľa AP sa tak má stať 1. januára; pondelkové správy teda neznamenajú, že pravidlá už sú účinné. Kongres návrh schválil bez odporu.",
+          "impact": "Predaj pokročilých čipov a prístup k výpočtovej kapacite v Číne budú pod väčším právnym tlakom; dotknuté sú aj zahraničné dodávateľské reťazce.",
+          "sources": [
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            },
+            {
+              "label": "AP – vplyv na dodávateľov",
+              "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Singapur obvinil Megaspeed",
+          "body": "28. decembra: Singapurská polícia oznámila dve obvinenia spoločnosti Megaspeed v súvislosti s údajným nezákonným prevodom 576 serverov s čipmi Nvidia v hodnote približne 161,84 milióna USD. Ide o siedmu obvinenú spoločnosť v širšom vyšetrovaní.",
+          "impact": "Rastie význam kontroly distribučných partnerov AI hardvéru. Obvinenie nie je rozsudkom a neznamená automaticky vinu Nvidia.",
+          "sources": [
+            {
+              "label": "Singapurská polícia",
+              "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Ansible Galaxy zostáva offline po bezpečnostnom incidente",
+          "body": "28. decembra: Výskumníci Lava zverejnili zistenia o kompromitácii infraštruktúry registra Ansible Galaxy. Projekt potvrdil incident a pokračujúce odstavenie. StepSecurity preverila 1 026 verzií kolekcií bez zistenia škodlivej zmeny v preverovaných balíkoch; úplný rozsah stále nie je potvrdený.",
+          "impact": "Tímy používajúce automatizáciu by mali overiť pôvod závislostí a sledovať oficiálne pokyny; úspešný čiastočný audit neznamená úplné vylúčenie rizika.",
+          "sources": [
+            {
+              "label": "Lava",
+              "url": "https://lava.security/blog/ansible-galaxy-compromise"
+            },
+            {
+              "label": "StepSecurity",
+              "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street po sviatkoch mierne ustúpila",
+          "body": "28. decembra: S&P 500 uzavrel na 7 418,97 bodu (-0,16 %), Dow Jones na 50 481,92 (-0,11 %) a Nasdaq Composite na 25 090,63 (-0,38 %). Nasdaq-100 vykázal 27 924,63, približne -0,28 % oproti 24. decembru.",
+          "impact": "Technologické akcie a cestovné spoločnosti boli pod tlakom, pokles indexov však zostal mierny. Ide o riadne pondelkové uzávierky.",
+          "sources": [
+            {
+              "label": "AP – uzávierky",
+              "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+            },
+            {
+              "label": "Nasdaq cez FRED",
+              "url": "https://fred.stlouisfed.org/graph/?graph_id=1215015"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Európske akcie sa pohli opačným smerom",
+          "body": "28. decembra: STOXX 600 ukončil obchodovanie na 661,52 bodu, približne o 0,44 % vyššie. Londýnska burza bola zatvorená pre sviatok; obchody na otvorených európskych trhoch mali nižšiu likviditu.",
+          "impact": "Energetika a defenzívne sektory pomohli európskym indexom. Pri slabšej likvidite nemožno jeden deň automaticky extrapolovať.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/"
+            },
+            {
+              "label": "Uzávierka",
+              "url": "https://www.aa.com.tr/en/europe/european-stocks-close-higher-despite-mounting-geopolitical-tensions/4173950"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americký zemný plyn: februárový kontrakt prudko zoslabol",
+          "body": "28. decembra: CME uvádza pokles februárového futures Henry Hub o viac než 10 % k úrovni 2,75 USD/MMBtu. GasAlpha vykazuje settlement 2,771 oproti predchádzajúcim 3,125, teda približne -11,33 %. Teplejšie výhľady znižujú očakávania dopytu po kúrení. Januárový kontrakt končí 29. decembra.",
+          "impact": "Pri hodnotení týždenných zmien porovnávaj rovnaký mesiac dodávky, nie cenový rozdiel medzi januárom a februárom. Tieto údaje nie sú individuálnou kotáciou CFD.",
+          "sources": [
+            {
+              "label": "CME – denný komentár",
+              "url": "https://www.cmegroup.com/videos/2026/12/28/natural-gas-futures-drop-over-10-to-lowest-since-october-12-28.html"
+            },
+            {
+              "label": "GasAlpha – settlement",
+              "url": "https://gasalpha.com/hh-price"
+            },
+            {
+              "label": "CME – predchádzajúci settlement",
+              "url": "https://www.cmegroup.com/markets/energy/natural-gas/natural-gas/settlements?991351%40=&videoId=6375688846112"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato aj ropa po geopolitickom šoku klesli",
+          "body": "28. decembra: Brent uzavrel na 90,15 USD za barel (-0,7 %), americká ropa sa obchodovala približne na 79,89 USD (-1,3 %). Spotové zlato podľa Reuters stratilo asi 1,4 %, dolárový index stúpol o 0,26 % na 106,41. Ropa po úvodnom raste obrátila smer.",
+          "impact": "Samotná eskalácia neznamená automatický rast zlata alebo ropy: silnejší dolár, sadzby a očakávania dodávok môžu pôsobiť opačne. WTI a zlato sú reportované obchodné snímky.",
+          "sources": [
+            {
+              "label": "Reuters cez Euronext",
+              "url": "https://live.euronext.com/en/financial-news/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa držal pod 50-tisíc USD",
+          "body": "28. decembra: Podľa dennej série CoinGlass s hranicou 00:00 UTC skončil BTC 28. decembra približne na 48 965 USD, o 0,55 % nižšie. Denné minimum bolo približne 47 682 USD.",
+          "impact": "Kryptomena sa v tejto seanse nesprávala ako spoľahlivá ochrana pred geopolitickým rizikom. Rôzne zdroje môžu mať odlišný čas denného uzavretia.",
+          "sources": [
+            {
+              "label": "CoinGlass – história",
+              "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Investori sledujú zápisnicu Fedu",
+          "body": "28. decembra: V pondelok trhy zohľadňovali možnosť ďalšieho sprísňovania menovej politiky v roku 2027. Oficiálny kalendár Fedu uvádza zápisnicu zo zasadnutia 8.–9. decembra na stredu 30. decembra.",
+          "impact": "Komentár k inflácii a budúcej politike môže meniť očakávania sadzieb. Trhové očakávanie ďalších zvýšení nie je rozhodnutím Fedu.",
+          "sources": [
+            {
+              "label": "Fed – kalendár",
+              "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+            },
+            {
+              "label": "Reuters – výhľad",
+              "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Prysmian plánuje kúpu optických aktivít TKH",
+          "body": "28. decembra: Prysmian oznámil dohodu o akvizícii aktivít optických vlákien TKH Group a súvisiaceho majetku za podnikateľskú hodnotu 225 miliónov eur v hotovosti. Uzavretie sa očakáva v prvej polovici 2027.",
+          "impact": "Posilnenie kapacít digitálneho segmentu je relevantné pre infraštruktúru dátových centier a telekomunikácií. Dohoda ešte nie je dokončená.",
+          "sources": [
+            {
+              "label": "Prysmian – oznámenie",
+              "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "MiMedx dokončil prevzatie Sanara MedTech",
+          "body": "28. decembra: Podanie SEC potvrdzuje dokončenie fúzie; akcionári Sanara získali na akciu 33 USD a 0,4735 akcie MiMedx. Samostatné obchodovanie Sanara sa skončilo pred pondelkovým otvorením Nasdaq.",
+          "impact": "Spojenie rozširuje ponuku v regeneratívnej medicíne. Sľubované synergie a budúca ziskovosť ešte závisia od integrácie.",
+          "sources": [
+            {
+              "label": "SEC – MiMedx",
+              "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/mdxg-20261228.htm"
+            },
+            {
+              "label": "SEC – Sanara",
+              "url": "https://www.sec.gov/Archives/edgar/data/714256/000149315226058495/form8-k.htm"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "USA zasiahli Kubu, Havana oznámila prerušenie vzťahov",
+          "body": "28. decembra: Spojené štáty uskutočnili vojenskú akciu proti Kube. Washington ju zdôvodňuje bezpečnostnou hrozbou, Havana ju odmieta ako neoprávnenú a jej minister zahraničia oznámil prerušenie diplomatických vzťahov. Vyhlásenie šéfky diplomacie EÚ podporilo 26 štátov, Slovensko na zozname nie je.",
+          "impact": "Rizikom sú ďalšie sankcie, diplomatická eskalácia a narušenia cestovného ruchu. Vývoj treba posudzovať oddelene od pohybov komodít.",
+          "sources": [
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/b5540521c7609e205c7ba5189b07be83"
+            },
+            {
+              "label": "Poľský rozhlas",
+              "url": "https://www.polskieradio.pl/395/7785/artykul/3768080%2Ctrump-warns-us-not-finished-in-cuba-after-strikes-havana-breaks-diplomatic-ties"
+            },
+            {
+              "label": "EEAS – vyhlásenie",
+              "url": "https://www.eeas.europa.eu/eeas/us-cuba-statement-high-representative-latest-developments-0_en"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Robert Fico rokoval s Putinom v Moskve",
+          "body": "28. decembra: Reuters potvrdila stretnutie slovenského premiéra s ruským prezidentom. Fico uviedol, že žiadal častejšie prímeria a výmeny zajatcov na Ukrajine; témou bola tiež energetická bezpečnosť a budúcnosť vzťahov s EÚ.",
+          "impact": "Energetické záväzky Slovenska a rozdiely v zahraničnej politike v rámci EÚ zostávajú predmetom sporu. Stretnutie samo osebe neznamená dohodu o dodávkach.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/"
+            },
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Fínsko žiada vysvetlenie narušenia vzdušného priestoru",
+          "body": "28. decembra: Fínsky prezident Alexander Stubb telefonoval s Vladimirom Putinom. Podľa fínskej prezidentskej kancelárie Putin priznal ruský pôvod prostriedku, ktorý narušil fínsky vzdušný priestor, a tvrdil, že išlo o technickú poruchu. Fínsko požaduje úplné vysvetlenie.",
+          "impact": "Fínsko bude o ďalších krokoch rozhodovať aj so spojencami EÚ a NATO; príčina incidentu zatiaľ nie je nezávisle uzavretá.",
+          "sources": [
+            {
+              "label": "Fínska prezidentská kancelária",
+              "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Webb pomáha rozpoznať organické molekuly v hmlovine",
+          "body": "28. decembra: Výskum tímu Vincenta Esposita opisuje infračervené stopy uhlíkatých molekúl s kyanoskupinou v planetárnej hmlovine NGC 7027, pričom porovnával pozorovania Webbovho teleskopu s laboratórnymi a výpočtovými výsledkami.",
+          "impact": "Predbežne umožňuje lepšie pochopiť chemický vývoj pri zániku hviezd. Nie je to dôkaz života mimo Zeme.",
+          "sources": [
+            {
+              "label": "Chapman – výskumná správa",
+              "url": "https://www.miragenews.com/chapman-researcher-sheds-new-light-on-stellar-1800531/"
+            },
+            {
+              "label": "Orbital Wire",
+              "url": "https://orbital-wire.com/astronomy-astrophysics/jwst-cyano-pahs-detected-planetary-nebula-ngc-7027/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
