@@ -1,6 +1,281 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "title": "DENNY Ranné noviny | 31.12.2026",
+      "summary": "Spravodajské obdobie: 30.12.2026 (Europe/Bratislava). Hlavné témy: AI čipy a financovanie Oracle, bezpečnosť Anthropic, sprísnenie menovej politiky Fedu, pokles Wall Street a ropy, novoročné prímerie. Obmedzenia: bitcoin a Kering sú vnútrodenné údaje, spot zlata je kotácia Reuters, nie denná uzávierka. Úverová dohoda Oracle je mediálne zistenie, nie potvrdenie protistrán. Presný počet vymenených zajatcov je nejednotný. Nové verejné vydanie modelu 30.12. nebolo dostatočne overené. Čo sledovať 31.12.: posledná riadna akciová seansa v USA, koncoročná likvidita, dodržiavanie prímeria, ďalšie informácie o tureckom rozhodnutí a kybernetických incidentoch. Video dňa: večerný prehľad Euronews 30.12.2026.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Oracle má financovať nákup čipov OpenAI úverom až 15,7 miliardy USD",
+          "body": "Reuters 30. decembra sprostredkoval zistenia The Information: Broadcom má financovať nákup akcelerátorov Jalapeño spoločnosťou Oracle, ktorá by ich mohla následne prenajímať OpenAI. Oracle aj Broadcom už skôr oznámili úverové dohody rovnakej hodnoty, bez uvedenia protistrany. Samotné prepojenie Reuters nezávisle nepotvrdil.",
+          "impact": "Vlastné inferenčné čipy môžu diverzifikovať dodávky mimo Nvidie. Súčasne rastie význam dlhového financovania a riziko, že výnosy z AI nepokryjú kapitálové náklady.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Anthropic odrazil pokusy o prienik do systémov",
+          "body": "Reuters v stredu informoval o pokusoch o prienik podobných incidentu v Google. Podľa informovaného zdroja Anthropic nenašiel známky úniku kódu, dát ani váh modelov. Dario Amodei následne potvrdil, že firma nebola kompromitovaná, a vyzval na vyššie investície do bezpečnosti. Identita útočníkov a ich prípadné prepojenie s incidentom Google zostávajú neznáme.",
+          "impact": "Pri vývoji AI sa ochrana duševného vlastníctva stáva rovnako dôležitou ako výkon modelov. Firmy potrebujú izolované prostredia, audit a prísne oprávnenia.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Spor o využívanie modelov Anthropic pri vývoji Groku",
+          "body": "New York Times podľa Reuters informoval, že inžinieri SpaceX využívali modely Anthropic na tréning Groku. Elon Musk potvrdil, že dočasne obmedzil prístup k modelom Anthropic v SpaceX a Tesla v súvislosti so sporom o dáta. Rozsah údajného využitia nie je nezávisle potvrdený.",
+          "impact": "Tréning modelov pomocou výstupov konkurenčných systémov otvára otázky licencií, pôvodu dát a konkurenčnej výhody. Môže viesť k prísnejším podmienkam využívania API.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "NSA spresnila varovanie pred kryptografickými rizikami AI",
+          "body": "Americká NSA 30. decembra identifikovala niektoré kryptografické algoritmy, vrátane technológií využívajúcich krivku P-256, ktorým sa venuje výskum zraniteľností s pomocou AI. Podľa úradov ide o spresnenie staršieho varovania, nie oznámenie bezprostredného plošného prelomenia šifrovania.",
+          "impact": "Banky, poisťovne a dodávatelia IT by mali inventarizovať používanú kryptografiu a plánovať migráciu podľa oficiálnych odporúčaní. Výskumné výsledky zatiaľ neznamenajú praktický útok na P-256.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Wyoming obnovuje služby po kybernetickom incidente",
+          "body": "Úrad štátu Wyoming 30. decembra oznámil obnovenie troch aplikácií dopravného a daňového rezortu. Kontrola týchto konkrétnych systémov nenašla kompromitáciu. Vyšetrovanie incidentu pokračuje; využitie AI útočníkmi uvádzajú médiá, no samotná aktualizácia úradu to nepreukazuje.",
+          "impact": "Incident ukazuje, že pri digitalizácii verejných služieb treba počítať s obnovou prevádzky a nezávislou validáciou integrity dát.",
+          "sources": [
+            {
+              "label": "Wyoming – oficiálne oznámenie",
+              "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+            },
+            {
+              "label": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/30/headlines"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Čína pripravuje digitálnu identitu robotov",
+          "body": "Euronews 30. decembra informoval o novom štandarde platnom od 1. februára 2027. Každý robot má dostať jedinečný 20-znakový identifikátor; štandard bude spočiatku dobrovoľný. Čínske ministerstvo navrhuje aj povinnú registráciu.",
+          "impact": "Jednotná identifikácia môže uľahčiť servis, dohľad nad bezpečnosťou a sledovanie chýb jednotlivých výrobných sérií. Ide aj o ďalší krok k štandardizácii masového využívania robotiky.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/30/china-wants-every-robot-to-have-its-own-digital-id-as-automation-accelerates"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Fed signalizuje ďalšie zvyšovanie sadzieb",
+          "body": "Zápisnica zo zasadnutia 8.–9. decembra bola zverejnená 30. decembra. Fed už na zasadnutí jednomyseľne zvýšil sadzby o 0,25 bodu na 4–4,25 %. Väčšina účastníkov videla priestor na ďalšie sprísnenie v roku 2027. Ide o záznam názorov, nie nové rozhodnutie o sadzbách.",
+          "impact": "Vyššie sadzby zvyšujú náklady financovania a môžu znižovať valuácie rastových spoločností. Budúce rozhodnutia závisia od inflácie, pracovného trhu a ekonomického rastu.",
+          "sources": [
+            {
+              "label": "Fed – zápisnica",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000="
+            },
+            {
+              "label": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street klesá, kyberbezpečnostné akcie rastú",
+          "body": "Uzávierka 30.12.: Dow 49 962,51 (-0,98 %), S&P 500 7 331,44 (-0,84 %), Nasdaq Composite 24 729,82 (-0,83 %). SpaceX -2,3 %, Anthropic +2 %, CrowdStrike +3,4 %, Palo Alto Networks +3 %. Európske akcie podľa Reuters pridali približne 0,2 %.",
+          "impact": "Americké indexy zaťažili neistota okolo výnosnosti AI investícií a sprísňovania menovej politiky. Bezpečnostný sektor podporili očakávania dopytu po ochrane systémov. Sviatočný objem obchodov bol nižší než obvykle.",
+          "sources": [
+            {
+              "label": "Reuters – Wall Street",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+            },
+            {
+              "label": "Reuters – globálne trhy",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato pri päťtýždňovom minime",
+          "body": "Reuters uviedol spotovú kotáciu 3 528,97 USD za uncu (-0,4 %), februárové futures uzavreli na 3 533,60 USD (-0,9 %). Spotové zlato počas dňa dosiahlo minimum 3 513,48 USD.",
+          "impact": "Silnejší dolár a očakávané vyššie sadzby znižujú atraktivitu zlata. Geopolitická neistota nemusí v každej seanse prevážiť nad menovými faktormi.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa výrazne oslabila po raste amerických zásob",
+          "body": "Brent futures uzavreli na 87,03 USD (-2,62 %), WTI na 76,36 USD (-3,26 %). Podľa EIA vzrástli americké komerčné zásoby ropy o päť miliónov barelov, kým analytici čakali pokles o 2,1 milióna.",
+          "impact": "Prekvapenie v zásobách prevážilo nad geopolitickými obavami. Ďalší vývoj bude závisieť od dopytu, produkcie a bezpečnosti dodávok.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin sa mierne zotavil",
+          "body": "Fortune 30.12. o 14:00 SEČ zaznamenal 48 634,40 USD (+0,88 % za 24 hodín). Oproti rovnakému času pred rokom bol nižšie o 44,97 %. Nejde o koncoročnú ani dennú uzávierku.",
+          "impact": "Kryptomeny reagujú na rizikovú náladu, dolár a očakávanú likviditu. Jeden rastový údaj nepreukazuje zmenu dlhodobého trendu.",
+          "sources": [
+            {
+              "label": "Fortune",
+              "url": "https://fortune.com/article/price-of-bitcoin-12-30-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Dve čínske čipové firmy zdvojnásobili hodnotu pri vstupe na burzu",
+          "body": "CVA Innovation uzavrela prvý deň v Hongkongu na 81,50 HKD (+109,6 % oproti emisnej cene) a XTX Technology na 81,15 HKD (+114,2 %). Spolu získali približne 124 miliónov USD. Hang Seng vzrástol o 1,01 %.",
+          "impact": "Dopyt naznačuje záujem investorov o domácich čínskych výrobcov čipov. Prudký rast pri IPO však môže odrážať aj obmedzenú ponuku akcií a špekulatívny dopyt.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/chinese-chip-designers-cva-innovation-xtx-technology-surge-hong-kong-debuts-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Snap pristúpil na vyrovnanie sporov o ochranu mladistvých",
+          "body": "Regulačné podanie z 30. decembra potvrdzuje dohodu z predchádzajúceho dňa. Snap má zaplatiť približne 350 miliónov USD, maximálne 500 miliónov podľa počtu zapojených jurisdikcií. Dohoda vyžaduje súdne schválenie a neobsahuje priznanie protiprávneho konania.",
+          "impact": "Zmeny časových limitov a ďalších funkcií môžu ovplyvniť používanie aplikácie aj reklamný biznis. Ďalšie platformy môžu čeliť podobným požiadavkám.",
+          "sources": [
+            {
+              "label": "SEC – podanie Snap",
+              "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Kering zasiahla reputačná kríza",
+          "body": "Akcie majiteľa Gucci počas stredajšieho dopoludnia klesli o 3,7 % na 144,70 EUR po zverejnení kontroverzných výrokov vedenia o najbonitnejších zákazníkoch. Šéfka Gucci sa ospravedlnila za vyjadrenia o cenovej politike; odmietla však tvrdenie, že klientov podviedli.",
+          "impact": "Luxusné značky sú závislé od dôvery klientov. Reputačná škoda môže sťažiť obnovu predaja. Uvedená cena je vnútrodenná.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "EÚ začala uplatňovať pravidlá proti odlesňovaniu",
+          "body": "Od 30. decembra sa EUDR uplatňuje na veľké a stredné podniky a niektoré menšie subjekty už pokryté predchádzajúcim nariadením o dreve. Ostatné mikro a malé firmy majú termín 30. júna 2027. Pravidlá pokrývajú napríklad kávu, kakao, sóju, drevo, hovädzí dobytok, kaučuk a palmový olej.",
+          "impact": "Dodávatelia potrebujú overovať pôvod komodít a dokumentovať súlad. Možné environmentálne prínosy treba porovnávať s administratívnymi nákladmi a rizikom presmerovania obchodu.",
+          "sources": [
+            {
+              "label": "Európska komisia",
+              "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+            },
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Novoročné prímerie na Ukrajine vstúpilo do platnosti",
+          "body": "Dohodnuté 48-hodinové prímerie začalo 30. decembra večer a má trvať do 1. januára. Ukrajinský generálny štáb uviedol, že sa týka všetkých druhov zbraní na území Ukrajiny aj vôd Čierneho mora. Ruská strana podľa Reuters potvrdila začiatok prímeria. V stredu sa uskutočnila aj výmena zajatcov; konečný súčet zatiaľ neuvádzame pre rozdielne hlásenia.",
+          "impact": "Dočasné zastavenie bojov môže uľaviť civilistom a umožniť humanitárne kroky. Nie je však dôkazom trvalého mieru ani potvrdením dodržiavania dohody.",
+          "sources": [
+            {
+              "label": "Ukrajinský generálny štáb",
+              "url": "https://www.zsu.gov.ua/en/news/important-information-on-the-ceasefire-over-the-new-year-holidays"
+            },
+            {
+              "label": "Reuters cez Investing.com",
+              "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Čína odsúdila americké útoky na Kubu",
+          "body": "Peking 30. decembra vyzval USA na rešpektovanie kubánskej suverenity a dialóg. Washington obhajuje pondelkovú vojenskú operáciu bezpečnostnými dôvodmi; Havana tieto tvrdenia odmieta. Reuters uvádza, že nezávislí experti OSN operáciu kritizovali, a že formálne rokovania Havana nepotvrdila.",
+          "impact": "Ďalší vývoj môže ovplyvniť diplomatické vzťahy v Amerike a rizikovú náladu. Tvrdenia o hrozbe ani predpoklady o ďalšom zásahu nemožno považovať za overené výsledky.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Turecko oznámilo odchod ruských obranných systémov",
+          "body": "Turecké ministerstvo obrany 30. decembra oznámilo, že ruské systémy S-400 už nie sú na území krajiny. Miesto ich premiestnenia neuviedlo. Washington o tejto otázke dostal list.",
+          "impact": "Oznámenie odstraňuje jednu z prekážok obranného partnerstva s USA. Zrušenie sankcií alebo návrat do programu F-35 však ešte nie sú potvrdené.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Matematický dôkaz s 18 miliónmi riadkov kódu čaká na overenie",
+          "body": "The Next Web 30. decembra informoval o anonymnom repozitári s rozsiahlym formálnym dôkazom časti Langlandsovho programu. Podľa reportáže bolo päť z ôsmich plánovaných počítačových kontrol úspešných. Pri tvorbe mala pomáhať AI, ale použitý model nie je potvrdený.",
+          "impact": "Formálna verifikácia pomocou Lean môže výrazne pomôcť matematickému výskumu. Strojová kontrola sama nestačí, ak nie je overené, že definície a tvrdenia zodpovedajú pôvodnému matematickému problému. Nejde o potvrdený prelom.",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Video dňa a čo sledovať na Silvestra",
+          "body": "Večerné spravodajstvo Euronews z 30.12. ponúka prehľad svetových udalostí. Dnes sledujeme poslednú akciovú seansu roka, reakciu na Fed, dodržiavanie prímeria a ďalšie informácie o kybernetických incidentoch. NYSE je 1. januára zatvorená.",
+          "impact": "Koncoročná nižšia likvidita môže zvýrazniť cenové pohyby. Nie je zárukou ich smeru.",
+          "sources": [
+            {
+              "label": "Euronews – video",
+              "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-evening"
+            },
+            {
+              "label": "NYSE – kalendár",
+              "url": "https://www.nyse.com/trade/hours-calendars?source=post_page-----a58e840f111----------------------"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "title": "DENNY Ranné noviny | 30.12.2026",
       "summary": "Spravodajské obdobie: utorok 29.12.2026 (Europe/Bratislava). Hlavné témy: únik kódu Gemini, otvorené váhy MAGI-2, pokles Wall Street, zlata a ropy, slovenské vysvetlenie postoja k vyhláseniu o Kube a plánovaná výmena zajatcov. Obmedzenia: bitcoin je vnútrodenná kotácia, spotové zlato má uvedený čas merania, presné denné zmeny vybraných akcií a zemného plynu neboli overené. Niektoré AI a mzdové témy sú nové analýzy alebo súhrny, nie nové oznámenia. 18 spravodajských položiek a video/výhľad.",
