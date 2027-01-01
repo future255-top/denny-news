@@ -1,6 +1,285 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "title": "DENNY Ranné noviny | 01.01.2027",
+      "summary": "Spravodajské obdobie: 31.12.2026 (Europe/Bratislava). 19 správ a doplnkový výhľad. Hlavné témy: výskum fyzikálne presnejších AI videí, investiční agenti Sterling, pokles Wall Street na záver roka, rast ropy, americké clo na meď, výmena zajatcov. Obmedzenia: bitcoin a zlato sú časované vnútrodenné kotácie, nie denné uzávierky; zdroje uvádzajú nesúlad pri referenčnej cene Brentu. Niektoré technologické správy sú sekundárne reportáže o výskume alebo firemných oznámeniach, nie nezávislá validácia; pri uzávierke nie sú potvrdené nové všeobecné AI modely. E-mailová distribúcia vypnutá.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "Video model MiniMax-H3 sa zlepšil v testoch fyziky bez pretrénovania",
+          "body": "Výskumníci Carnegie Mellon University predstavili Latent Space Programming. Jazykový model vytvára programy upravujúce vnútorné stavy generátora videa počas generovania, pričom váhy ostávajú nezmenené. V teste Physics-IQ Verified (obraz na video) základný MiniMax-H3 dosiahol 39,8 %, so Sol 6.2 61,1 % a s Astra 6.3 64,9 %. Pri video-to-video bola základná hodnota 47,9 % a najlepší výsledok 72,2 %. Ide o výsledky autorov výskumu, nie univerzálnu úspešnosť generovania.",
+          "impact": "Lepšie zachovanie pohybu, fyziky a kontinuity môže pomôcť pri herných animáciách či filmových scénach. Metóda využíva dodatočné výpočty a zatiaľ neznamená dostupnú funkciu bežného editora videa.",
+          "sources": [
+            {
+              "label": "Projekt výskumu",
+              "url": "https://latent-space-programming.github.io/"
+            },
+            {
+              "label": "MarkTechPost, 31.12.",
+              "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Sterling získal 30 miliónov dolárov na investičných agentov",
+          "body": "The AI Insider informoval 31. decembra o financovaní startupu Sterling vedenom Lightspeed a Ribbit Capital. Produkt pods má podľa firmy premieňať používateľove pravidlá, rozpočet a toleranciu poklesu na portfólio amerických akcií a ETF v jeho vlastnom brokerskom účte. Systém má evidovať zdôvodnenie obchodov.",
+          "impact": "Posun od analytického asistenta k systému vykonávajúcemu operácie. Kľúčová bude kontrola limitov, kvalita dát, audit a možnosť zastavenia agenta. Financovanie nie je dôkazom výnosnosti; strata kapitálu je možná.",
+          "sources": [
+            {
+              "label": "The AI Insider",
+              "url": "https://theaiinsider.tech/2026/12/31/sterling-closes-30m-in-funding-to-build-ai-agents-that-run-investment-portfolios/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Otvorené nástroje na testovanie zdravotníckych agentov",
+          "body": "Interoperability Institute podľa správy z 31. decembra sprístupnil MELD a PatientGen. Kombinujú testovacie prostredie pre výmenu zdravotných údajov a syntetické histórie pacientov. Softvér je podľa oznámenia pod licenciou Apache 2.0, oprávnené dátové sady pod CC BY 4.0. Inštitút na konci roka ukončuje činnosť; budúci správca nie je identifikovaný.",
+          "impact": "Syntetické údaje umožňujú skúmať viacstupňové procesy bez sprístupnenia skutočných záznamov pacientov. Podobný prístup má potenciál aj pri testovaní poistných a CRM procesov; syntetické dáta však nenahrádzajú validáciu na reálnych prípadoch.",
+          "sources": [
+            {
+              "label": "Superpower Daily",
+              "url": "https://superpowerdaily.com/posts/interoperability-institute-releases-open-healthcare-ai-tools-as-it-winds-down"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Koniec roka odhaľuje slabiny AI startupov",
+          "body": "TechCrunch 31. decembra zverejnil prehľad končiacich projektov. AI nástroj Rocket na tvorbu aplikácií stanovil ukončenie na 31. december, konkurent Anything ruší svoj AI nástroj na tvorbu aplikácií. Poznámková služba Mem oznámila ukončenie v januári. Ide o zverejnené plány, nie nezávislé potvrdenie vypnutia každej služby.",
+          "impact": "Pri dlhodobých projektoch je dôležitý export zdrojového kódu, dát a dokumentácie. Závislosť od jedného poskytovateľa môže ohroziť kontinuitu aj vtedy, keď technológia funguje.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Čína stále závisí od zahraničných zariadení na výrobu čipov",
+          "body": "Reuters preskúmal viac než 50 čínskych dokumentov a 31. decembra opísal závislosť výrobcov od dovážaných strojov, servisu a náhradných dielov. Nové americké obmedzenia majú zasiahnuť aj servis už nainštalovaných zariadení; podľa článku sa očakáva nadobudnutie účinnosti príslušnej legislatívy.",
+          "impact": "Výroba čipov nezávisí len od návrhu procesorov. Dostupnosť litografie, merania a servisu môže brzdiť rozširovanie produkcie. Domáci dodávatelia získavajú motiváciu vyvíjať alternatívy.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Nová generácia fúznych startupov chce urýchliť experimenty",
+          "body": "TechCrunch predstavil 31. decembra firmy Starforge, Europa Fusion a Cambridge Heavy Industries. Ich prístupy zahŕňajú návrh reaktorov s ohľadom na výrobu a údržbu či automatizáciu experimentov pomocou AI. Cambridge podľa reportáže používa malé zariadenie na desiatky pokusov denne.",
+          "impact": "Rýchlejší cyklus experimentu a simulácie by mohol znížiť výskumné náklady. Komerčne spoľahlivá výroba elektriny z fúzie však stále vyžaduje preukázanie technickej a ekonomickej životaschopnosti.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street ukončila rok štvrtým poklesom za sebou",
+          "body": "Seansa 31.12.: Dow Jones 49 520,78 (-0,88 %), S&P 500 7 265,61 (-0,90 %), Nasdaq Composite 24 493,17 (-0,96 %). Za rok: Dow +3,03 %, S&P 500 +6,14 %, Nasdaq +5,38 %. Reuters uvádza tlak rastúcich výnosov, energetických cien a neistoty okolo návratnosti AI investícií. Nvidia -1,3 %, AMD -1,4 %, Micron -2,6 % počas seansy.",
+          "impact": "Rok skončil kladným výsledkom indexov napriek slabému záveru. S&P 500 v poslednom štvrťroku stratil 5,04 %, Nasdaq 8,82 %. Rozdiel ukazuje citlivosť technologického sektora na zmeny očakávaní.",
+          "sources": [
+            {
+              "label": "Reuters – uzávierka",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            },
+            {
+              "label": "Reuters – ročný prehľad",
+              "url": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa výrazne zdražela pri obavách z Iránu",
+          "body": "WTI futures podľa Reuters uzavreli na 80,87 USD za barel (+5,9 %); Brent na 90,33 USD. Reuters a WSJ uvádzajú pri Brente +7,1 %, avšak oproti včera uvádzanej kotácii 87,03 USD to nezodpovedá priamemu porovnaniu. Bez potvrdenia totožného kontraktu a referenčnej ceny dennú zmenu Brentu nepovažujeme za jednoznačne zladenú. Reuters spája rast s obavami z ďalšieho konfliktu a slabšou sviatočnou likviditou.",
+          "impact": "Vyššie energetické ceny môžu zvyšovať infláciu a náklady dopravy. Nové vojenské údery neboli v čase správ rozhodnuté; geopolitická prémia sa môže rýchlo meniť.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            },
+            {
+              "label": "WSJ",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Zlato smerovalo k najhoršiemu roku od 2013",
+          "body": "Reuters v rannej správe zaznamenal spotové zlato 3 518,75 USD za uncu (-0,2 %) o 01:13 SEČ 31. decembra. V tej chvíli bol pokles od začiatku roka vyšší než 18 %. Konečná denná uzávierka sa nepodarila dostatočne overiť.",
+          "impact": "Vyššie výnosy a silnejší dolár môžu prevážiť nad dopytom po bezpečných aktívach. Ročný pokles uvedený v správe je priebežný, nie konečný.",
+          "sources": [
+            {
+              "label": "Reuters cez Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin prekonal hranicu 50 000 dolárov",
+          "body": "Fortune 31. decembra o 14:45 SEČ zaznamenal 50 823,20 USD, o 4,50 % viac oproti predchádzajúcej rannej kotácii. V porovnaní s rovnakým obdobím pred rokom ide o pokles 41,95 %. Nejde o dennú uzávierku.",
+          "impact": "Kryptomeny sa obchodujú aj počas sviatkov. Krátkodobé zotavenie samo o sebe nepotvrdzuje obrat ročného trendu; presný vplyv jednotlivých faktorov na pohyb ceny nemožno izolovať.",
+          "sources": [
+            {
+              "label": "Fortune",
+              "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Americké dlhopisové výnosy vystúpili na šesťtýždňové maximum",
+          "body": "WSJ uvádza, že počas skráteného obchodovania 31. decembra výnos amerického desaťročného dlhopisu stúpol o 7 bázických bodov na 5,142 %. Tridsaťročný výnos dosiahol 5,569 %. Britský desaťročný výnos dosiahol 5,155 %.",
+          "impact": "Trh dlhopisov reagoval na obavy z inflácie a energetickej eskalácie. Vyššia diskontná sadzba môže znižovať valuácie rastových spoločností a predražovať financovanie.",
+          "sources": [
+            {
+              "label": "WSJ",
+              "url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "USA zavádzajú 15-percentné clo na rafinovanú meď",
+          "body": "Reuters 31. decembra informoval o podpísanom rozhodnutí: od 1. januára 2027 má platiť 15 % dovozné clo, od 2028 30 %. Surové rudy, koncentráty a šrot sú vyňaté. Freeport-McMoRan uzavrel +12,5 %, Southern Copper +4,5 %.",
+          "impact": "Meď je nevyhnutná pre elektrické siete, dátové centrá a elektromobilitu. Ochrana domácej výroby môže zvýšiť náklady odberateľov a presmerovať globálne toky suroviny bez okamžitého rastu svetovej produkcie.",
+          "sources": [
+            {
+              "label": "Reuters – clo",
+              "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+            },
+            {
+              "label": "Reuters – trhy",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Čínsky výrobný sektor zostáva v kontrakcii",
+          "body": "Oficiálny decembrový index nákupných manažérov PMI zverejnený 31. decembra dosiahol 49,5 bodu oproti novembrovým 49,4. Hranica 50 oddeľuje expanziu od kontrakcie. Produkcia sa zlepšila, objednávky zostávajú slabé.",
+          "impact": "Slabý domáci dopyt môže zvyšovať tlak na marže a export. Samotný PMI nevyjadruje percentuálnu zmenu priemyselnej výroby.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Americký zákaz čínskych áut sa má predĺžiť najmenej do roku 2042",
+          "body": "Reuters informoval 31. decembra o podpise zákona zakazujúceho čínske osobné vozidlá na americkom trhu do roku 2042 s možnosťou predĺženia. Nákladné vozidlá a autobusy majú samostatné obmedzenia do roku 2032. Zástancovia argumentujú bezpečnosťou dát a ochranou výroby; kritici dostupnosťou lacnejších elektromobilov. Čína označila zákon za protekcionistický.",
+          "impact": "Obmedzenie môže presunúť konkurenčný tlak čínskych výrobcov na iné trhy, vrátane Európy. Možné obchodné protiopatrenia zatiaľ nie sú rozhodnuté.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "BMW, Toyota a Mercedes pripravujú veľké zvolávacie akcie v Číne",
+          "body": "Čínsky regulátor 31. decembra oznámil zvolávacie akcie zahŕňajúce viac než 900-tisíc evidovaných vozidiel pre možné bezpečnostné nedostatky. BMW pripadá 687 952 vozidiel s možným problémom konektorov chladiaceho čerpadla. Pri dvoch akciách Toyota sa možné prekrývanie počtov nepodarilo potvrdiť.",
+          "impact": "Zvolávacie akcie môžu zvýšiť servisné náklady a zvýrazniť význam sledovania výrobných sérií a analýzy porúch. Sú preventívnym opatrením, nie dôkazom poruchy každého vozidla.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/bmw-toyota-mercedes-benz-set-recall-over-900000-vehicles-china-over-safety-risks-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Trump tvrdí, že nové útoky na Irán zatiaľ nerozhodol",
+          "body": "Americký prezident 31. decembra v rozhovore pre Axios uviedol, že rozhodnutie o ďalších úderoch nepadlo. Iránsky minister zahraničia podľa Reuters deklaroval pripravenosť na konflikt a zároveň záujem o regionálne rokovania. Katar diskutoval s Washingtonom o deeskalácii.",
+          "impact": "Riziko ďalšieho konfliktu zvyšuje neistotu námornej dopravy a energetických dodávok. Vyjadrenia strán nie sú dôkazom, že vojenská operácia už bola schválená.",
+          "sources": [
+            {
+              "label": "Axios – rozhovor",
+              "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Rusko a Ukrajina dokončili ďalšiu výmenu zajatcov",
+          "body": "Reuters a AP 31. decembra potvrdili výmenu 350 vojnových zajatcov na každej strane. Obe strany sa súčasne obviňujú z porušovania novoročného prímeria; jednotlivé tvrdenia nemožno nezávisle overiť. Ďalšia výmena sa predbežne plánuje na január.",
+          "impact": "Výmena má konkrétny humanitárny význam, no nepreukazuje dohodu o ukončení vojny. Zatiaľ zostávajú otvorené zásadné politické otázky.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+            },
+            {
+              "label": "AP",
+              "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "OSN oznámila schválenie rozpočtu na rok 2027",
+          "body": "OSN 31. decembra informovala, že Valné zhromaždenie neskoro v stredu schválilo riadny rozpočet 3,39 miliardy USD. Rozpočet pre rok 2026 bol 3,45 miliardy USD. Mierové operácie majú osobitný rozpočet.",
+          "impact": "Nižší objem bežných prostriedkov zvyšuje význam efektívneho riadenia organizácie a jej programov. Ide o oznámenie výsledku rokovaní z predchádzajúceho večera, nie nový hlasovací akt 31. decembra.",
+          "sources": [
+            {
+              "label": "OSN",
+              "url": "https://www.un.org/en/general-assembly-adopts-trimmed-339-billion-budget-2027"
+            },
+            {
+              "label": "OSN – porovnanie s 2026",
+              "url": "https://www.un.org/en/delegate/general-assembly-approves-345-billion-regular-budget-2026"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Webb rekonštruuje posledné hodiny masívnej hviezdy",
+          "body": "ScienceDaily 31. decembra publikoval zistenia tímu NASA Webb o pozostatku supernovy Cassiopeia A. Chemické zloženie prachu naznačuje, že pred výbuchom došlo k zmiešaniu predtým oddelených vnútorných vrstiev hviezdy, pravdepodobne krátko pred kolapsom. Výsledok vyšiel v The Astrophysical Journal Letters.",
+          "impact": "Pozorovanie rozptýleného materiálu umožňuje skúmať dávno zaniknutú hviezdu a vznik prvkov. Presné načasovanie je vedecká interpretácia, nie priame pozorovanie samotného výbuchu.",
+          "sources": [
+            {
+              "label": "ScienceDaily / NASA Webb",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Video dňa a čo sledovať 1. januára",
+          "body": "Euronews zverejnil večerný videoprehľad 31. decembra o 18:00 SEČ. Dnes sú americké burzy podľa kalendára NYSE zatvorené. Pozornosť si zaslúži vývoj rokovaní o Iráne, dodržiavanie prímeria na Ukrajine, účinnosť ciel na meď a obchodovanie kryptomien počas sviatku. Ďalšia riadna americká akciová seansa pripadá na pondelok 4. januára.",
+          "impact": "Dnes nemožno očakávať novú riadnu uzávierku amerických akcií. Kryptomeny a geopolitické správy môžu priniesť nové informácie aj počas sviatkov.",
+          "sources": [
+            {
+              "label": "Euronews – video",
+              "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening"
+            },
+            {
+              "label": "NYSE – kalendár",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "title": "DENNY Ranné noviny | 31.12.2026",
       "summary": "Spravodajské obdobie: 30.12.2026 (Europe/Bratislava). Hlavné témy: AI čipy a financovanie Oracle, bezpečnosť Anthropic, sprísnenie menovej politiky Fedu, pokles Wall Street a ropy, novoročné prímerie. Obmedzenia: bitcoin a Kering sú vnútrodenné údaje, spot zlata je kotácia Reuters, nie denná uzávierka. Úverová dohoda Oracle je mediálne zistenie, nie potvrdenie protistrán. Presný počet vymenených zajatcov je nejednotný. Nové verejné vydanie modelu 30.12. nebolo dostatočne overené. Čo sledovať 31.12.: posledná riadna akciová seansa v USA, koncoročná likvidita, dodržiavanie prímeria, ďalšie informácie o tureckom rozhodnutí a kybernetických incidentoch. Video dňa: večerný prehľad Euronews 30.12.2026.",
