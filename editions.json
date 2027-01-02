@@ -1,6 +1,261 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "title": "DENNY Ranné noviny – 2. januára 2027",
+      "summary": "Spravodajské obdobie 1. januára 2027 (Europe/Bratislava); samostatná ranná aktualizácia 2. januára. Najdôležitejšie: regulácia AI v New Yorku, rekordný kórejský export, slabší bitcoin, nové pravidlá LNG a geopolitické napätie. Americké burzy boli 1. januára zatvorené, posledná seansa 31.12. Spotová uzávierka zlata neoverená; BTC podľa dennej konvencie poskytovateľa. Niektoré AI témy sú odborné analýzy, nie nové modely.",
+      "stories": [
+        {
+          "category": "AI",
+          "title": "New York zavádza povinné hlásenia kritických incidentov AI",
+          "body": "Od 1. januára platí RAISE Act. Vývojári pokročilých modelov musia hlásiť kritické bezpečnostné incidenty do 72 hodín; najväčší vývojári majú aj povinnosť zverejňovať bezpečnostné rámce a štvrťročne hodnotiť riziká.",
+          "impact": "Regulácia môže zlepšiť dohľad nad agentmi, ale jej účinnosť bude závisieť od definície incidentov a vymáhania pravidiel.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Jeffries požaduje pozastavenie vývoja pokročilých modelov",
+          "body": "Nastupujúci predseda Snemovne reprezentantov Hakeem Jeffries v rozhovore pre Financial Times vyzval na spomalenie alebo pozastavenie vývoja najpokročilejších modelov, kým nebude zabezpečená ich bezpečnosť. Ide o politický návrh, nie schválený zákaz.",
+          "impact": "Firmy môžu čeliť silnejšiemu tlaku na nezávislé testovanie a preukazovanie bezpečnosti.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Agenti s rozpočtom dosiahli lepšie výsledky v experimente Circle",
+          "body": "The Defiant 1. januára informoval o experimente siedmich modelov na 21 úlohách, celkovo 1 470 behov. Pri úspešne deklarovaných dokončeniach stúpol podiel behov spĺňajúcich všetky kontroly zo 68,1 % na 78,9 %. Priemerné náklady na model a nakupované služby stúpli z 10,1 na 14,7 centa; nie všetky náklady boli započítané.",
+          "impact": "Prístup k plateným dátam a nástrojom môže pomôcť, ale experiment neoddeľuje účinok rozpočtu od nových nástrojov. Vhodné sú limity a nezávislá validácia.",
+          "sources": [
+            {
+              "label": "The Defiant",
+              "url": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "title": "Simon Willison: rok opakovaného používania nástrojov",
+          "body": "Vývojár 1. januára zverejnil svoju výročnú retrospektívu LLM. Zdôrazňuje schopnosť agentov opakovane používať nástroje pri sledovaní cieľa, najmä pri vývoji softvéru. Ide o odborný komentár, nie nový benchmark.",
+          "impact": "Pri dlhých úlohách treba hodnotiť celý pracovný postup vrátane testov, kontroly stavu a nákladov, nie len jednu odpoveď modelu.",
+          "sources": [
+            {
+              "label": "Simon Willison",
+              "url": "https://feeds.simonwillison.net/2027/Jan/1/2026-in-llms/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Južná Kórea zaznamenala rekordný export vďaka AI",
+          "body": "Podľa údajov zverejnených 1. januára vzrástol export za 2026 o 68,2 % na 1,19 bilióna USD. Decembrový export polovodičov vzrástol medziročne o 258,5 % na 74,45 miliardy USD.",
+          "impact": "Dopyt po AI infraštruktúre mení štruktúru exportu; rastúca koncentrácia zároveň zvyšuje citlivosť na cyklus investícií do dátových centier.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Technológie",
+          "title": "Grécko zakazuje sociálne siete deťom mladším ako 15 rokov",
+          "body": "Od 1. januára platí vekový limit aj pre existujúce účty, bez výnimky na základe súhlasu rodičov. Overovanie veku je povinnosťou platforiem; deaktivácia účtov bude postupná.",
+          "impact": "Pravidlá môžu ovplyvniť európske štandardy overovania veku, ochranu súkromia a reklamný biznis platforiem.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Štátne fondy menia geografiu investícií",
+          "body": "Výročná správa Global SWF z 1. januára uvádza pokles investícií štátnych investorov v USA zo 132 na 107 mld. USD, zatiaľ čo Čína vrátane Hongkongu prilákala 20 mld. USD. Technológie vrátane AI získali 62,3 mld. USD globálne.",
+          "impact": "USA zostávajú najväčšou destináciou, ale kapitál sa viac diverzifikuje do Ázie. Nejde o prognózu výnosnosti.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "BYD sa stala štvrtou najväčšou automobilkou podľa predaja v Brazílii",
+          "body": "BYD 1. januára oznámila 243 972 registrácií v roku 2026 a podiel 8,4 % oproti 4,6 % rok predtým. Údaje poskytla samotná spoločnosť.",
+          "impact": "Lokálna výroba a cenová konkurencia môžu meniť postavenie tradičných automobiliek na rozvíjajúcich sa trhoch.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Robotické firmy sa obracajú na burzy cez SPAC",
+          "body": "TechCrunch 1. januára analyzoval obnovený záujem robotických spoločností o vstup na burzu prostredníctvom SPAC, teda fúzie s už obchodovanou účelovou spoločnosťou.",
+          "impact": "Kapitálovo náročný vývoj môže získať financovanie; investori však musia rozlišovať prototypy od opakovateľných tržieb.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+            }
+          ]
+        },
+        {
+          "category": "Biznis",
+          "title": "Kanada zvažuje reakciu na vyššie americké automobilové clá",
+          "body": "Reuters v aktualizovanom spravodajstve uvádza zvýšenie sadzby z 25 % na 35 % pre kanadské osobné vozidlá a diely; pri kvalifikovaných výrobkoch USMCA sa týka neamerického obsahu. Zvýšenie má nadobudnúť účinnosť do týždňa od zverejnenia ministerstvom obchodu. Kanada ho odmieta a zvažuje protiopatrenia.",
+          "impact": "Prepojené výrobné reťazce môžu čeliť vyšším nákladom a neistote.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "India otvorila rok miernym poklesom",
+          "body": "Nifty 50 klesol 1. januára o 0,14 % na 25 275,50 a Sensex o 0,12 % na 82 154,55. Eicher Motors posilnil 4,3 % po raste decembrového predaja motocyklov o 46 % medziročne. Ropné marketingové spoločnosti oslabili.",
+          "impact": "Drahá ropa zaťažuje dovozcov energií, zatiaľ čo výsledky jednotlivých firiem môžu viesť k odlišným pohybom akcií.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Wall Street: posledná seansa 31. decembra",
+          "body": "Americké burzy boli 1. januára zatvorené. Posledné zmeny: Nasdaq −0,96 %, S&P 500 −0,90 %, Dow −0,88 %. Micron −2,6 %, AMD −1,4 %, Freeport-McMoRan +12,5 %. Reuters pripisuje pokles neistote okolo AI, energií a úrokov.",
+          "impact": "Nové geopolitické správy sa do riadnych akciových cien premietnu až pri ďalšom obchodovaní.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Ropa: marcový Brent potvrdzuje cenu 90,33 USD",
+          "body": "CME potvrdzuje vyrovnanie marcového kontraktu 31. decembra na 90,33 USD za barel, nárast 6,01 USD (približne 7,13 %); februárový kontrakt mal vyrovnanie 87,06 USD. Reuters uvádza WTI 80,87 USD (+5,9 %). Rozdiel kontraktov vysvetľuje nesúlad v predošlom vydaní.",
+          "impact": "Konflikt v okolí Hormuzského prielivu môže po sviatkoch zvýšiť rizikovú prémiu. Ide o posledné vyrovnanie, nie sobotnú cenu.",
+          "sources": [
+            {
+              "label": "CME Group",
+              "url": "https://www.cmegroup.com/markets/energy/crude-oil/brent-crude-oil-last-day/settlements?videoId=6374482091112"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "category": "Trhy",
+          "title": "Bitcoin oslabil, zlato bez novej spoľahlivej spotovej uzávierky",
+          "body": "Yahoo Finance uvádza za 1. január BTC 47 574,99 USD oproti 49 323,19 USD za 31. december (−3,54 %; denná konvencia poskytovateľa, nie bratislavská polnoc). Malajzijský februárový futures na zlato 31. decembra stúpol z 3 576,70 na 3 580,10 USD za uncu. Novú spotovú uzávierku zlata sa nepodarilo overiť.",
+          "impact": "Sviatočná likvidita môže zvýrazniť výkyvy kryptomien. Rôzne kontrakty a spotové ceny nemožno zamieňať.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+            },
+            {
+              "label": "Bernama",
+              "url": "https://www.bernama.com/en/market/news.php?id=2653776"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Novoročné prímerie na Ukrajine vypršalo",
+          "body": "Rusko a Ukrajina sa 1. januára navzájom obvinili z tisícov porušení dohody. Americké velenie v Európe potvrdilo aktivitu na fronte, ale uviedlo, že počas prímeria neboli zaznamenané veľké útoky na dlhú vzdialenosť. Počty porušení nie sú nezávisle potvrdené.",
+          "impact": "Dočasné obmedzenie bojov môže uľahčiť ďalšie rokovania, nie je však náhradou trvalého mieru.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Americké spravodajské hodnotenie opisuje kubánske drony ako obranné",
+          "body": "Odtajnené hodnotenie zverejnené 1. januára uvádza čínsku podporu kubánskeho dronového programu a jeho obranný účel voči potenciálnemu zásahu USA. Biely dom obhajuje predchádzajúce údery bezpečnostnou hrozbou; Čína odmieta, že jej spolupráca ohrozuje tretiu krajinu.",
+          "impact": "Hodnotenie prináša ďalší podklad do sporu o odôvodnenie americkej operácie; nejde o nezávislé overenie všetkých schopností Kuby.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "EÚ ukončuje dovoz ruského LNG",
+          "body": "Euronews informuje o nadobudnutí účinnosti zákazu dovozu ruského skvapalneného plynu 1. januára. Potrubný plyn má samostatný harmonogram; existujú aj obmedzené výnimky pre tranzit do tretích krajín.",
+          "impact": "Zmena dodávateľov môže znížiť závislosť od Ruska, ale nezaručuje nižšie ceny energií. Slovensko musí sledovať osobitný harmonogram potrubného plynu.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Návrat bucharského jeleňa",
+          "body": "Reportáž z 1. januára opisuje obnovu populácie v stredoázijských lužných lesoch. Odhad z roku 2002 bol 350–450 jedincov vo voľnej prírode, hodnotenie z roku 2024 uvádza 4 320–4 600. V decembri 2026 premiestnili 20 jeleňov do ďalších lokalít.",
+          "impact": "Ochrana biotopov a prepojenie izolovaných populácií pomáhajú dlhodobému prežitiu druhu. Ide o nový reportážny pohľad, nie nové sčítanie.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+            }
+          ]
+        },
+        {
+          "category": "Politika",
+          "title": "Ranná aktualizácia 2. januára: obnovené útoky na Irán",
+          "body": "Reuters v rannom spravodajstve 2. januára informuje o obnovení amerických a izraelských úderov a iránskej odvete. Presný okamih začiatku v SEČ nebol potvrdený, preto je správa oddelená od včerajšieho prehľadu. Výsledky operácie zostávajú nejasné.",
+          "impact": "Rastie riziko regionálnej eskalácie a narušenia dodávok energií. Sobotná tlačová konferencia americkej administratívy je podľa Reuters plánovaná na 15:00 SEČ.",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "Zaujímavosti",
+          "title": "Podcast a čo sledovať dnes",
+          "body": "Reuters World News z 1. januára rozoberá britský zákaz predaja tabaku mladším generáciám, kanadské clá a bezpečnostné otázky AI. Dnes sleduj vývoj v Iráne, kryptomeny, reakcie na reguláciu AI a prípravu pondelkového otvorenia amerických búrz.",
+          "impact": "Dnes sa hlavné akciové burzy neobchodujú; nové udalosti nemožno vydávať za potvrdené akciové pohyby.",
+          "sources": [
+            {
+              "label": "Reuters podcast",
+              "url": "https://www.reuters.com/podcasts/british-smoking-ban-canada-tariffs-ai-hacking-2027-01-01/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "title": "DENNY Ranné noviny | 01.01.2027",
       "summary": "Spravodajské obdobie: 31.12.2026 (Europe/Bratislava). 19 správ a doplnkový výhľad. Hlavné témy: výskum fyzikálne presnejších AI videí, investiční agenti Sterling, pokles Wall Street na záver roka, rast ropy, americké clo na meď, výmena zajatcov. Obmedzenia: bitcoin a zlato sú časované vnútrodenné kotácie, nie denné uzávierky; zdroje uvádzajú nesúlad pri referenčnej cene Brentu. Niektoré technologické správy sú sekundárne reportáže o výskume alebo firemných oznámeniach, nie nezávislá validácia; pri uzávierke nie sú potvrdené nové všeobecné AI modely. E-mailová distribúcia vypnutá.",
